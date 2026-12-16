@@ -1,0 +1,16 @@
+{
+  "experiment": "E124-hold-delta",
+  "hypothesis": "H070",
+  "requires": "E123. Test the F successor identity without key inference. Fixed LP2-00..55 E026 layouts. LP2-50 numeric retained. On all adjacent pairs of interior positions, estimate q(x)=Pr(P_i=F,P_{i+1}=x | context) from Emerson I and III-IX. Context is (word length,offset) inside words and both lengths across an adjacent word boundary. Smooth with 20 pseudo-pairs from pooled within or cross pairs. Scores are log[1-sum q+29*q(delta)] under uniform fresh shifts at non-holds. Null conditioned on zero sites, score only nonzero deltas.",
+  "test": "Compare pooled sum and separate interior and boundary sums against shuffling nonzero deltas within page with all zero locations fixed. 9999 permutations PCG64(3812400) plus one inclusive upper p, Bonferroni 3. Report both page parities descriptively. Preserve positions no line break cuts. No individual identification from high score.",
+  "controls": "Use E123 four synthetic streams and cuts. For each pooled scan compare to 399 shuffles PCG64(3812401+i). Require at least two of four positive pooled results at nominal .05 before LP2. Retain all controls including failures. No score retuning.",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1,
+    "max_runes": 16000,
+    "max_page_runes": 1024
+  }
+}

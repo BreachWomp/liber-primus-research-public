@@ -1,0 +1,10 @@
+{
+  "hypothesis": "H055",
+  "experiment": "E090",
+  "mechanism": "C[p,i] = P[p,i] + K[i] modulo 29, reset at each page. Arbitrary nonperiodic shared stream of length 200. No skips. First 200 rune positions on all pages with >=200 runes. All remaining source content retained. Analyze global reuse and reuse within each of the ten E012 group hypotheses having at least three eligible pages.",
+  "search": "At each column try all 29 shifts and maximize log likelihood under pinned Emerson I,III-IX GP unigram counts with 0.5 smoothing. Lowest shift wins ties. Statistic is sum of column maxima in nats. Global optimum for this separable objective. Preserve full 200-rune outputs and inverses, and uncertainty via runner-up margin.",
+  "controls": "Four synthetic global trials using successive disjoint 46x200 rune windows at offsets 0,10000,20000,30000 of Emerson X-XII concatenated in source order. Historically seen corpus, no fit overlap. Python Random(3301090+i) independent 200 shifts per trial. Each trial must recover >=95% of key entries with exact inversion, and zero of 199 optimized rotation nulls reach observed. Also test each eligible source grouping on first synthetic trial, report group power descriptively. No unknown search if global gate fails.",
+  "null": "Independently rotate each 200-rune input prefix, preserving circular order and all counts. Full column optimization on every rotation. Test starting alignment, not an IID ciphertext model. NumPy PCG64 seeded 3302090+i for controls, 3303090 for unknowns. One shared matrix of 9999 shift vectors for all unknown group tests. Plus-one upper p including ties at tolerance 1e-8, Bonferroni across global plus all qualifying group hypotheses. Threshold .05. Exploratory, no project-wide inference. No optimizing on selected fragments.",
+  "limits": "No constraint on K beyond sharing. Treat prefixes only, no claim at other positions. In small groups an arbitrary key per position overfits heavily. Results depend on English distribution, phase synchrony and page boundaries.",
+  "bounds": {"wall_seconds":180, "watchdog_seconds":185, "phase_seconds":900, "memory_mib":768, "workers":1, "batch":32}
+}

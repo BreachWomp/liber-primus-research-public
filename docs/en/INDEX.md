@@ -1,7 +1,26 @@
 # English research index
 
+## Phases 32–42
+
+These reports were written in English. Each links to the experimental evidence.
+
+- [Phase 42 — Running shifts and second modular differences](../../reports/attack_phase42_report.md)
+- [Phase 41 — Can the preceding plaintext rune choose the next shift?](../../reports/attack_phase41_report.md)
+- [Phase 40 — Can switching shifts hide the repeat deficit?](../../reports/attack_phase40_report.md)
+- [Phase 39 — Is the cipher avoiding repeated runes?](../../reports/attack_phase39_report.md)
+- [Phase 38 — What if F is encrypted while the key pauses?](../../reports/attack_phase38_report.md)
+- [Phase 37 — When can F interrupt a periodic key?](../../reports/attack_phase37_report.md)
+- [Phase 36 — Does the cipher restart at word boundaries?](../../reports/attack_phase36_report.md)
+- [Phase 35 — Can a plaintext pair predict a repeated rune?](../../reports/attack_phase35_report.md)
+- [Phase 34 — Do double runes mark a plaintext symbol?](../../reports/attack_phase34_report.md)
+- [Phase 33 — What can the missing double runes tell us?](../../reports/attack_phase33_report.md)
+- [Phase 32 — Can one rule predict unseen parts of LP2?](../../reports/attack_phase32_report.md)
+
+## Original series through phase 31
+
+
 **No previously unknown page has been decrypted.** These English editions cover
-every completed research phase. They consolidate repeated wording; the linked
+the first 31 research phases. They consolidate repeated wording; the linked
 original reports, plans, candidate records, and machine-readable results remain
 the complete historical evidence. Original documents are not silently translated
 or rewritten, because their exact bytes form part of the research record.

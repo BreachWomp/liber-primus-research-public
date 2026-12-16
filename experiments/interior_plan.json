@@ -1,0 +1,14 @@
+{
+  "experiment": "E104-interior",
+  "hypothesis": "H062",
+  "context": "Post hoc interpretation of E101/E102. Test the simpler observation that all ten earlier endpoints are strictly interior. Same E098 pools. Separate diagnostic with no new confirmation claim.",
+  "method": "For both endpoint conventions on each page with k kept hits use the hypergeometric distribution of the number of interior endpoints (neither first nor last). Convolve independent page laws by exact integer polynomial multiplication. Include all retained sites. Test upper tails across all ten E012 groups and both directions with Bonferroni 20. This does not account for exploratory choice of feature. No sampling. Retain numeric LP2-50.",
+  "controls": "Exhaustive enumeration of small eligible sets for k=0..5 with eight elements and M=0..8 interior positions. Match all convolutions of two such laws via checks of a synthetic all-interior example and normalization on manuscript. No randomness.",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1
+  }
+}

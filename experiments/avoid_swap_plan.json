@@ -1,0 +1,16 @@
+{
+  "experiment": "E129-avoid-swap",
+  "hypothesis": "H072",
+  "test": "Direct reversible collision avoidance. At i>0 set A=(P_i+K_i)%29 then exchange the output labels C_prev and (M+K_i)%29. Thus C_i=C_prev iff P_i=M, or the two labels coincide and P_i=M. No swap on first rune. Continuous within page, reset at page start, all positions advance. Compare to ordinary additive no swap on identical controls. Exhaust all previous/base-shift/marker/plain combinations. No preexisting ciphertext F assumption.",
+  "search": "Apply E125 catalog 381 cyclic keys, rotations, prime, prime-minus-one and integer totient offsets 0..255, both signs. Fit every one of 29 markers plus ordinary baseline, with E125 Emerson I and III-IX bigram scores through first segment end >=60%. Prefix winner per family per page. Frozen key and marker predict remaining text. Compare suffix score, improvement over independently fitted ordinary winner, and improvement over same key without swap. Hold prefix, all repeats and multiset of nonzero suffix differences fixed in 4999 PCG64(3912900+page) shuffles, include join. Plus-one upper tails x168 (3 endpoints x 55 pages and pooled). Store full output, selected labels and swaps. No interpretation as reading without full verification.",
+  "controls": "Use first six two-hundred-plus-rune pages of each of E123 windows 0 and 1, same text and key for paired on/off injections. Alternate DIVINITY, CIRCUMFERENCE, negative prime-1 offset 51, positive integer totient offset 127, negative DIVINITY, negative prime offset 200. Markers EA, NG, IA, X, J, AE in order with second window rotated by one. Require exact full text and marker on >=10/12 swap controls and all 12 exact ordinary controls before manuscript. Check optimized prefix winner against scalar on random keys. No control tuning.",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1,
+    "max_runes": 16000,
+    "max_page_runes": 1024
+  }
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "experiment": "E123-hold-gate",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 2.7612564000010025,
+    "peak_sampled_bytes": 188194816,
+    "log": "results/E123-hold-gate-process.txt"
+  },
+  {
+    "experiment": "E124-hold-delta",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 6.764756999997189,
+    "peak_sampled_bytes": 176152576,
+    "log": "results/E124-hold-delta-process.txt"
+  },
+  {
+    "experiment": "E125-hold-keys",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 5.26501649999409,
+    "peak_sampled_bytes": 191275008,
+    "log": "results/E125-hold-keys-process.txt"
+  },
+  {
+    "experiment": "E126-hold-cribs",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 3.01024229999166,
+    "peak_sampled_bytes": 195448832,
+    "log": "results/E126-hold-cribs-process.txt"
+  },
+  {
+    "experiment": "E127-hold-predict",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 7.767789000004996,
+    "peak_sampled_bytes": 185139200,
+    "log": "results/E127-hold-predict-process.txt"
+  },
+  {
+    "experiment": "E128-hold-bound",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 9.770197699981509,
+    "peak_sampled_bytes": 193650688,
+    "log": "results/E128-hold-bound-process.txt"
+  }
+]

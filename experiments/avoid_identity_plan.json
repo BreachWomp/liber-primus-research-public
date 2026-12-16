@@ -1,0 +1,14 @@
+{
+  "experiment": "E134-avoid-identity",
+  "hypothesis": "H073",
+  "test": "Exact observational equivalence diagnostic. Compare E133 random replacement of an IID proposal with probability r after a proposed repeat to two reversible channels with independent shifts. Marker has mass (1-r)/29. E129 output transposition with uniform remaining plaintext and 29 independent uniform shifts. A second channel sends marker to same output and permutes other 28 symbols cyclically onto the sorted remaining ciphertext alphabet by independent uniform shifts, allowing any distribution within nonmarkers. First output uses ordinary independent uniform shift. Check for every marker and predecessor using exact integer weights at r=81/100 and r=1-29*86/12901. Verify inverse over all transitions and counterexample for nonuniform E129. Demonstrate equal law by integer counts with independent draws at each position. No empirical significance, proof of non-identifiability within models only. No LP2 plaintext inference. Historical inputs from E132/E133.",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1,
+    "max_runes": 16000,
+    "max_page_runes": 1024
+  }
+}

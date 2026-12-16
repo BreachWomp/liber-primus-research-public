@@ -1,0 +1,192 @@
+{
+  "gate_passed": true,
+  "results": [
+    {
+      "models": [
+        {
+          "n": 206082,
+          "minimum": 9554,
+          "forced": 824,
+          "target": [
+            18,
+            18,
+            18
+          ],
+          "q": 0.046360186721790354
+        }
+      ],
+      "controls": [
+        {
+          "hits": 150,
+          "adjusted": 1.0
+        },
+        {
+          "hits": 0,
+          "adjusted": 1.3044314390755493e-66
+        }
+      ],
+      "external": [
+        173,
+        134,
+        144,
+        118
+      ],
+      "expected": 149.23344105744314,
+      "adjusted": 1.7592207447630785e-19
+    },
+    {
+      "models": [
+        {
+          "n": 2001,
+          "minimum": 92,
+          "forced": 9,
+          "target": [
+            7,
+            7,
+            7
+          ],
+          "q": 0.04597701149425287
+        }
+      ],
+      "controls": [
+        {
+          "hits": 153,
+          "adjusted": 1.0
+        },
+        {
+          "hits": 0,
+          "adjusted": 4.753641587968176e-66
+        }
+      ],
+      "external": [
+        131,
+        190,
+        178,
+        184
+      ],
+      "expected": 148.0,
+      "adjusted": 4.025866769210717e-19
+    },
+    {
+      "models": [
+        {
+          "n": 72108,
+          "minimum": 2649,
+          "forced": 446,
+          "target": [
+            18,
+            18,
+            18
+          ],
+          "q": 0.03673656182393077
+        },
+        {
+          "n": 35183,
+          "minimum": 1144,
+          "forced": 204,
+          "target": [
+            7,
+            0,
+            22
+          ],
+          "q": 0.03251570360685559
+        },
+        {
+          "n": 47341,
+          "minimum": 1143,
+          "forced": 87,
+          "target": [
+            4,
+            25,
+            0
+          ],
+          "q": 0.024143976679833548
+        },
+        {
+          "n": 1414,
+          "minimum": 10,
+          "forced": 0,
+          "target": [
+            0,
+            17,
+            0
+          ],
+          "q": 0.007072135785007072
+        },
+        {
+          "n": 35041,
+          "minimum": 1099,
+          "forced": 30,
+          "target": [
+            18,
+            23,
+            7
+          ],
+          "q": 0.031363260180930906
+        },
+        {
+          "n": 13580,
+          "minimum": 227,
+          "forced": 57,
+          "target": [
+            3,
+            25,
+            25
+          ],
+          "q": 0.016715758468335788
+        },
+        {
+          "n": 1415,
+          "minimum": 10,
+          "forced": 0,
+          "target": [
+            4,
+            0,
+            15
+          ],
+          "q": 0.007067137809187279
+        },
+        null
+      ],
+      "controls": [
+        {
+          "hits": 89,
+          "adjusted": 0.3952099520759027
+        },
+        {
+          "hits": 0,
+          "adjusted": 1.3050541060517012e-44
+        }
+      ],
+      "external": [
+        85,
+        93,
+        92,
+        84
+      ],
+      "expected": 100.48266538525489,
+      "adjusted": 5.670241305298568e-07
+    }
+  ],
+  "numeric": {
+    "id": "LP2-50",
+    "edition": "LP2",
+    "page": 50,
+    "complete_page": 67,
+    "runes": "",
+    "text_with_layout": "2M\t0w\t3L\t3D\t2r\t0S\t1p\t15\n3V\t3e\t3I\t0n\t3u\t1O\t0u\t0Z\n3g\t2U\t1C\t0Y\t1N\t3n\t0W\t3Q\n22\t13\t0V\t3c\t0E\t34\t0W\t1t\n1D\t2N\t3H\t47\t0s\t2p\t0Z\t34\n0g\t3v\t1Q\t0s\t0D\t0K\t2h\t3D\n3L\t2x\t1Q\t20\t2n\t2L\t1C\t2p\n0A\t29\t3r\t0D\t45\t0k\t2e\t2W\n25\t3U\t1W\t2r\t46\t2s\t2X\t39\n3p\t0X\t0E\t1q\t0q\t4B\t49\t48\n3r\t3b\t3C\t1M\t1j\t0l\t4A\t48\n40\t3m\t4E\t0s\t2s\t1v\t3T\t0I\n3t\t2B\t2k\t2t\t2O\t0e\t2l\t1L",
+    "layout_scheme": "relikd_literal",
+    "source_refs": [
+      "relikd:pages/p40-53.txt",
+      "iddqd:liber-primus__transcription--master/liber-primus__transcription--master.txt"
+    ],
+    "status": "non_rune",
+    "image_ref": "https://raw.githubusercontent.com/scream314/cicada3301/10733feb487bb8beb9966d534727ee5897aa54fc/assets/2014/liber-primus-complete/67.jpg",
+    "transcription_agreement": true,
+    "rune_count": 0,
+    "runes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "new_decryptions": [],
+  "observed": 54,
+  "blocks": 3219
+}

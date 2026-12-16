@@ -1,0 +1,18 @@
+{
+  "experiment": "E109-pair-refine",
+  "hypothesis": "H065",
+  "context": "E108 gate failed, no manuscript optimization. All eight true relations and modes led the proxy scores but 5 keys had one or two errors. E109 changes estimation. E108 remains recorded.",
+  "mechanism": "Same E108 cipher, split, score, and scopes. Select highest proxy fit over all 3248 mode/relations and periods 1..8 (ties same rules). For its selected period and relation compute all conditional nonzero key scores per residue. Enumerate up to 4096 highest summed proxy keys with deterministic best-first Cartesian enumeration, descending score then rank vector, individual multiplier ties by smaller value. Score all using natural bigram log score excluding zero steps, select first within 1e-8 of maximum. No transfer tuning.",
+  "controls": "Eight changed keys and shifted (partially overlapping) text windows, offsets 2750+i*6500, Random(3501109+i) key length 8 entries 1..28, same mode and injected relation list as E108. Same threshold >=6/8 exact full rules, plaintext, adjusted transfer and all four modes represented. PCG64 3502109+i, 499 transfer draws. Legacy controls for diagnosis only. Gate before manuscript.",
+  "null": "Same E108 permutation test with 1999 draws PCG64 seeds 3503109+scope. Bonferroni 21 covering grouping. No project-wide claim. First-order proxy, rank cap and fixed page phases limit power.",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1,
+    "max_runes": 16000,
+    "max_page_runes": 1024,
+    "max_keys": 4096
+  }
+}

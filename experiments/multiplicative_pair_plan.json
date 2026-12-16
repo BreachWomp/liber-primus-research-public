@@ -1,0 +1,18 @@
+{
+  "experiment": "E108-multiplicative-pair",
+  "hypothesis": "H065",
+  "reason": "E105's rank model uses heuristic key estimates shared across all relations. Modular multiplication leaves zero invariant, so relative plaintext steps can be estimated jointly with a repeating key for each affine relation. E107 local candidate is exploratory and has no priority in the search.",
+  "mechanism": "P[i]=(a P[i-1]+b+K[j]*(C[i]-C[i-1])) mod29 in traversal order. Copy the first processed ciphertext as the initial plaintext. a,K entries 1..28, b 0..28. Inverse multiply residual by inverse K then accumulate. Forward and reverse. Cursor starts at zero after anchor, advances on all or nonzero differences. Periods 1..8 reset per page. Exactly the same mandatory zero condition as E106, reordered nonzero choices. Not E030 plaintext feedback because current input is a ciphertext difference, not an absolute rune.",
+  "key_estimation": "For every mode, period, and all 812 relations derive smoothed empirical residual distribution y-a*x-b on ordered adjacent Emerson training GP runes, reverse training pairs on reverse traversal. Use I,III-IX within paragraphs. Add .5 per residual value. Maximize conditional nonzero residual log probability by key residue, independently over all 28 nonzero multipliers. Keep the highest scoring key for each of the 812 relations across periods. Then decode and select the best actual nonzero natural-order bigram sum among all 3248 fitted rules. Lexicographic ties at 1e-8 by forward then all, ascending a,b, shorter period then lower key. No zero-edge credit. Approximate joint fit for the final bigram objective.",
+  "transfer": "Same E105 page split and scopes, in that order. Condition on exact zero positions and per-page nonzero step multiset, PCG64 seed 3503108+scope, 1999 independent permutations using E105 generation. Plus-one upper tails at 1e-7, Bonferroni 21. Only frozen prediction has inference. If positive, require further tests. Record all parameters, training scores and selected full inverses.",
+  "controls": "Emerson X-XII contiguous plaintext offsets i*6500 distributed in lengths of LP2-15..22. Same eight (a,b) pairs in E105 order, reverse=i//4, skip=(i//2)%2. Independent Python Random(3501108+i) key length 8 entries 1..28. Require at least 6/8 exact full rules and recoveries with transfer p<=.05/21 and each mode represented. 499 draws seeds 3502108+i. Invert all sources. Synthetic only, overlapping prior windows.",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1,
+    "max_runes": 16000,
+    "max_page_runes": 1024
+  }
+}

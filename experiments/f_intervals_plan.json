@@ -1,0 +1,16 @@
+{
+  "experiment": "E119-f-intervals",
+  "hypothesis": "H069",
+  "requires": "E118 gate. LP2-00..55 E026 canonical cuts, retain numeric LP2-50, omit first and last segment on rune pages.",
+  "test": "For each period 1..64, count within-page matching ciphertext pairs of length 2..8 separated by multiples of the period. Under any selective F-only skip schedule and phase-dependent fixed mapping, these counts dominate plaintext equal pairs with no F from first start to second end and the same spacing. No cross-page alignment. No language identification.",
+  "null": "IID word tokens with replacement conditional on every interior length, including singletons. Emerson I and III-IX or training LP1 interiors. Use a guaranteed barrier for missing lengths above 8. PCG64(3701190 + bank index starting at zero), 19999 draws, batches of 128, sorted lengths, token order preserved. Lower inclusive tail plus one, Bonferroni 128, alpha 0.05. Compare first draw per bank to scalar routine. Report four contiguous Emerson X-XII controls at E118 offsets with natural cuts for context only.",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1,
+    "max_runes": 16000,
+    "max_page_runes": 1024
+  }
+}

@@ -1,0 +1,277 @@
+{
+  "created_at": "2026-12-16T23:18:28.527828+00:00",
+  "status": "phase42_running_shifts_no_supported_decryption",
+  "report": "reports/attack_phase42_report.md",
+  "entries": [
+    {
+      "id": "E149-curve-fit",
+      "output": "results/E149-curve-fit-04098d041f28.json",
+      "sha256": "2700bcb8a37f57a9805b16fa5b0ace09dce57c03c7595567aa551df328eddf04",
+      "fingerprint": "04098d041f2886d059af648b7898f974c3e57450d801c603cd139fe5f7f324e7"
+    },
+    {
+      "id": "E150-curve-bound",
+      "output": "results/E150-curve-bound-2504756250d7.json",
+      "sha256": "511799d4672ca7f4277ba4d9c6ab528120c7bf438d7e539fe66d3a6c241512af",
+      "fingerprint": "2504756250d711acac55226b24050b18d00c28688361845e55bb791edcc99e92"
+    },
+    {
+      "id": "E151-curve-filters",
+      "output": "results/E151-curve-filters-195bef0e6a02.json",
+      "sha256": "a36732458fd60a1f3440d58983f71e8659ec081238e04df438e43e5bd3a7c647",
+      "fingerprint": "195bef0e6a02868d4fa7daf139c72284a0e3460bed4b8fb0bc0a64c9bf30ea1f"
+    },
+    {
+      "id": "E152-curve-guard",
+      "output": "results/E152-curve-guard-05a4b1a88b4b.json",
+      "sha256": "79f60fed841c1d1f9ece773c2b2874824dfab4fc8a3bcb7ae0e230592586f9f7",
+      "fingerprint": "05a4b1a88b4b2f40f3cd9f26705cf543a82dd4c998d926e2b08df8fb9d639cdd"
+    },
+    {
+      "id": "E153-curve-ratio",
+      "output": "results/E153-curve-ratio-d6abdf276d44.json",
+      "sha256": "449c0eb53fcc86adc5d914dd853c575ac904a7e6f205ffa8608257245edc88a3",
+      "fingerprint": "d6abdf276d44d526dec556ef7016adce7982ec1ad5814095f29fe755ede255c0"
+    },
+    {
+      "id": "E154-curve-visible",
+      "output": "results/E154-curve-visible-25942b90e8d1.json",
+      "sha256": "88948604dd3a28b0822156e0dd093d4e61e9b87db096a2a58c7196fc7d9b3363",
+      "fingerprint": "25942b90e8d1ab5a9db3c1bd4ac80cee2ca133f439d6a46e8ec867563c4ec391"
+    },
+    {
+      "id": "E155-curve-profile",
+      "output": "results/E155-curve-profile-54be62654c4d.json",
+      "sha256": "ce63b14dd34bd5d14ceaadc4a5bbe38cfc4f53396b0df766dad5105118c8c5aa",
+      "fingerprint": "54be62654c4d95cbcf2a90d452a7f36aa48d10aba31360be199b4c3b8fde8131"
+    }
+  ],
+  "results": {
+    "H079": {
+      "visited": 114,
+      "prediction": [
+        0.3252,
+        0.2572,
+        0.8276,
+        0.452
+      ],
+      "caps": [
+        {
+          "cap": 59,
+          "lower": 1.2197430061367442e-72,
+          "adjusted": 4.025151920251256e-71,
+          "minimum": 0,
+          "zero_support": false
+        },
+        {
+          "cap": 4,
+          "lower": 1.3797103366546287e-48,
+          "adjusted": 4.553044110960275e-47,
+          "minimum": 0,
+          "zero_support": false
+        },
+        {
+          "cap": 0,
+          "lower": 3.5703911859778904e-27,
+          "adjusted": 1.1782290913727038e-25,
+          "minimum": 0,
+          "zero_support": false
+        }
+      ],
+      "guard": [
+        [
+          {
+            "cap": 4,
+            "lower": 6.4934755936802885e-40,
+            "adjusted": 7.792170712416347e-39,
+            "minimum": 0,
+            "zero_support": false
+          },
+          {
+            "cap": 4,
+            "lower": 5.078922345501166e-06,
+            "adjusted": 6.0947068146013996e-05,
+            "minimum": 0,
+            "zero_support": false
+          }
+        ],
+        [
+          {
+            "cap": 102,
+            "lower": 2.540720606957509e-08,
+            "adjusted": 3.048864728349011e-07,
+            "minimum": 0,
+            "zero_support": false
+          },
+          {
+            "cap": 102,
+            "lower": 0.9999908704065446,
+            "adjusted": 1.0,
+            "minimum": 0,
+            "zero_support": false
+          }
+        ]
+      ],
+      "matched": {
+        "observed": [
+          2845678,
+          97025,
+          3234,
+          4
+        ],
+        "mean": [
+          2845013.4938987796,
+          97264.42588517703,
+          3325.0760152030407,
+          2.1564312862572517
+        ],
+        "high": [
+          0.3248,
+          0.7738,
+          0.9354,
+          0.1806
+        ],
+        "low": [
+          0.6758,
+          0.227,
+          0.0672,
+          0.9236
+        ],
+        "adjusted": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    "H080": {
+      "caps": [
+        {
+          "cap": 325,
+          "lower": 5.347714964847638e-11,
+          "adjusted": 1.7647459383997205e-09,
+          "minimum": 0,
+          "zero_support": false
+        },
+        {
+          "cap": 102,
+          "lower": 6.730123622964399e-12,
+          "adjusted": 2.2209407955782516e-10,
+          "minimum": 0,
+          "zero_support": false
+        },
+        {
+          "cap": 38,
+          "lower": 1.7836696203819953e-10,
+          "adjusted": 5.8861097472605846e-09,
+          "minimum": 0,
+          "zero_support": false
+        }
+      ]
+    },
+    "H081": {
+      "caps": [
+        {
+          "cap": 78,
+          "lower": 3.360602311326514e-63,
+          "adjusted": 1.1089987627377495e-61,
+          "minimum": 0,
+          "zero_support": false
+        },
+        {
+          "cap": 3,
+          "lower": 7.722580162896157e-50,
+          "adjusted": 2.5484514537557318e-48,
+          "minimum": 0,
+          "zero_support": false
+        },
+        {
+          "cap": 0,
+          "lower": 3.5703911859778904e-27,
+          "adjusted": 1.1782290913727038e-25,
+          "minimum": 0,
+          "zero_support": false
+        }
+      ],
+      "matched": {
+        "observed": [
+          2875827,
+          103719,
+          3568,
+          3
+        ],
+        "mean": [
+          2876195.4094818966,
+          103971.30466093219,
+          3759.6905381076217,
+          2.665333066613323
+        ],
+        "high": [
+          0.5502,
+          0.7742,
+          0.9982,
+          0.491
+        ],
+        "low": [
+          0.4502,
+          0.2268,
+          0.002,
+          0.717
+        ],
+        "adjusted": [
+          1.0,
+          1.0,
+          0.352,
+          1.0
+        ]
+      }
+    },
+    "H082": {
+      "prediction": [
+        [
+          0.8734,
+          0.491
+        ],
+        [
+          0.889,
+          0.6882
+        ],
+        [
+          0.1762,
+          0.1294
+        ]
+      ]
+    }
+  },
+  "validation_sha256": {
+    "results/phase42_validation.json": "ee6ad163946421357039dbc9b74a8841e7eeecee774ca3f6333a186fad48ede1",
+    "results/validation_phase42.txt": "71aa9a3dbdb1b0f6f4a3ae011f8db61a46f5255f92a47870f0b568bdebd33b10",
+    "results/phase42_processes.json": "707476e8245147e26c3705c10af0fbec8a276186c88ccafd08c44ab7c9ac47c7"
+  },
+  "tests_passed": 198,
+  "successful_tasks": 7,
+  "failed_launches": 0,
+  "stopped_at_control_gate": [],
+  "seconds": 96.13564549999865,
+  "supervised_seconds": 101.6915624000103,
+  "peak_sampled_bytes": 274440192,
+  "new_decryptions": [],
+  "next_queue": [
+    {
+      "id": "H083",
+      "priority": 1,
+      "task": "Evaluate a persistent phase counter advanced by specific plaintext markers. Derive phase-conditioned bounds and require injected recovery before prediction."
+    },
+    {
+      "id": "H031",
+      "priority": 2,
+      "task": "Short-page word-frequency counterexample remains unresolved; do not extrapolate long-page capability."
+    },
+    {
+      "id": "H053",
+      "priority": 3,
+      "task": "Benchmark exact profiling of all29 unknown initial values per candidate permutation: only first plaintext rune changes. Freeze model/initializer and fresh control criteria before testing unknown pages; explicitly retain first-rune ambiguity and no omitted source rune. Do not claim E086 covered nonzero IVs."
+    }
+  ]
+}

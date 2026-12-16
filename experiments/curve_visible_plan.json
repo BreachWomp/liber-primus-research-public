@@ -1,0 +1,16 @@
+{
+  "experiment": "E154-curve-visible",
+  "hypothesis": "H082",
+  "test": "Exact per-row positional maximum likelihood of P_i=M[h]*Q_i+K[h] mod 29, Q_i=second difference, h in previous step, previous cipher or penultimate cipher. M=1..28, K=0..28 independent per state. Train positions i>=2 only, page starts zero padded for reversible first two candidates, leave initial plaintext unscored. Train even then odd and transfer to opposite parity in all E012 scopes, evaluate all three families Bonferroni x66. E141 language. Require adjusted p<=.05 and consistent key and coherent text.",
+  "controls": "Two synthetic E123 samples for each known selector, window index (selector+parity)%4. Random(4215400+10*selector+parity). For previous step choose K so zero steps decode as rare symbols, others uniform. Require exact pooled recovery of all occupied rows and p<=.01 in both directions per selector. No transfer for failing families.",
+  "null": "Shuffle nonzero first steps within page with all zero sites and first ciphertext held, independent PCG64(42154000+1000*selector+100*parity+pid), 199 on controls. Unknown seed base 42164000, 4999. Inclusive plus one. Full re-encryption.",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1,
+    "max_runes": 16000,
+    "max_page_runes": 1024
+  }
+}

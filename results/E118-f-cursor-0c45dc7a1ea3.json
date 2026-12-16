@@ -1,0 +1,128 @@
+{
+  "gate_passed": true,
+  "known": [
+    {
+      "id": "LP1-03_04_divinity",
+      "length": 515,
+      "positions": [
+        48,
+        74,
+        84,
+        132,
+        159,
+        160,
+        250,
+        421,
+        443,
+        465,
+        514
+      ],
+      "cipher_f": 25,
+      "plain_f": 11,
+      "paths": {
+        "504": [
+          1,
+          [
+            48,
+            74,
+            84,
+            132,
+            159,
+            160,
+            250,
+            421,
+            443,
+            465,
+            514
+          ]
+        ]
+      },
+      "all_f_correct": false
+    },
+    {
+      "id": "LP1-14_15_circumference",
+      "length": 319,
+      "positions": [
+        49,
+        58
+      ],
+      "cipher_f": 5,
+      "plain_f": 2,
+      "paths": {
+        "317": [
+          1,
+          [
+            49,
+            58
+          ]
+        ]
+      },
+      "all_f_correct": false
+    },
+    {
+      "id": "LP2-56_totient_primes",
+      "length": 85,
+      "positions": [
+        56
+      ],
+      "cipher_f": 5,
+      "plain_f": 1,
+      "paths": {
+        "84": [
+          1,
+          [
+            56
+          ]
+        ]
+      },
+      "all_f_correct": false
+    }
+  ],
+  "files": {
+    "data/raw/iddqd/liber-primus__transcription--master/liber-primus__transcription--master.txt": "b0b2e13c3cd35512ee5955a2d9a56c22d7410e283d35dd9c90abbaa7b99279eb",
+    "data/raw/relikd/pages/p56_an_end.txt": "ad3b79a3b1d21e696fff8d95c7652784a930a07a7b41b436f2ddbb7f0c8b886f"
+  },
+  "toy_outputs": 7373,
+  "toy_gaps": 5630,
+  "controls": [
+    {
+      "period": 8,
+      "forced": 31,
+      "skips": 168
+    },
+    {
+      "period": 13,
+      "forced": 30,
+      "skips": 164
+    },
+    {
+      "period": 31,
+      "forced": 6,
+      "skips": 165
+    },
+    {
+      "period": 53,
+      "forced": 1,
+      "skips": 178
+    }
+  ],
+  "numeric": {
+    "id": "LP2-50",
+    "edition": "LP2",
+    "page": 50,
+    "complete_page": 67,
+    "runes": "",
+    "text_with_layout": "2M\t0w\t3L\t3D\t2r\t0S\t1p\t15\n3V\t3e\t3I\t0n\t3u\t1O\t0u\t0Z\n3g\t2U\t1C\t0Y\t1N\t3n\t0W\t3Q\n22\t13\t0V\t3c\t0E\t34\t0W\t1t\n1D\t2N\t3H\t47\t0s\t2p\t0Z\t34\n0g\t3v\t1Q\t0s\t0D\t0K\t2h\t3D\n3L\t2x\t1Q\t20\t2n\t2L\t1C\t2p\n0A\t29\t3r\t0D\t45\t0k\t2e\t2W\n25\t3U\t1W\t2r\t46\t2s\t2X\t39\n3p\t0X\t0E\t1q\t0q\t4B\t49\t48\n3r\t3b\t3C\t1M\t1j\t0l\t4A\t48\n40\t3m\t4E\t0s\t2s\t1v\t3T\t0I\n3t\t2B\t2k\t2t\t2O\t0e\t2l\t1L",
+    "layout_scheme": "relikd_literal",
+    "source_refs": [
+      "relikd:pages/p40-53.txt",
+      "iddqd:liber-primus__transcription--master/liber-primus__transcription--master.txt"
+    ],
+    "status": "non_rune",
+    "image_ref": "https://raw.githubusercontent.com/scream314/cicada3301/10733feb487bb8beb9966d534727ee5897aa54fc/assets/2014/liber-primus-complete/67.jpg",
+    "transcription_agreement": true,
+    "rune_count": 0,
+    "runes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "new_decryptions": []
+}

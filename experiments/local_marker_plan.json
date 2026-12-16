@@ -1,0 +1,15 @@
+{
+  "experiment": "E101-local-marker",
+  "hypothesis": "H062",
+  "reason": "E100 identified a local positive log score for earlier-endpoint EA on LP2-15 through LP2-22. Assess how exceptional a local hit is after selecting a group, marker, endpoint and model. This is post-selection calibration within the E100 family only.",
+  "scope": "Use all ten E012 groups including the overlap and exactly the E098 interior-edge pools and 12 rules. Statistic maximum section log ratio over 10x12 options. Under the null each page retains exact k eligible repeats, uniformly sample k distinct eligible edges per page, independently by page. Treat ineligible edges as fixed. Reuse each page across overlapping groups. Score all rules and groups on every draw. PCG64 seed 3403101 for 19999 draws. For a page generate each sample as k independent integers, reject and redraw entire duplicate rows until distinct. Upper plus-one including ties 1e-8. Require global p<=.05, further validation mandatory. Show raw winner tail and full max tail. Record all pooled maxima.",
+  "controls": "Synthetic fixed section controls on the LP2 layout, with the original eligible count per page. For i=0,1 inject later exact IA into LP2-40_55 or earlier exact NG into LP2-40_55. Sample eligible sites conditional on cardinality with probability proportional to the product of model odds (suffix elementary symmetric recursion). Uniform outside. Python Random(3401101+i), 499 nulls via PCG64 3402101+i. Require corrected p<=.05 and the winning group to overlap the injected region and identify the correct marker and endpoint under either of the two models for both. Reused data, no historical significance.",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1,
+    "duplicate_rounds": 100
+  }
+}

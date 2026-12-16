@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "created_at": "2026-10-18T08:40:00Z",
-  "status": "thirtyfirst_batch_difference_substitution_no_supported_decryption",
+  "status": "phase42_running_shifts_no_supported_decryption",
   "hypotheses": [
     {
       "id": "H001",
@@ -5358,25 +5358,1544 @@
     },
     {
       "id": "H053",
-      "status": "queued_untested",
+      "status": "deferred_untested",
       "claim": "An unknown page-initial value may affect difference-substitution inference through the first plaintext rune.",
       "basis": "E086 fixedIV0. For fixed S, changingIV changes only D0 and therefore only P0; all29 first-rune values are possible. This algebraic gap is not evidence of a cipher.",
       "mechanism": "P_i=S((C_i-C_(i-1))mod29), C_-1=IV in0..28. Profile all29 IVs per candidate S with explicit first-word scoring and source-preserving output.",
       "success_criterion": "Independent literal29-IV score checks, bounded benchmark, prospectively frozen fresh control criteria including first-rune identifiability/ambiguity, then matched full-search nulls and correction.",
-      "limits": "Untested optimizer; no discarded first rune, no retrospective loosening of E086. Do not equate best first-letter likelihood with cryptographic identification."
+      "limits": "Untested optimizer; no discarded first rune, no retrospective loosening of E086. Do not equate best first-letter likelihood with cryptographic identification.",
+      "deferral": "For fixed S only the first rune changes. Phase 32 prioritized predictions across many positions. Reoptimizing S remains an open test."
+    },
+    {
+      "id": "H054",
+      "claim": "A shared affine transformation with free word offsets exposes lexical alignment.",
+      "status": "screen_and_transfer_negative",
+      "basis": "Within-word differences cancel independent offsets.",
+      "mechanism": "P[j]=(a X[j]+b j+k[w]) mod 29 for raw or differenced X. Word positions start at zero.",
+      "success_criterion": "Pass synthetic gates and family-corrected alignment tests. Require fresh validation for a reading.",
+      "limits": "Dictionary dependent. Fitted offsets do not predict unobserved words. E089 adaptive and raw only.",
+      "experiments": [
+        "E087",
+        "E088",
+        "E089"
+      ],
+      "result": {
+        "summary": "results/phase32_summary.json",
+        "unique_control_rules": 12,
+        "pages": 55,
+        "eligible_runes": 9633,
+        "null_mean": 733.1854185418542,
+        "observed": 727,
+        "exceedances": 6768,
+        "pooled_p": 0.6769,
+        "adjusted_p": 1.0,
+        "best_page": {
+          "page": "LP2-25",
+          "score": 24,
+          "eligible_runes": 226,
+          "winner": [
+            0,
+            11,
+            27
+          ],
+          "raw_p": 0.003663003663003663,
+          "adjusted_p": 0.20512820512820512,
+          "matches": [
+            {
+              "start": 97,
+              "word": [
+                13,
+                22,
+                19,
+                15
+              ],
+              "k": 25
+            },
+            {
+              "start": 129,
+              "word": [
+                19,
+                24,
+                23,
+                18
+              ],
+              "k": 24
+            },
+            {
+              "start": 141,
+              "word": [
+                15,
+                18,
+                18,
+                21
+              ],
+              "k": 3
+            },
+            {
+              "start": 161,
+              "word": [
+                11,
+                18,
+                7,
+                15
+              ],
+              "k": 3
+            },
+            {
+              "start": 185,
+              "word": [
+                15,
+                16,
+                18,
+                19
+              ],
+              "k": 26
+            },
+            {
+              "start": 240,
+              "word": [
+                4,
+                1,
+                9,
+                15
+              ],
+              "k": 20
+            }
+          ]
+        },
+        "short_transfer": {
+          "page": "LP2-25",
+          "count": 17,
+          "score": -30.640692948176643,
+          "exceedances": 1242,
+          "raw_p": 0.1243,
+          "adjusted_p": 1.0
+        }
+      }
+    },
+    {
+      "id": "H055",
+      "claim": "An arbitrary stream starts in the same phase on multiple pages.",
+      "status": "screen_and_transfer_negative",
+      "basis": "Reuse creates predictable column distributions without a periodicity assumption.",
+      "mechanism": "Subtract K[i] modulo 29 at rune index i. Fit a common stream of length 200 under a smoothed unigram model.",
+      "success_criterion": "Pass controls and corrected group threshold, then validate without refitting.",
+      "limits": "No skips or phase offsets. Long prefixes only in E090. The adaptive E091 check tests transfer to four short pages.",
+      "experiments": [
+        "E090",
+        "E091"
+      ],
+      "result": {
+        "summary": "results/phase32_summary.json",
+        "global_p": 0.2631,
+        "group_tests": 10,
+        "best_group": {
+          "group": "LP2-40_55",
+          "raw_p": 0.007,
+          "adjusted_p": 0.07,
+          "exceedances": 69
+        },
+        "transfer_pages": [
+          "LP2-49",
+          "LP2-51",
+          "LP2-53",
+          "LP2-55"
+        ],
+        "transfer_sizes": [
+          66,
+          92,
+          179,
+          76
+        ],
+        "controls_correct": [
+          343,
+          335,
+          354,
+          359
+        ],
+        "transfer": {
+          "observed": -1789.783915344176,
+          "exceedances": 78431714,
+          "rotations": 82603488,
+          "raw_p": 0.9494963941474239,
+          "sensitivity_p": 1.0
+        }
+      }
+    },
+    {
+      "id": "H056",
+      "claim": "A common nonidentity affine relation between unequal adjacent runes may be suppressed or enriched across pages.",
+      "status": "discovery_and_transfer_negative",
+      "basis": "The adjacent repeat deficit motivates a test for other predictable transitions while preserving the equality pattern.",
+      "mechanism": "Select a nonidentity map x -> a*x+b modulo 29 and direction of effect on a fixed discovery split. Freeze for transfer. Compare against pagewise random alphabet permutations preserving all equality patterns.",
+      "success_criterion": "Preregister split, score, budget and seeds. Recover synthetic controls, correct the discovery search over maps and direction, then require transfer on separate pages before testing a reversible cipher.",
+      "limits": "Exploratory reuse of the corpus. A transition anomaly alone cannot establish plaintext.",
+      "experiments": [
+        "E092"
+      ],
+      "result": {
+        "discovery": {
+          "a": 1,
+          "b": 13,
+          "sign": 1,
+          "hits": 273,
+          "expected": 229.32142857142858,
+          "p": 0.8944
+        },
+        "transfer": {
+          "a": 1,
+          "b": 13,
+          "sign": 1,
+          "hits": 226,
+          "expected": 228.35714285714286,
+          "p": 0.5722
+        }
+      }
+    },
+    {
+      "id": "H057",
+      "claim": "A distributed adjacency preference is shared across page halves.",
+      "basis": "The strongest affine rule did not transfer.",
+      "mechanism": "Compare even and odd repeat, ordered unequal-pair and nonzero-step count profiles under independent relabelings.",
+      "success_criterion": "Pass synthetic gates and adjusted p<=.05 across three tails.",
+      "limits": "Adaptive, page-specific patterns remain open.",
+      "status": "negative",
+      "experiments": [
+        "E093"
+      ],
+      "result": {
+        "same": 0.5054,
+        "ordered": 0.4382,
+        "step": 0.3422
+      }
+    },
+    {
+      "id": "H058",
+      "claim": "The low incidence of repeating blocks strains empirical plaintext models with independent additive keys.",
+      "basis": "For a fixed stream, each equal pair requires a particular plaintext difference.",
+      "mechanism": "Minimize the chance of any repeat over 29 cubed target triples per block, then condition on internal lexical cuts.",
+      "success_criterion": "Model-specific lower-tail bound <=.05 after 22 comparisons in E094. E095 is sensitivity analysis.",
+      "limits": "Empirical window probabilities and conditional independence are assumptions. The grouped bound exceeds .05 at four blocks per group. No unconditional cipher exclusion.",
+      "status": "supported_only_under_stated_models",
+      "experiments": [
+        "E094",
+        "E095"
+      ],
+      "result": {
+        "pooled": {
+          "Emerson": {
+            "blocks": 3219,
+            "observed": 54,
+            "lower_expectation": 152.13876029929833,
+            "probability_bound": 8.209504966434544e-21,
+            "adjusted_bound": 1.8060910926155997e-19
+          },
+          "LP1": {
+            "blocks": 3219,
+            "observed": 54,
+            "lower_expectation": 138.3478260869565,
+            "probability_bound": 7.528548859321596e-17,
+            "adjusted_bound": 1.6562807490507513e-15
+          }
+        },
+        "layout": {
+          "blocks": 3219,
+          "observed": 54,
+          "expected": 96.27104023134277,
+          "tail": 1.3877327191056731e-06,
+          "sensitivity": {
+            "2": {
+              "bound": 0.005701463307295986,
+              "t": 0.2,
+              "groups": 1625
+            },
+            "4": {
+              "bound": 0.05689303616117125,
+              "t": 0.15,
+              "groups": 825
+            },
+            "8": {
+              "bound": 0.23238701158478423,
+              "t": 0.076,
+              "groups": 435
+            },
+            "16": {
+              "bound": 0.4753217177451854,
+              "t": 0.039,
+              "groups": 239
+            },
+            "page": {
+              "bound": 0.831162029196773,
+              "t": 0.01,
+              "groups": 55
+            },
+            "whole": {
+              "bound": 1.0,
+              "t": 0.0,
+              "groups": 1
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "H059",
+      "claim": "Zero steps encode a rare fixed marker and all other steps follow a common 28-symbol keyed schedule.",
+      "basis": "The repeat deficit and approximate Emerson frequencies motivated NG, IA, EA.",
+      "mechanism": "Invertible reduced-alphabet steps, linear or prime-minus-one cursor. 672 recipes.",
+      "success_criterion": "Exact controls and discovery and transfer p<=.05.",
+      "limits": "Adaptive markers, one shared page-reset rule, no schedule-independent conclusion.",
+      "status": "discovery_and_transfer_negative",
+      "experiments": [
+        "E096"
+      ],
+      "result": {
+        "rule": [
+          27,
+          -1,
+          "prime",
+          true,
+          2
+        ],
+        "discovery": 0.1906,
+        "transfer": 0.8437,
+        "exact_controls": 3
+      }
+    },
+    {
+      "id": "H060",
+      "claim": "A fixed plaintext marker should predict the within-word locations of zero steps independently of the remaining key.",
+      "basis": "E096 tested only two schedules. GP letter groups have different word-position distributions.",
+      "mechanism": "Train marker probabilities by word length and position. Compare repeat positions to within-page matched placements. Exclude first rune from this test to avoid dependence on IV.",
+      "success_criterion": "Freeze smoothing, split, gates, seeds and correction across markers. Require synthetic recovery and transfer to held-out pages.",
+      "limits": "Conditional lexical probability models only. A free law per page remains unresolved. Section boundaries are uncertain.",
+      "status": "no_global_marker_supported",
+      "experiments": [
+        "E097",
+        "E098",
+        "E100"
+      ],
+      "result": {
+        "controls": [
+          4,
+          4,
+          4
+        ],
+        "discovery": 0.2692,
+        "transfer": 0.4122,
+        "global_max": -43.55964772001519,
+        "section_max": -11.241039457743717,
+        "page_max": 41.64575974215068
+      }
+    },
+    {
+      "id": "H061",
+      "claim": "A shared key restarts at each word with position-specific offsets.",
+      "basis": "Changing the zero-step interpretation by lexical position is possible.",
+      "mechanism": "Shared affine multiplier on raw or differenced text plus one offset per start, end or length and position slot.",
+      "success_criterion": "Pass synthetic gate and six-way corrected discovery and transfer.",
+      "limits": "Shared parameters, literal page edges, IV zero.",
+      "status": "negative",
+      "experiments": [
+        "E099"
+      ],
+      "result": {
+        "controls": [
+          0.9986081039282401,
+          0.9993813795236622,
+          1.0,
+          0.9986081039282401,
+          0.9993813795236622,
+          1.0
+        ],
+        "unknown": [
+          [
+            "C",
+            "start",
+            0.966,
+            0.874
+          ],
+          [
+            "C",
+            "end",
+            0.239,
+            0.583
+          ],
+          [
+            "C",
+            "cell",
+            0.655,
+            0.704
+          ],
+          [
+            "D",
+            "start",
+            0.838,
+            0.875
+          ],
+          [
+            "D",
+            "end",
+            0.872,
+            0.814
+          ],
+          [
+            "D",
+            "cell",
+            0.716,
+            0.797
+          ]
+        ]
+      }
+    },
+    {
+      "id": "H062",
+      "claim": "Some section has repeats localized to predicted positions of a rare GP rune.",
+      "basis": "E100 gave a local positive score for earlier EA.",
+      "mechanism": "Maximum section log ratio over 120 marker choices. Sensitivity to page omission, training and null. Count strict interiors separately.",
+      "success_criterion": "Require corrected local calibration and separate validation for a reading.",
+      "limits": "Post hoc interior diagnostic. The score loses support after omitting LP2-19 or changing the training text.",
+      "status": "exploratory_position_pattern_no_confirmed_letter",
+      "experiments": [
+        "E101",
+        "E102",
+        "E104"
+      ],
+      "result": {
+        "group": "LP2-15_22",
+        "adjusted_p": 0.0019,
+        "exceedances": 37,
+        "stress": {
+          "omit": 0.2861,
+          "cyclic": 0.0025,
+          "held": 0.4359,
+          "lp1": 0.9432,
+          "length": 0.0011
+        },
+        "interior": {
+          "expected": 5.477469393992662,
+          "observed": 10,
+          "p": 0.00232278242410379,
+          "adjusted_p": 0.0464556484820758
+        }
+      }
+    },
+    {
+      "id": "H063",
+      "claim": "Reverse differences with zero representing EA and a repeated 28-symbol key predict other positions on LP2-15 through LP2-22.",
+      "basis": "Earlier endpoint pattern in E101.",
+      "mechanism": "E103 reverse steps and 12 units, four cursor rules and periods 1 to 16.",
+      "success_criterion": "Exact controls and both conditional tests <=.05.",
+      "limits": "Selected region, unresolved final anchor on each page. E103 excludes marker sites from scoring.",
+      "status": "negative",
+      "experiments": [
+        "E103"
+      ],
+      "result": {
+        "scored": [
+          1184,
+          701
+        ],
+        "discovery": 0.072,
+        "transfer": 0.521
+      }
+    },
+    {
+      "id": "H064",
+      "claim": "A repeated ciphertext rune signals a relation between neighboring plaintext symbols.",
+      "basis": "EA depends on corpus choice. A pair rule could favor interior positions without a fixed letter.",
+      "mechanism": "Model a zero step as a specific relation to the previous plaintext rune. Index remaining plaintext choices by a keyed rank among 28 values.",
+      "success_criterion": "Freeze family and budget, recover injected feedback controls and require conditional transfer on nonzero positions with selection correction.",
+      "limits": "No validated pair. The pooled affine word-mask bound assumes independent empirical words. Section-specific laws inconclusive. The local signal fails full selection correction.",
+      "status": "keyed_rank_transfer_negative_local_mask_unconfirmed",
+      "experiments": [
+        "E105",
+        "E106",
+        "E107"
+      ],
+      "result": {
+        "rank_transfer": [
+          0.9155,
+          0.219,
+          0.373
+        ],
+        "pooled_upper_bound": 0.0001310614985636841,
+        "section_upper_bound": 0.4181104943730428,
+        "local_rule": [
+          8,
+          19
+        ],
+        "local_max_p": 0.1846
+      }
+    },
+    {
+      "id": "H065",
+      "claim": "A repeating sequence of units scales nonzero modular pair residuals.",
+      "basis": "Multiplication preserves the zero condition of H064 without keyed alphabet ranking.",
+      "mechanism": "P_i=a P_prev+b+K_j(C_i-C_prev) mod29. Both directions and cursor conventions. Periods 1 through 8.",
+      "success_criterion": "Pass synthetic gates and conditional prediction with correction across 21 scopes.",
+      "limits": "E108 failed the gate. E109 recovered eight controls with key overlap. E110 verified the improvement on distinct keys but the selected (8,19) relation failed transfer.",
+      "status": "refined_controls_pass_transfer_negative",
+      "experiments": [
+        "E108",
+        "E109",
+        "E110"
+      ],
+      "result": {
+        "first_exact": 3,
+        "refined_exact": 8,
+        "recheck_exact": {
+          "legacy": 8,
+          "fresh": 8,
+          "fixed": 4
+        },
+        "refined_transfer": [
+          0.4775,
+          0.696,
+          0.7455
+        ],
+        "forced_rule_transfer": 0.353
+      }
+    },
+    {
+      "id": "H066",
+      "claim": "A reset at lexical boundaries changes the relationship between plaintext pairs and equal ciphertext neighbors.",
+      "basis": "E106 modeled internal pairs only. Section-specific feedback is unresolved.",
+      "mechanism": "Test out-of-word predictions from frozen within-word relations against a model that resets state at a word cut.",
+      "success_criterion": "Require source-anchored synthetic calibration, length and position matched nulls, and transfer before a reversible reset attack.",
+      "limits": "E111 stopped at synthetic gate. E112 separated relation and deficit controls. E113 conditional locations show no distinct cut effect.",
+      "status": "deficit_at_cuts_no_extra_cut_effect",
+      "experiments": [
+        "E111",
+        "E112",
+        "E113"
+      ],
+      "result": {
+        "cuts": 2877,
+        "observed": 23,
+        "shuffle_mean": 99.19883976795359,
+        "adjusted_p": 0.0044,
+        "conditional_expected": 19.002372926873278,
+        "conditional_p": 0.35887301703240065
+      }
+    },
+    {
+      "id": "H067",
+      "claim": "A deterministic word reset with fixed or periodic state imposes within-page equality constraints.",
+      "basis": "Identical input and identical state require identical output.",
+      "mechanism": "Count ciphertext word pairs by page, length and phase. Compare to exact small-count occupancy distributions and distribution-free category capacity bounds.",
+      "success_criterion": "Pass synthetic transformation tests and obtain corrected conditional bounds under specified plaintext models.",
+      "limits": "The capacity bound assumes deterministic resets and literal lexical boundaries. Phase rejection additionally assumes independent empirical tokens. No unconditional key length inference.",
+      "status": "strong_constraints_under_stated_models",
+      "experiments": [
+        "E114",
+        "E116",
+        "E117"
+      ],
+      "result": {
+        "matches": [
+          2,
+          8,
+          2
+        ],
+        "capacity": [
+          [
+            56,
+            263
+          ],
+          [
+            55,
+            268
+          ]
+        ],
+        "period_flags": {
+          "rune": [
+            [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              53
+            ],
+            [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              64
+            ]
+          ],
+          "word": [
+            [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              33
+            ],
+            [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "H068",
+      "claim": "A continuing ciphertext difference and advancing key can coexist with a word-initial reset of plaintext feedback.",
+      "basis": "Partial resets need not preserve exact word matches.",
+      "mechanism": "E115 affine interior predictor with fixed word-start base and continuing multiplicative factors.",
+      "success_criterion": "Synthetic recovery and corrected conditional transfer on internal nonzero steps.",
+      "limits": "Two directions, period 1..8, fixed zero IV and a heuristic shortlist.",
+      "status": "controls_passed_transfer_negative",
+      "experiments": [
+        "E115"
+      ],
+      "result": {
+        "controls": 8,
+        "transfer": [
+          0.4125,
+          0.139,
+          0.6065
+        ]
+      }
+    },
+    {
+      "id": "H069",
+      "claim": "Selective F interruptions may change the phase recurrence constraints of H067.",
+      "basis": "E116 fixed both clock conventions. Known examples include skipped key positions.",
+      "mechanism": "Track exact feasible cursor changes and compare equal word placements conditional on valid interruption patterns.",
+      "success_criterion": "Validate against known interrupted examples, exhaustive toy schedules and matched synthetic controls before testing unknown pages.",
+      "limits": "Common-period recurrence depends on empirical token assumptions. OF placements on LP2-27 remain speculative. No corrected coincidence peak.",
+      "status": "controls_passed_conditional_constraints_no_supported_plaintext",
+      "experiments": [
+        "E118",
+        "E119",
+        "E120",
+        "E121",
+        "E122"
+      ],
+      "result": {
+        "known_pauses": 14,
+        "known_cipher_f": 35,
+        "flags": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            29,
+            32
+          ]
+        ],
+        "of_cap": 10,
+        "slots": 443,
+        "excluded_double_of": [
+          1,
+          7
+        ],
+        "double_of_min_raw_p": 0.133,
+        "peak": {
+          "scope": "LP2-40_53",
+          "period": 51,
+          "opportunities": 244,
+          "observed": 19,
+          "mean": 8.429685937187438,
+          "z": 3.716925661508815,
+          "adjusted": 0.3506
+        }
+      }
+    },
+    {
+      "id": "H070",
+      "claim": "F may hold the key cursor while emitting the current shift instead of literal F.",
+      "basis": "The literal rule leaves at most ten OF placements among 443 complete two-rune words. The alternative predicts plaintext in the following ciphertext difference.",
+      "mechanism": "C=P+K mod 29. Advance the cursor exactly when P is nonzero. A known key permits sequential inversion.",
+      "success_criterion": "Check invertibility and synthetic recovery, calibrate predictive differences on matched nulls and reserve separate validation before a reading.",
+      "limits": "The four-rune bound requires independent empirical blocks. Fixed-key transfer did not pass. Three-shift prediction integrates unspecified shifts as fresh on each visit.",
+      "status": "controls_passed_pooled_repeat_deficit_no_supported_plaintext",
+      "experiments": [
+        "E123",
+        "E124",
+        "E125",
+        "E126",
+        "E127",
+        "E128"
+      ],
+      "result": {
+        "toy": 34226,
+        "delta": [
+          0.0217,
+          0.1637,
+          0.0268
+        ],
+        "recipes": 5830,
+        "pooled": 0.3484,
+        "placements": {
+          "OF THE": 4,
+          "OF A": 1,
+          "FOR": 23
+        },
+        "adjusted_predict": {
+          "7": 1.0,
+          "11": 0.99,
+          "20": 0.376,
+          "33": 0.402
+        },
+        "observed": 54,
+        "expected": [
+          149.23344105744314,
+          148.0,
+          100.48266538525489
+        ],
+        "adjusted_bound": [
+          1.7592207447630785e-19,
+          4.025866769210717e-19,
+          5.670241305298568e-07
+        ]
+      }
+    },
+    {
+      "id": "H071",
+      "claim": "Whole-word dependence might change the repeat constraint for encrypted F.",
+      "basis": "E128 finds 54 repeat blocks versus at least 100.48 expected after conditioning on internal cuts. Four-rune blocks break natural word dependence.",
+      "mechanism": "Sample whole tokens by exact segment length. Minimize within-word repeats over active shift differences for each length with branch and bound. A prefix relaxation gives a conservative bound on longer words.",
+      "success_criterion": "Cross-check small lengths exhaustively. Require matched controls, simultaneous pooled and section correction, and held-out verification before recovery claims.",
+      "limits": "Endpoint fragments and joins omitted. Sparse support at long lengths. Only the two chosen witnesses failed E131.",
+      "status": "whole_word_bounds_inconclusive_specific_minimizers_failed",
+      "experiments": [
+        "E130",
+        "E131"
+      ],
+      "result": {
+        "hits": 59,
+        "bounds": [
+          31.509127440871765,
+          48.06113954748381
+        ],
+        "profile_lower": [
+          0.0002,
+          0.0002
+        ]
+      }
+    },
+    {
+      "id": "H072",
+      "claim": "A keyed exchange of output labels causes repeats only at a particular plaintext symbol.",
+      "basis": "Strong pooled suppression across lexical boundaries.",
+      "mechanism": "Exchange previous ciphertext with the shifted marker after additive encryption. Test all E125 keys and 29 markers.",
+      "success_criterion": "Recover paired controls and predict suffixes against matched differences with correction.",
+      "limits": "Reused material, restricted keys and page reset.",
+      "status": "synthetic_recovery_no_suffix_support",
+      "experiments": [
+        "E129"
+      ],
+      "result": {
+        "control_repeats": [
+          10,
+          129
+        ],
+        "pooled": [
+          0.75,
+          0.579,
+          0.6204
+        ]
+      }
+    },
+    {
+      "id": "H073",
+      "claim": "Repeat positions or local repair side effects distinguish deliberate avoidance mechanisms.",
+      "basis": "E001 deficit and E112 lexical cut shortage.",
+      "mechanism": "Scan clocks and exception spacing. Compare fixed displacement, swap and randomized repairs. Check observational equivalence analytically.",
+      "success_criterion": "Control recovery and corrected departures from specified laws.",
+      "limits": "Uniform precursor assumption. Rate calibrated to LP2. Intent not identifiable from matching laws.",
+      "status": "two_repairs_strained_clock_negative_equivalent_models",
+      "experiments": [
+        "E132",
+        "E133",
+        "E134"
+      ],
+      "result": {
+        "observed": [
+          86,
+          435,
+          801
+        ],
+        "clock_p": [
+          0.228,
+          0.7228,
+          0.8611
+        ],
+        "minimum_gap": 6,
+        "repair": {
+          "S": [
+            1.0,
+            0.011,
+            1.0
+          ],
+          "D": [
+            1.0,
+            1.0,
+            0.011
+          ],
+          "R": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "conditional": [
+            null,
+            1.0,
+            1.0
+          ]
+        },
+        "equivalence": [
+          {
+            "r": [
+              81,
+              100
+            ],
+            "repeat_weight": 532,
+            "nonrepeat_weight": 2881,
+            "denominator": 81200,
+            "checks": 1390173
+          },
+          {
+            "r": [
+              10407,
+              12901
+            ],
+            "repeat_weight": 69832,
+            "nonrepeat_weight": 371635,
+            "denominator": 10475612,
+            "checks": 1390173
+          }
+        ]
+      }
+    },
+    {
+      "id": "H074",
+      "claim": "A mixture of length-specific shift schedules could hide the E131 profile while preserving repeat suppression.",
+      "basis": "E130 count constraints are weak while E131 disfavors the specific minimizers.",
+      "mechanism": "Fit separating scores on modeled local difference laws, minimize over all shift choices and test observed scores with simultaneous correction.",
+      "success_criterion": "Recover injected mixtures and calibrate bounds on separate samples before localizing keys.",
+      "limits": "Conditional independent empirical words. E137 stopped before manuscript. E138 lacks power for arbitrary bank mixtures.",
+      "status": "fixed_banks_strained_arbitrary_bank_mixture_inconclusive",
+      "experiments": [
+        "E135",
+        "E136",
+        "E137",
+        "E138"
+      ],
+      "result": {
+        "marginal": [
+          1.6200938621991785e-06,
+          7.010882290327624e-07,
+          0.4746759577325049,
+          0.03220092123944563,
+          3.7119433436320367e-06,
+          1.0429789910851888e-06,
+          1.0,
+          1.0
+        ],
+        "pair": [
+          4.279984408067383e-06,
+          3.610282071366592e-07,
+          0.0026643920806362132,
+          0.004332673509795884,
+          1.195352954066392e-05,
+          1.02582491687431e-05,
+          1.0,
+          1.0
+        ],
+        "power": [
+          100,
+          100,
+          36,
+          57,
+          97,
+          98,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "H075",
+      "claim": "A binary class of the last plaintext rune selects one of two shifts.",
+      "basis": "The schedule can respond within a word.",
+      "mechanism": "Apply two shifts to signed differences via seven classes.",
+      "success_criterion": "Pass injected recovery and predict suffixes and adjacent pages with correction.",
+      "limits": "Seven partitions and IV zero.",
+      "status": "no_corrected_prediction",
+      "experiments": [
+        "E139",
+        "E140"
+      ],
+      "result": {
+        "controls_exact": 13,
+        "pooled": 0.1464,
+        "LP2_29_suffix": 0.0026,
+        "LP2_29_transfer": 0.4778,
+        "min_transfer": 0.009
+      }
+    },
+    {
+      "id": "H076",
+      "claim": "The previous ciphertext rune selects a free shift.",
+      "basis": "Known state allows exact positional optimization.",
+      "mechanism": "Optimize each entry separately and transfer across page parity.",
+      "success_criterion": "Recover all four pooled control keys and predict held pages after correction.",
+      "limits": "Page reset, shared table within scope, short sections have few observations.",
+      "status": "no_corrected_prediction",
+      "experiments": [
+        "E141"
+      ],
+      "result": {
+        "keys": [
+          29,
+          29,
+          29,
+          29
+        ],
+        "pooled": [
+          0.1454,
+          0.4664
+        ],
+        "minimum": 0.021
+      }
+    },
+    {
+      "id": "H077",
+      "claim": "The previous plaintext rune may select a free shift.",
+      "basis": "E139 restricts the previous plaintext to seven binary partitions. E141 only learns from visible states.",
+      "mechanism": "Infer the hidden 29-entry shift table on signed differences using controls before attempts at transfer.",
+      "success_criterion": "Require exact text recovery and report visited shift accuracy, matched nulls and independent prediction.",
+      "limits": "Beam search failed small-section calibration. Exact repeat bounds require fixed raw or step mode and uninterrupted processing within each page. Linguistic inference is conditional.",
+      "status": "no_prediction_strong_repeat_constraint",
+      "experiments": [
+        "E142",
+        "E143",
+        "E144",
+        "E145",
+        "E146",
+        "E147"
+      ],
+      "result": {
+        "visited": 115,
+        "prediction": [
+          0.5052,
+          0.19,
+          0.0666,
+          0.7532
+        ],
+        "sections_enabled": 0,
+        "word_bound": {
+          "slots": 705,
+          "bounds": [
+            6,
+            5,
+            66
+          ],
+          "adjusted": [
+            [
+              2.1606835104483695e-55,
+              7.518548613695277e-57,
+              3.5012694359104054e-12
+            ],
+            [
+              5.475591319474008e-29,
+              3.403953757519366e-30,
+              1.0
+            ]
+          ]
+        },
+        "repeat_cap": {
+          "cap": 12,
+          "tokens": 2119,
+          "lower": 2.4532373716520875e-78,
+          "adjusted": 1.6191366652903778e-76
+        },
+        "streams": [
+          {
+            "length": 4,
+            "depth": 1,
+            "cap": 83,
+            "lower": 1.1232224066650209e-61,
+            "adjusted": 4.942178589326092e-60,
+            "minimum": 0,
+            "zero_support": false
+          },
+          {
+            "length": 5,
+            "depth": 1,
+            "cap": 2,
+            "lower": 1.2148838839333887e-51,
+            "adjusted": 5.345489089306911e-50,
+            "minimum": 0,
+            "zero_support": false
+          },
+          {
+            "length": 6,
+            "depth": 2,
+            "cap": 2,
+            "lower": 7.953271368897307e-25,
+            "adjusted": 3.499439402314815e-23,
+            "minimum": 0,
+            "zero_support": false
+          },
+          {
+            "length": 7,
+            "depth": 3,
+            "cap": 2,
+            "lower": 5.823423594259941e-15,
+            "adjusted": 2.562306381474374e-13,
+            "minimum": 0,
+            "zero_support": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "H078",
+      "claim": "A different shift table per phase can restore ordinary repeats.",
+      "basis": "Repeated plaintext transitions must match only at the same phase.",
+      "mechanism": "Rotate page-specific tables with common period 2 through 64.",
+      "success_criterion": "Pass synthetic calibration and compare repeat capacity with matched natural passages.",
+      "limits": "Long periods lose power. Reported periods have low corrected tails under both reference models.",
+      "status": "short_periods_strained",
+      "experiments": [
+        "E148"
+      ],
+      "result": {
+        "periods": {
+          "4": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            19,
+            20,
+            21,
+            23,
+            26,
+            30
+          ],
+          "5": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            20
+          ]
+        }
+      }
+    },
+    {
+      "id": "H079",
+      "claim": "The previous plaintext rune may update a running shift applied to ciphertext steps.",
+      "basis": "The ordinary cumulative raw shift is already covered by E147.",
+      "mechanism": "Test second modular differences as outputs of plaintext pairs.",
+      "success_criterion": "Require injected recovery or calibrated necessary bounds, matched nulls and independent prediction before any plaintext claim.",
+      "limits": "The direct solver assumes zero IV. Repeat bounds allow arbitrary IV. The exception model covers local changes only.",
+      "status": "no_prediction_strong_repeat_constraint",
+      "experiments": [
+        "E149",
+        "E150",
+        "E152",
+        "E155"
+      ],
+      "result": {
+        "visited": 114,
+        "prediction": [
+          0.3252,
+          0.2572,
+          0.8276,
+          0.452
+        ],
+        "caps": [
+          {
+            "cap": 59,
+            "lower": 1.2197430061367442e-72,
+            "adjusted": 4.025151920251256e-71,
+            "minimum": 0,
+            "zero_support": false
+          },
+          {
+            "cap": 4,
+            "lower": 1.3797103366546287e-48,
+            "adjusted": 4.553044110960275e-47,
+            "minimum": 0,
+            "zero_support": false
+          },
+          {
+            "cap": 0,
+            "lower": 3.5703911859778904e-27,
+            "adjusted": 1.1782290913727038e-25,
+            "minimum": 0,
+            "zero_support": false
+          }
+        ],
+        "guard": [
+          [
+            {
+              "cap": 4,
+              "lower": 6.4934755936802885e-40,
+              "adjusted": 7.792170712416347e-39,
+              "minimum": 0,
+              "zero_support": false
+            },
+            {
+              "cap": 4,
+              "lower": 5.078922345501166e-06,
+              "adjusted": 6.0947068146013996e-05,
+              "minimum": 0,
+              "zero_support": false
+            }
+          ],
+          [
+            {
+              "cap": 102,
+              "lower": 2.540720606957509e-08,
+              "adjusted": 3.048864728349011e-07,
+              "minimum": 0,
+              "zero_support": false
+            },
+            {
+              "cap": 102,
+              "lower": 0.9999908704065446,
+              "adjusted": 1.0,
+              "minimum": 0,
+              "zero_support": false
+            }
+          ]
+        ],
+        "matched": {
+          "observed": [
+            2845678,
+            97025,
+            3234,
+            4
+          ],
+          "mean": [
+            2845013.4938987796,
+            97264.42588517703,
+            3325.0760152030407,
+            2.1564312862572517
+          ],
+          "high": [
+            0.3248,
+            0.7738,
+            0.9354,
+            0.1806
+          ],
+          "low": [
+            0.6758,
+            0.227,
+            0.0672,
+            0.9236
+          ],
+          "adjusted": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      }
+    },
+    {
+      "id": "H080",
+      "claim": "A two-lag filter reveals a plaintext pair function.",
+      "basis": "Relax the running shift model.",
+      "mechanism": "Enumerate 841 linear filters and maximize suffix capacity.",
+      "success_criterion": "Pass injected calibration and test matched predictions or repeat capacity.",
+      "limits": "Reused data. Conditional bounds or finite search.",
+      "status": "tested_without_supported_decryption",
+      "experiments": [
+        "E151",
+        "E152"
+      ],
+      "result": {
+        "caps": [
+          {
+            "cap": 325,
+            "lower": 5.347714964847638e-11,
+            "adjusted": 1.7647459383997205e-09,
+            "minimum": 0,
+            "zero_support": false
+          },
+          {
+            "cap": 102,
+            "lower": 6.730123622964399e-12,
+            "adjusted": 2.2209407955782516e-10,
+            "minimum": 0,
+            "zero_support": false
+          },
+          {
+            "cap": 38,
+            "lower": 1.7836696203819953e-10,
+            "adjusted": 5.8861097472605846e-09,
+            "minimum": 0,
+            "zero_support": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "H081",
+      "claim": "A multiplicative scale follows plaintext.",
+      "basis": "Relax the running shift model.",
+      "mechanism": "Ratio suffix bounds with a sentinel after a vanishing step.",
+      "success_criterion": "Pass injected calibration and test matched predictions or repeat capacity.",
+      "limits": "Reused data. Conditional bounds or finite search.",
+      "status": "tested_without_supported_decryption",
+      "experiments": [
+        "E153",
+        "E155"
+      ],
+      "result": {
+        "caps": [
+          {
+            "cap": 78,
+            "lower": 3.360602311326514e-63,
+            "adjusted": 1.1089987627377495e-61,
+            "minimum": 0,
+            "zero_support": false
+          },
+          {
+            "cap": 3,
+            "lower": 7.722580162896157e-50,
+            "adjusted": 2.5484514537557318e-48,
+            "minimum": 0,
+            "zero_support": false
+          },
+          {
+            "cap": 0,
+            "lower": 3.5703911859778904e-27,
+            "adjusted": 1.1782290913727038e-25,
+            "minimum": 0,
+            "zero_support": false
+          }
+        ],
+        "matched": {
+          "observed": [
+            2875827,
+            103719,
+            3568,
+            3
+          ],
+          "mean": [
+            2876195.4094818966,
+            103971.30466093219,
+            3759.6905381076217,
+            2.665333066613323
+          ],
+          "high": [
+            0.5502,
+            0.7742,
+            0.9982,
+            0.491
+          ],
+          "low": [
+            0.4502,
+            0.2268,
+            0.002,
+            0.717
+          ],
+          "adjusted": [
+            1.0,
+            1.0,
+            0.352,
+            1.0
+          ]
+        }
+      }
+    },
+    {
+      "id": "H082",
+      "claim": "Visible history selects a curvature map.",
+      "basis": "Relax the running shift model.",
+      "mechanism": "Fit affine rows on one parity of pages and predict the other.",
+      "success_criterion": "Pass injected calibration and test matched predictions or repeat capacity.",
+      "limits": "Reused data. Conditional bounds or finite search.",
+      "status": "tested_without_supported_decryption",
+      "experiments": [
+        "E154"
+      ],
+      "result": {
+        "prediction": [
+          [
+            0.8734,
+            0.491
+          ],
+          [
+            0.889,
+            0.6882
+          ],
+          [
+            0.1762,
+            0.1294
+          ]
+        ]
+      }
+    },
+    {
+      "id": "H083",
+      "claim": "A plaintext marker may change the phase of a shift table persistently.",
+      "basis": "Local exceptions leave too many repeats in reference samples.",
+      "mechanism": "Count markers modulo a small integer.",
+      "success_criterion": "Require meaningful repeat capacity and injected recovery before matched transfer.",
+      "limits": "Phase is hidden. Increment after every marker only.",
+      "status": "queued_untested"
     }
   ],
-  "updated_at": "2026-11-02T16:57:03.709216+00:00",
+  "updated_at": "2026-12-16T23:18:28.527828+00:00",
   "next_queue": [
     {
-      "id": "H053",
+      "id": "H083",
       "priority": 1,
-      "task": "Benchmark exact profiling of all29 unknown initial values per candidate permutation: only first plaintext rune changes. Freeze model/initializer and fresh control criteria before testing unknown pages; explicitly retain first-rune ambiguity and no omitted source rune. Do not claim E086 covered nonzero IVs."
+      "task": "Evaluate a persistent phase counter advanced by specific plaintext markers. Derive phase-conditioned bounds and require injected recovery before prediction."
     },
     {
       "id": "H031",
       "priority": 2,
       "task": "Short-page word-frequency counterexample remains unresolved; do not extrapolate long-page capability."
+    },
+    {
+      "id": "H053",
+      "priority": 3,
+      "task": "Benchmark exact profiling of all29 unknown initial values per candidate permutation: only first plaintext rune changes. Freeze model/initializer and fresh control criteria before testing unknown pages; explicitly retain first-rune ambiguity and no omitted source rune. Do not claim E086 covered nonzero IVs."
     }
   ]
 }

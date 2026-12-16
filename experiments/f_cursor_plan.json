@@ -1,0 +1,16 @@
+{
+  "experiment": "E118-f-cursor",
+  "hypothesis": "H069",
+  "scope": "Gate before unknown searches. Reproduce LP1-03/04 DIVINITY, LP1-14/15 CIRCUMFERENCE, LP2-56 prime-minus-one directly from canonical ciphertext. Infer all compatible interruption schedules from aligned known plaintext and key. Each selected F is copied and consumes no key element. An ordinary ciphertext F still consumes a key value. Verify source manifest entries and exact re-encryption. No novelty claim.",
+  "test": "Dynamic program over exact consumed key length, include normal transition when key and plaintext agree, optional skip only for paired F. Count all paths, retain lexicographically earliest witness per cursor. Check exact final cursor set and path counts by exhaustive masks on every binary plaintext of lengths 1..7 for keys (0,1),(2,0,1),(1,2). For any two offsets s<t feasible cursor distance is every integer t-s-k, 0<=k<=number of F in [s,t). Check all distances exhaustively on binary inputs lengths 1..7. Verify that same-length equal F-free plaintext segments within one uninterrupted run at distance divisible by the period have equal ciphertext under every schedule.",
+  "controls": "Synthetic GP controls from contiguous Emerson X-XII prefixes at offsets 0,13000,26000,39000, each in LP2 page lengths with natural cuts. Python Random(3701118+i) keys of length 8,13,31,53 respectively, independent shift values per page, independent half-probability skips on plaintext F. Require true cursor path, exact inversion, and no violation of forced equalities before unknown work. Controls use lengths only. Deterministic identities with exhaustive toy comparison, no statistical decision.",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1,
+    "max_runes": 16000,
+    "max_page_runes": 1024
+  }
+}

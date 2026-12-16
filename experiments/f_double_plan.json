@@ -1,0 +1,16 @@
+{
+  "experiment": "E121-f-double",
+  "hypothesis": "H069",
+  "requires": "E118 through E120. Exploratory follow-up selected by F locations only. LP2-27 is the only page with two interior length-2 F endings. Force both to OF and both Fs to pause. Fixed additive periodic key with origin zero, signs absorbed in free key shifts. Enumerate all remaining F schedules, including the last rune. Periods 1..32. For each mask, both O shifts must agree when phases coincide. Also count feasible schedules if every plaintext F is required to pause, by forbidding any active F plaintext. Unconstrained key phases need at least one valid shift. Report per phase restrictions and no plaintext claim.",
+  "test": "Predict other non-F ciphertext slots sharing either forced phase. Score plaintext log odds vs uniform using Emerson length/offset frequencies with 29 pseudo-observations of smoothed global frequencies (add one per rune). Score only interior positions, omit both cribs and all ciphertext Fs. Maximize total log odds over masks separately per period. Store best mask, offsets and partial plaintext. Conditional null holds F sites and cribs fixed, permutes remaining nonzero runes including edge fragments. 1999 permutations, PCG64(3701210), inclusive plus-one upper tail x32. Corrects mask/period choice given this F-only selection rule, not retrospective project selection. Alpha .05. Natural text and positional dependence limitations.",
+  "controls": "Use LP2-27 cut lengths and crib sites. Draw independent words conditional on length from Emerson X-XII with replacement excluding F to isolate cursor and phase prediction. Inject both OF. Random nonzero shifts and reject if over 12 ciphertext F. Python Random(3701211+i), periods 8 and 13. Verify inversion, feasibility under strict copying, all forced predictions for true mask, positive true score and maximum exceeding 99th percentile of 199 matched nulls, seed PCG64(3701220+i). Gate before manuscript test. Maximum 12 ciphertext F, 1024 schedules, batches of 128 permutations.",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1,
+    "max_runes": 16000,
+    "max_page_runes": 1024
+  }
+}

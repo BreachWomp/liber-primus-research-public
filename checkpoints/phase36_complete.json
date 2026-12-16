@@ -1,0 +1,143 @@
+{
+  "created_at": "2026-12-11T23:09:27.553282+00:00",
+  "status": "phase36_word_boundary_constraints_no_supported_decryption",
+  "summary": "results/phase36_summary.json",
+  "report": "reports/attack_phase36_report.md",
+  "experiments": [
+    {
+      "id": "E111-boundary-transfer",
+      "output": "results/E111-boundary-transfer-03deb354fb24.json",
+      "sha256": "3f358f1c232b7ef5e575cb654e0d3a0071df5b6a8fc5c1a3879fc8aea4fb0923",
+      "fingerprint": "03deb354fb24c7457b3bdf5ea91d1c8b30ae7d8ba188d95eaf5eb692051c65b5"
+    },
+    {
+      "id": "E112-boundary-split",
+      "output": "results/E112-boundary-split-b13937c2e8ba.json",
+      "sha256": "0f35451bc6362b960ba2d65cb195761054643211c0c4a28fda5adbf192ab01bf",
+      "fingerprint": "b13937c2e8ba3cab82e0049df37e0684fe346fa5fff8904c506da3eeefc7d4e9"
+    },
+    {
+      "id": "E113-cut-specificity",
+      "output": "results/E113-cut-specificity-361ebb849b7e.json",
+      "sha256": "a8ef26910a679b12a8863055c28b8e1ece427049d28b706832d4090364ed677d",
+      "fingerprint": "361ebb849b7ea9b6ef5f0c5bdc6f9f3b61581e38e54a8006f0b43cd05feed00c"
+    },
+    {
+      "id": "E114-word-equality",
+      "output": "results/E114-word-equality-1f32f3d8bd75.json",
+      "sha256": "d59b06af1a612a5337b140fcc65d56d857ac83eb52633fa01f3333304215d30a",
+      "fingerprint": "1f32f3d8bd75bfd2d74ce4a1b83aab79bb66d889cdab35d6f4b5440878587b1a"
+    },
+    {
+      "id": "E115-state-reset",
+      "output": "results/E115-state-reset-2a3cd7b1ab23.json",
+      "sha256": "50a584125cdf32423895b6d22559ea96ecf5c1c834002f8d47ec907082f585d0",
+      "fingerprint": "2a3cd7b1ab23ce6403853871aab69c6d95f71c980106611e8d87a582ef9a6534"
+    },
+    {
+      "id": "E116-phase-equality",
+      "output": "results/E116-phase-equality-54be996496e4.json",
+      "sha256": "eae6f02855bb411eefd4c7af55196991944ca160ccb24ed49c77999568761922",
+      "fingerprint": "54be996496e4852007f3a9ddddc3c691d4ad7b9b6e1eef534ca278c4bc9fd952"
+    },
+    {
+      "id": "E117-phase-capacity",
+      "output": "results/E117-phase-capacity-48bb2b736336.json",
+      "sha256": "0e13c7a97a364ad3d823ab0aff8e8a5d249666834e178d464435b53d8f0c9b09",
+      "fingerprint": "48bb2b7363361dd92ddbd30c12a49855a966fbf36c94316529eba0c513ccd018"
+    }
+  ],
+  "failed_approaches": [
+    "E111 stopped before the manuscript because the pooled relation increased boundary hits in controls. E112 separated the checks. No E106 rule transferred after correction.",
+    "E115 partial word reset failed all three nonzero-step prediction tests."
+  ],
+  "promising_candidates": [],
+  "new_decryptions": [],
+  "tests_passed": 167,
+  "resources": {
+    "recorded_successful_experiment_runs": 1830,
+    "recorded_experiment_subprocess_wall_seconds": 17436.730248101667,
+    "phase4_wall_seconds": 878.0502581999754,
+    "phase4_budget_audit": {
+      "phase_budget_seconds": 900,
+      "E016_E017_completed_seconds": 489.05164860002697,
+      "E018_orchestration_budget_seconds": 400,
+      "termination_allowance_seconds": 2,
+      "combined_conservative_seconds": 891.051648600027,
+      "interrupted_batch": "LP2-35_39",
+      "completed_E018_pages": 35,
+      "null_pending": true,
+      "note": "400 seconds includes all E018 successful subprocesses, startup overhead and interrupted batch; do not add it again to successful E018 runtimes. The two-second allowance is conservative accounting, not measured termination time."
+    },
+    "phase5_wall_seconds": 436.11826630000724,
+    "phase5_orchestration_seconds": {
+      "selective": 245.18468569999095,
+      "feedback": 11.29065619999892,
+      "confirmation": 187.11349950000294
+    },
+    "phase6_wall_seconds": 272.8142835999315,
+    "phase7_wall_seconds": 320.63428039988503,
+    "phase8_wall_seconds": 674.7702466000046,
+    "phase9_wall_seconds": 347.3776854002208,
+    "phase10_wall_seconds": 334.77297870008624,
+    "phase11_wall_seconds": 365.3408134000492,
+    "phase12_wall_seconds": 192.48050900013186,
+    "phase13_wall_seconds": 359.5731512000784,
+    "phase14_wall_seconds": 261.9614447001368,
+    "phase15_wall_seconds": 254.22615869983565,
+    "phase16_wall_seconds": 234.44142730004387,
+    "phase17_wall_seconds": 162.74954809999326,
+    "phase18_wall_seconds": 494.1289425000432,
+    "phase19_wall_seconds": 395.4941546000191,
+    "phase20_wall_seconds": 253.68537840002682,
+    "phase21_wall_seconds": 2041.6518867003033,
+    "phase21_interrupted_budget_charge_seconds": 185.0,
+    "phase22_wall_seconds": 497.7076644001063,
+    "phase23_wall_seconds": 657.4603464000975,
+    "phase24_wall_seconds": 986.1437173004379,
+    "phase25_wall_seconds": 3004.272100100061,
+    "phase26_wall_seconds": 1983.9615841004415,
+    "phase27_wall_seconds": 349.58306270005414,
+    "phase28_wall_seconds": 193.2789307999774,
+    "phase29_wall_seconds": 28.110665899992455,
+    "phase30_wall_seconds": 243.6256878997665,
+    "phase30_supervised_seconds_including_preflight_failure": 295.176214199746,
+    "phase31_wall_seconds": 255.93216289987322,
+    "phase31_supervised_seconds": 312.747960099834,
+    "phase32_wall_seconds": 22.709172699978808,
+    "phase32_supervised_seconds": 40.09664730002987,
+    "phase33_wall_seconds": 14.396164900012081,
+    "phase33_supervised_seconds": 19.821053800027585,
+    "phase34_wall_seconds": 20.55144609999843,
+    "phase34_supervised_seconds": 26.098878600052558,
+    "phase35_wall_seconds": 34.367004900064785,
+    "phase35_supervised_seconds": 39.09302580001531,
+    "phase36_wall_seconds": 19.791117500019027,
+    "phase36_supervised_seconds": 24.830899799999315
+  },
+  "next_queue": [
+    {
+      "id": "H069",
+      "priority": 1,
+      "task": "Derive exact possible phase alignments under selective F interruptions. Check known controls before testing word recurrence limits on LP2."
+    },
+    {
+      "id": "H031",
+      "priority": 2,
+      "task": "Short-page word-frequency counterexample remains unresolved; do not extrapolate long-page capability."
+    },
+    {
+      "id": "H053",
+      "priority": 3,
+      "task": "Benchmark exact profiling of all29 unknown initial values per candidate permutation: only first plaintext rune changes. Freeze model/initializer and fresh control criteria before testing unknown pages; explicitly retain first-rune ambiguity and no omitted source rune. Do not claim E086 covered nonzero IVs."
+    }
+  ],
+  "sha256": {
+    "results/phase36_summary.json": "52f52924540d5e848155e8700fc0a86db73367e543ec4c0941149de91d7ae189",
+    "reports/attack_phase36_report.md": "9869f70906b143e34e5762a6e34c5a98e0531aafbbf6dee0e6e4ee7d16afdd60",
+    "research_state.json": "275311a3bb1cb58c0cd6a5308c96f083e2029578b5f091fec39f8963eb9b0eaa",
+    "hypotheses.json": "c5a8904788c7b0180b28822fd0e650625de09e1cf4b04126326ea97b0daa7797",
+    "experiment_log.jsonl": "30db46e94bbb6a6726f74fd2c76c35e84175bea691634e42b6736f73d6564fc2",
+    "README.md": "b1f455d6a13839b0f0df4911bc1850d0fed81ea6d1683366eda048faf7060cbe"
+  }
+}

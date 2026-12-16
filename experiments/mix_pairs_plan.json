@@ -1,0 +1,15 @@
+{
+  "experiment": "E137-mix-pairs",
+  "hypothesis": "H074",
+  "requires": "E135 and E136. Use the first two differences jointly per complete interior word length 3..10, E026 LP2. Arbitrary joint shift pair chosen before sampling word. Allow per-word clock switching. Test four families of banks: Emerson I,III-IX alone, LP1 interiors alone, Emerson X-XII alone, unrestricted choice from all three. Two fixed signs. Fixed Q product q0=1/150, nonzero uniform. Fit Frank-Wolfe mixture ratio with 768 iterations 2/(t+3) from uniform shifts, 1e-14 denominator floor. Exact normalization by max expected ratio over 841 shift pairs and both clocks per bank. Use circular cross correlation for both active edges, special contributions from F holds. Multiply evidence factors over independent words. Bonferroni 8 pooled. Alternate LP2-35 cut descriptive. No independence of adjacent differences assumed within word.",
+  "controls": "Before LP2 verify all 841 upper constraints against direct weighted sums over every token for each component. Randomly switch signs between trials, banks within joint model, shifts and clocks within trial. PCG64(4013700+case index). 100 null and 100 Q pagesets per model and sign, exact observed length counts. Require <=5/100 false rejections each and at least 50/100 Q rejections for Emerson training bank in each sign. If no power for arbitrary bank report it. No retuning.",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1,
+    "max_runes": 16000,
+    "max_page_runes": 1024
+  }
+}

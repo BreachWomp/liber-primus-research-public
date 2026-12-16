@@ -1,0 +1,18 @@
+{
+  "experiment": "E097-marker",
+  "hypothesis": "H060",
+  "rule": "For each adjacent repeat, the SECOND rune is the candidate marker site. Work on LP2-00..55. No joins, no wrap. Keep page-initial rune in lexical indexing but omit it from the test. Pinned E026 segment endpoints. LP2-50 numeric retained. Discovery even pages, frozen transfer odd. E001 and E096 previously used these pages.",
+  "model": "Emerson GP training I, III-IX, split tokens as E030. For every (word length, zero-based position), posterior predictive categorical probabilities (counts + 20*global)/(total + 20), global frequencies add 0.5. For each of all 29 marker hypotheses use independent Bernoulli odds conditional on exact observed marker count per page. Log LR against uniform subsets is sum log odds - log elementary symmetric polynomial of odds of degree k + log binomial(n,k). Sum over pages. Ties lowest GP index. No text-frequency fit to LP2.",
+  "null": "Within every page sample exactly k distinct sites uniformly without replacement, first rune excluded. Equivalent to uniform independent difference symbols conditional on zero count, no rune marginal claim. Fixed lengths and boundaries. Python Random(seed+split). Full maximum over markers on each discovery draw. Frozen odd score one-sided. Plus-one upper tails including ties at 1e-8, both <=.05 required. Unknown 9999 draws, seed 3403097. Report all score vectors and site records with original layout offsets, descriptive positions only.",
+  "controls": "Emerson X-XII held out of fit, previously inspected. Flatten words in source order. Four windows at offsets 0,13000,26000,39000, each cut into LP2 page lengths. Treat page edges as lexical cuts. For each window inject each of NG, IA, EA using E096 prime, +1, skip zeros and offset 11. Verify inverse and exact site identity, 199 draws seeds 3401097+2*(3*window+marker_index). Require >=9/12 exact marker winners passing both tails and >=2/4 for each marker before LP2. No power guarantees on other letters.",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1,
+    "max_runes": 16000,
+    "max_page_runes": 1024,
+    "max_events_per_page": 64
+  }
+}

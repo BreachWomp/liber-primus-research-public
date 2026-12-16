@@ -1,0 +1,19 @@
+{
+  "experiment": "E110-pair-fixed",
+  "window_correction_before_launch": "Each trial spans 1903 symbols. No disjoint contiguous 1903-symbol slot remains within a 6500-symbol stride after the first two windows. Override the proposed offsets by taking 1903 symbols per case in sequence from the ordered complement of all 16 earlier windows (concatenate the available contiguous pieces). Disjoint from E108 and E109, with artificial joins. Four fixed-relation trials reuse the new text but use separate 8-element keys from Random(3515100+i).",
+  "hypothesis": "H065",
+  "reason": "E109 fully recovered a shifted benchmark, but RNG seeds overlap E108 by seven keys used with different rules. Diagnose E109 on the E108 cases (changed estimator, no E108 rerun), and evaluate fresh seeds on disjoint text ranges relative to E108 and E109. E107 local relation won neither cipher fit. Test its reversible multiplicative version directly.",
+  "controls": "Apply E109 as frozen to the eight E108 inputs with 499 draws PCG64 3510100+i. Separately, eight new E109 trials with Python Random(3511100+i) x8 keys uniform 1..28, offsets 4600+i*6500 in X-XII. Check windows for overlap with E108 and E109 before running and shift to 4650+i*6500 if required. Same relations and mode order. Require >=6/8 exact full transfer passes and all modes represented on fresh set. Legacy diagnostic only. Held text historically reused outside these runs.",
+  "fixed": "Force natural order (a,b)=(8,19) on LP2-15..22, use inverse relation (11,23) on reverse processing (check algebra). Same period range 1..8, both cursor rules and directions. For each of 32 choices score up to top 4096 ranked multiplicative keys by E109 conditional residual proxy in training, select by natural bigram score on nonzero steps. Tie by mode, period, key rank. Frozen odd transfer on LP2-15,17,21 with all repeat sites fixed. E107 selected from within-word zero masks, unchanged under this null. Earlier nonzero tests have used these pages, so exploratory only.",
+  "null": "PCG64 seed 3512100 for new benchmark transfers +i, seed 3513100 for fixed target 1999 draws. E109 conditional permutation. Require Bonferroni 21 as in E109. Known-rule verification in four fresh target controls: use same fresh text and keys i=0,2,4,6 but replace relation by forward (8,19) or inverse in reverse. Require >=3/4 exact and adjusted transfer before target. Null draws 499 PCG64 seeds 3514100+i.",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1,
+    "max_runes": 16000,
+    "max_page_runes": 1024,
+    "max_keys": 4096
+  }
+}

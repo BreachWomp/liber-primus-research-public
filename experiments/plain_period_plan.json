@@ -1,0 +1,17 @@
+{
+  "experiment": "E148-plain-period",
+  "hypothesis": "H078",
+  "test": "Per-page free table for each phase i mod T, arbitrary page phase origin. One common T in 2..64, each page chooses raw or step. Excess of overlapping L-grams within start residue forces at least that excess in length L-1 suffixes. Sum larger cap per page. L=4,5 pooled only. 126 cases.",
+  "null": "Each page independent uniform contiguous slice of E123 X-XII of same length. Exact convolved lower tails, Bonferroni 126. Also report full contiguous volume exceedance counts (lower tail) across every possible single nonwrapping book start, no independence across pages. Both models separately adjusted and shown.",
+  "controls": "For each T use a fixed E123 window (T mod 4), random page-specific phase tables, alternating raw and differences, random page phase and sign. Require full inversion and bound in actual mode and compare rolling counts with literal splitting.",
+  "seed": 4114800,
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1,
+    "max_runes": 16000,
+    "max_page_runes": 1024
+  }
+}

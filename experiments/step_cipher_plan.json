@@ -1,0 +1,18 @@
+{
+  "experiment": "E096-step-cipher",
+  "hypothesis": "H059",
+  "basis": "E092/E093 leave repeat suppression as the clear adjacency feature. A zero step may encode a literal rare plaintext rune regardless of key. NG, IA, EA chosen adaptively by approximate Emerson marginal agreement with the E001 repeat rate. Highly exploratory.",
+  "mechanism": "Pagewise D[i]=C[i]-C[i-1] mod 29 with IV 0, including position zero. If D=0 decode the marker. Else take the sorted GP alphabet minus the marker at rank (D-1+sign*schedule[j]+offset) mod 28. Increment j for every position or nonzero only. Reset j=0 on every page. Schedules j and prime[j]-1 starting with 2. Invert by rank subtraction and cumulative addition. One common rule on all unknown pages.",
+  "search": "Even LP2 pages for discovery. Cartesian order marker 21,27,28 then sign -1,+1 then schedule linear,prime then skip zeros False,True then offset 0..27. First maximizing sum of within-page GP bigram log probabilities with row-wise .5 smoothing on Emerson I,III-IX (across words, no paragraph joins). No initial log term, no cross-page edge. Save full outputs and inverses for all rune pages. Retain numeric LP2-50.",
+  "null": "Discovery conditional random phase: independently translate all nonzero step ranks of each page by one uniform mod28 amount, leave zeros fixed. This rotates offset score columns exactly. Reoptimize all 672 rules on every draw. On odd pages use only the frozen winner and independently uniformly permute nonzero D values on each page keeping zeros fixed, preserving the complete multiset, final rune and internal double positions. Recompute the fixed score. Both upper plus-one tails including ties at 1e-7 must be <=.05. Distinct null assumptions. Odd pages already examined in this project. Unknown 9999 draws per partition with PCG64 seeds 3306096 and 3306097. No project-wide claim.",
+  "controls": "Emerson X-XII contiguous stream distributed in LP2 page lengths starting at 0,13000,26000. Inject (21,-1,linear,False,4),(27,+1,prime,True,21),(28,-1,prime,False,8). Require exact rules, all runes recovered and both tests <=.05 on each. 199 draws seeds PCG64 3307096+2*i+split. For all odd permutations use successive rng.permuted matrices by page, shape draws x count(nonzero).",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1,
+    "max_runes": 16000,
+    "max_page_runes": 1024
+  }
+}

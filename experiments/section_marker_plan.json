@@ -1,0 +1,15 @@
+{
+  "experiment": "E100-section-marker",
+  "hypothesis": "H060",
+  "context": "Exploratory follow-up. E098 allows new parameters on every page, while E097 uses a single marker. Freeze the two nonoverlapping section partitions from E012 before aggregating any section scores. They are transcription groupings, not authenticated cipher boundaries.",
+  "mechanism": "Exactly E098 83 retained edges with both endpoints in interior segments, 12 per-page log likelihood ratios. In each section choose one of the 12 marker, direction and lexical probability models. Evaluate E012 first nine groups (00..53 plus separate 54..55), and first seven plus last (40..55 united). LP2-50 contributes zero. Sum score vectors before maximizing within sections. Maximize over the two partitions. This is a union of model laws, not two separate significance tests.",
+  "test": "Composite upper bound as E098 exp(min(0,envelope)). Report separate descriptive profiles for original shared marker, section-specific and per-page choices on identical retained sites. Require <=.05 for rejection under the specified conditional products. Interpret adaptively, no project-wide p. No evidence of plaintext from high scores. Algebraic calibration, no random draws.",
+  "controls": "Four fixed windows as E098. Alternate the two partitions by window number. Section i uses marker (NG,IA,EA)[(i+window)%3], earlier if i+window odd else later, one parameter per section. Use E098 lexical clipping. Require all bounds >.05 and exact coverage of page identifiers before manuscript.",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1
+  }
+}

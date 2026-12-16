@@ -1,0 +1,15 @@
+{
+  "experiment": "E144-plain-sections",
+  "hypothesis": "H077",
+  "requires": "E142. Test independent free plaintext-indexed tables by each of ten E012 candidate sections, one fixed IV of zero at each page. For each section reserve last rune page as test, except for 2-page scope where shorter page still test LP2-55. Before any real-data scoring, 2 synthetic independent controls per section in the same page lengths with E123 natural plaintext from windows (j+i)%4. j zero-based section, i=0,1. Python Random(4114400+2*j+i) uniform shifts, signs (-1)**(j+i), difference for i=0 raw for i=1. Try four families jointly E142 beam 64 unchanged. Compute held p and accuracy. Require exact full training text with visited shifts, correct mode/sign and p<=.01 on both controls to enable scope. Report missing states and held out errors explicitly. Conditional upper tail 199 shuffles PCG64(4114500+2*j+i).",
+  "test": "Only enabled groups go forward, transfer to final page without refitting. Use PCG64(4114600+j), 4999 shuffles E142 procedure, plus-one p x10 regardless of eligible count. Record unvisited fitted slots. Run controls then tests, at most 180 seconds, stop with gate false if none enabled. Group definitions are hypothetical, reused material. Numeric LP2-50 kept.",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1,
+    "max_runes": 16000,
+    "max_page_runes": 1024
+  }
+}

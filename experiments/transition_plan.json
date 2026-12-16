@@ -1,0 +1,18 @@
+{
+  "hypothesis": "H056",
+  "experiment": "E092-affine-transitions",
+  "scope": "All canonical LP2-00 to LP2-55 in source order. LP2-50 numeric retained. Discovery even page numbers, transfer odd. Within each page concatenate runes, no wrap or page joins. All unequal adjacent pairs, including across lexical cuts. Reused project material.",
+  "score": "For all 811 nonidentity (a,b), a=1..28, b=0..28, count y=a*x+b modulo 29. Exclude equal edges even at fixed points. With N unequal edges, m=29 if a=1 else 28, residual numerator R=812*hits-N*m. Select max |R| on even pages, tie ascending (a,b), sign positive for zero. Test the fixed signed R on odd pages even if discovery fails, diagnostic only in that case. No selection on odd pages.",
+  "null": "Independent uniform bijection of the 29 labels per page per replicate. Retains positions, equality, layout and full directed graph up to labels. Conditional expected hits N*m/812. NumPy PCG64 permuted last axis in batches of 64, inverse label interpretation. Refit all maps and signs per discovery draw. Frozen one-sided transfer. Count ties and use (1+exceedances)/(draws+1). Both p<=0.05 required. Unknown 9999 draws per partition with seeds 3303092,3303093. Within-family inference only.",
+  "controls": "Four synthetic Markov sequences per page length with Python Random(3301092+i) in source page order. Start uniform. For (a,b,weight) in [(1,7,0),(28,5,0),(9,2,3),(1,19,3)] sample next rune by randrange on ascending labels with integer weight 1 except equal weight 0 and unequal target label weight as given. Zero weight suppresses, three enriches. Require exact recovery of relation and direction and both p<=.05 in all four, 199 draws per split with seeds 3302092+2*i+split. Positive controls only demonstrate these effect sizes.",
+  "limits": "The test may also respond to stable cross-page rune marginals. A positive requires an additional matched check before interpreting. No implication of independent historical validation or decryption.",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1,
+    "max_runes": 16000,
+    "max_page_runes": 1024
+  }
+}

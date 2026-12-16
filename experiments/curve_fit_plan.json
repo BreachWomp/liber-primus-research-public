@@ -1,0 +1,16 @@
+{
+  "experiment": "E149-curve-fit",
+  "hypothesis": "H079",
+  "test": "Fit P_i=sign*(C_i-2C_prev+C_prevprev)+K[P_prev] mod 29, page initial C, step and P zero. E142 beam 64 on first steps, try signs blind, assign zero to unseen. Require 3/4 exact control train and test, visited K exact and p<=.01 including both signs. Then E143 four folds, Bonferroni 4, reserved pages only. Require corrected p<=.05, stable rule and coherent text to advance. Retain numeric LP2-50.",
+  "controls": "E123 windows 0..3, reserve page mod 4 equals window, sign alternating from +. Random(4214900+i) uniform tables, permutation in last control. Inject by integrating a running shift updated from previous plaintext. Full round trips.",
+  "null": "Permute nonzero first steps within each reserved page, holding initial ciphertext and all zero step positions fixed. Difference again after shuffling. Inclusive plus one, PCG64(4214910+i) 199 shuffles on controls, 4999 on unknowns PCG64(4214920+i).",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1,
+    "max_runes": 16000,
+    "max_page_runes": 1024
+  }
+}

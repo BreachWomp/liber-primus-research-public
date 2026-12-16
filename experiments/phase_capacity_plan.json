@@ -1,0 +1,15 @@
+{
+  "experiment": "E117-phase-capacity",
+  "hypothesis": "H067",
+  "scope": "Follow-up to E116. No random null, no discovery decisions. Deterministic upper bound on occurrences of any one two-rune plaintext token, or any fixed set of five such tokens, assuming the same per-page length- and phase-specific word map throughout all scored occurrences. THE under GP (TH,E) is a named example. Also report length 3. Every period 1..64, both clocks, primary and alternate LP2-35 layouts. Complete E026 interiors only.",
+  "proof": "Within each page, length and phase, r named plaintext types can occupy at most r different ciphertext categories. Sum sizes of r largest ciphertext classes in each bucket. No independence, injectivity, corpus or language assumptions in the bound. Deterministic map needed. No inference solely from overlap with corpus frequencies.",
+  "benchmarks": "Record empirical actual top-one and top-five global token masses from eligible LP1 and training Emerson. Compare the bound to contiguous held-out English with intact dependencies, using the three E114 windows and LP1 eligible fixtures with actual cuts. Count raw equality pairs for lengths 2..8 stratified by phase, both clocks 1..64. Words kept in natural order. Descriptive only, four texts differ in word length composition and LP1 is short. For calibration transform all words with reversible per-bucket shifts 1+(page ordinal+phase+length) mod28, verify inequalities for all selected token sets and equality of collision totals. All cases deterministic, no random seeds.",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1,
+    "max_runes": 16000
+  }
+}

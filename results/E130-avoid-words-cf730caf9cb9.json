@@ -1,0 +1,682 @@
+{
+  "cases": [
+    {
+      "hold": false,
+      "models": {
+        "2": {
+          "n": 13735,
+          "forced": 0,
+          "lower": 0,
+          "witness": [
+            3
+          ],
+          "upper": 0,
+          "exact": true,
+          "nodes": 0
+        },
+        "3": {
+          "n": 10987,
+          "forced": 0,
+          "lower": 3,
+          "witness": [
+            0,
+            16
+          ],
+          "upper": 3,
+          "exact": true,
+          "nodes": 0
+        },
+        "4": {
+          "n": 7390,
+          "forced": 0,
+          "lower": 64,
+          "witness": [
+            0,
+            18,
+            7
+          ],
+          "upper": 64,
+          "exact": true,
+          "nodes": 3
+        },
+        "5": {
+          "n": 5047,
+          "forced": 0,
+          "lower": 76,
+          "witness": [
+            0,
+            13,
+            22,
+            4
+          ],
+          "upper": 76,
+          "exact": true,
+          "nodes": 7
+        },
+        "6": {
+          "n": 4086,
+          "forced": 0,
+          "lower": 104,
+          "witness": [
+            0,
+            22,
+            22,
+            22,
+            23
+          ],
+          "upper": 104,
+          "exact": true,
+          "nodes": 36
+        },
+        "7": {
+          "n": 2843,
+          "forced": 0,
+          "lower": 84,
+          "witness": [
+            0,
+            13,
+            22,
+            22,
+            22,
+            23
+          ],
+          "upper": 84,
+          "exact": true,
+          "nodes": 40
+        },
+        "8": {
+          "n": 1929,
+          "forced": 0,
+          "lower": 84,
+          "witness": [
+            0,
+            13,
+            8,
+            7,
+            4,
+            18,
+            23
+          ],
+          "upper": 84,
+          "exact": true,
+          "nodes": 190
+        },
+        "9": {
+          "n": 1403,
+          "forced": 0,
+          "lower": 41,
+          "witness": [
+            0,
+            13,
+            22,
+            0,
+            18,
+            17,
+            18,
+            23
+          ],
+          "upper": 41,
+          "exact": true,
+          "nodes": 122
+        },
+        "10": {
+          "n": 834,
+          "forced": 0,
+          "lower": 19,
+          "witness": [
+            0,
+            22,
+            22,
+            8,
+            18,
+            22,
+            26,
+            16,
+            23
+          ],
+          "upper": 19,
+          "exact": true,
+          "nodes": 95
+        },
+        "11": {
+          "n": 473,
+          "forced": 0,
+          "lower": 0,
+          "witness": [
+            0,
+            13,
+            22,
+            4,
+            3,
+            2,
+            12,
+            10,
+            16,
+            19
+          ],
+          "upper": 11,
+          "exact": false,
+          "nodes": 0
+        },
+        "12": {
+          "n": 201,
+          "forced": 0,
+          "lower": 0,
+          "witness": [
+            0,
+            3,
+            4,
+            8,
+            4,
+            4,
+            13,
+            13,
+            0,
+            4,
+            4
+          ],
+          "upper": 0,
+          "exact": true,
+          "nodes": 0
+        },
+        "13": {
+          "n": 93,
+          "forced": 0,
+          "lower": 0,
+          "witness": [
+            0,
+            3,
+            4,
+            4,
+            14,
+            0,
+            0,
+            0,
+            1,
+            1,
+            12,
+            2
+          ],
+          "upper": 0,
+          "exact": true,
+          "nodes": 0
+        },
+        "14": {
+          "n": 35,
+          "forced": 0,
+          "lower": 0,
+          "witness": [
+            0,
+            2,
+            3,
+            0,
+            2,
+            4,
+            0,
+            0,
+            0,
+            0,
+            2,
+            1,
+            1
+          ],
+          "upper": 0,
+          "exact": true,
+          "nodes": 0
+        }
+      },
+      "trials": [
+        {
+          "hits": 29,
+          "adjusted": 1.0
+        },
+        {
+          "hits": 0,
+          "adjusted": 2.9836631821127754e-13
+        }
+      ],
+      "external": [
+        {
+          "n": 2986,
+          "hits": 33
+        },
+        {
+          "n": 2953,
+          "hits": 33
+        },
+        {
+          "n": 2939,
+          "hits": 42
+        },
+        {
+          "n": 2984,
+          "hits": 34
+        }
+      ],
+      "powered": true,
+      "unknown": {
+        "pooled": {
+          "n": 2737,
+          "hits": 59,
+          "expected": 31.509127440871765,
+          "adjusted": 1.0
+        },
+        "LP2-00_02": {
+          "n": 149,
+          "hits": 2,
+          "expected": 1.8843311683577202,
+          "adjusted": 1.0
+        },
+        "LP2-03_07": {
+          "n": 241,
+          "hits": 4,
+          "expected": 2.8199141102154064,
+          "adjusted": 1.0
+        },
+        "LP2-08_14": {
+          "n": 361,
+          "hits": 7,
+          "expected": 3.988725196706347,
+          "adjusted": 1.0
+        },
+        "LP2-15_22": {
+          "n": 407,
+          "hits": 10,
+          "expected": 4.653444738668844,
+          "adjusted": 1.0
+        },
+        "LP2-23_26": {
+          "n": 214,
+          "hits": 9,
+          "expected": 2.6482864601001896,
+          "adjusted": 1.0
+        },
+        "LP2-27_32": {
+          "n": 305,
+          "hits": 6,
+          "expected": 3.2001734784519797,
+          "adjusted": 1.0
+        },
+        "LP2-33_39": {
+          "n": 357,
+          "hits": 8,
+          "expected": 4.132761051931753,
+          "adjusted": 1.0
+        },
+        "LP2-40_53": {
+          "n": 641,
+          "hits": 12,
+          "expected": 7.365372657809641,
+          "adjusted": 1.0
+        },
+        "LP2-54_55": {
+          "n": 62,
+          "hits": 1,
+          "expected": 0.8161185786298841,
+          "adjusted": 1.0
+        },
+        "LP2-40_55": {
+          "n": 703,
+          "hits": 13,
+          "expected": 8.181491236439525,
+          "adjusted": 1.0
+        }
+      },
+      "alternate": {
+        "n": 2737,
+        "hits": 59,
+        "expected": 31.50940049083991,
+        "adjusted": 1.0
+      }
+    },
+    {
+      "hold": true,
+      "models": {
+        "2": {
+          "n": 13735,
+          "forced": 0,
+          "lower": 0,
+          "witness": [
+            3
+          ],
+          "upper": 0,
+          "exact": true,
+          "nodes": 0
+        },
+        "3": {
+          "n": 10987,
+          "forced": 16,
+          "lower": 18,
+          "witness": [
+            0,
+            16
+          ],
+          "upper": 18,
+          "exact": true,
+          "nodes": 0
+        },
+        "4": {
+          "n": 7390,
+          "forced": 0,
+          "lower": 92,
+          "witness": [
+            18,
+            18,
+            7
+          ],
+          "upper": 92,
+          "exact": true,
+          "nodes": 10
+        },
+        "5": {
+          "n": 5047,
+          "forced": 8,
+          "lower": 115,
+          "witness": [
+            0,
+            13,
+            18,
+            4
+          ],
+          "upper": 115,
+          "exact": true,
+          "nodes": 18
+        },
+        "6": {
+          "n": 4086,
+          "forced": 48,
+          "lower": 147,
+          "witness": [
+            0,
+            22,
+            22,
+            22,
+            23
+          ],
+          "upper": 147,
+          "exact": true,
+          "nodes": 40
+        },
+        "7": {
+          "n": 2843,
+          "forced": 43,
+          "lower": 132,
+          "witness": [
+            0,
+            13,
+            18,
+            22,
+            22,
+            16
+          ],
+          "upper": 132,
+          "exact": true,
+          "nodes": 67
+        },
+        "8": {
+          "n": 1929,
+          "forced": 35,
+          "lower": 108,
+          "witness": [
+            0,
+            13,
+            18,
+            0,
+            4,
+            18,
+            16
+          ],
+          "upper": 108,
+          "exact": true,
+          "nodes": 108
+        },
+        "9": {
+          "n": 1403,
+          "forced": 21,
+          "lower": 59,
+          "witness": [
+            0,
+            13,
+            22,
+            0,
+            18,
+            17,
+            18,
+            19
+          ],
+          "upper": 59,
+          "exact": true,
+          "nodes": 74
+        },
+        "10": {
+          "n": 834,
+          "forced": 22,
+          "lower": 43,
+          "witness": [
+            0,
+            18,
+            18,
+            21,
+            18,
+            27,
+            18,
+            16,
+            16
+          ],
+          "upper": 43,
+          "exact": true,
+          "nodes": 245
+        },
+        "11": {
+          "n": 473,
+          "forced": 8,
+          "lower": 8,
+          "witness": [
+            0,
+            13,
+            22,
+            4,
+            3,
+            0,
+            12,
+            10,
+            16,
+            8
+          ],
+          "upper": 17,
+          "exact": false,
+          "nodes": 0
+        },
+        "12": {
+          "n": 201,
+          "forced": 5,
+          "lower": 5,
+          "witness": [
+            0,
+            3,
+            4,
+            8,
+            4,
+            4,
+            13,
+            13,
+            0,
+            4,
+            4
+          ],
+          "upper": 5,
+          "exact": true,
+          "nodes": 0
+        },
+        "13": {
+          "n": 93,
+          "forced": 0,
+          "lower": 0,
+          "witness": [
+            0,
+            3,
+            4,
+            4,
+            14,
+            0,
+            0,
+            0,
+            1,
+            1,
+            4,
+            2
+          ],
+          "upper": 0,
+          "exact": true,
+          "nodes": 0
+        },
+        "14": {
+          "n": 35,
+          "forced": 0,
+          "lower": 0,
+          "witness": [
+            0,
+            2,
+            3,
+            0,
+            2,
+            4,
+            0,
+            0,
+            0,
+            0,
+            2,
+            1,
+            1
+          ],
+          "upper": 0,
+          "exact": true,
+          "nodes": 0
+        }
+      },
+      "trials": [
+        {
+          "hits": 49,
+          "adjusted": 1.0
+        },
+        {
+          "hits": 0,
+          "adjusted": 1.1863212747057138e-20
+        }
+      ],
+      "external": [
+        {
+          "n": 2986,
+          "hits": 46
+        },
+        {
+          "n": 2953,
+          "hits": 49
+        },
+        {
+          "n": 2939,
+          "hits": 39
+        },
+        {
+          "n": 2984,
+          "hits": 45
+        }
+      ],
+      "powered": true,
+      "unknown": {
+        "pooled": {
+          "n": 2737,
+          "hits": 59,
+          "expected": 48.06113954748381,
+          "adjusted": 1.0
+        },
+        "LP2-00_02": {
+          "n": 149,
+          "hits": 2,
+          "expected": 2.8805271633909615,
+          "adjusted": 1.0
+        },
+        "LP2-03_07": {
+          "n": 241,
+          "hits": 4,
+          "expected": 4.336390440363691,
+          "adjusted": 1.0
+        },
+        "LP2-08_14": {
+          "n": 361,
+          "hits": 7,
+          "expected": 6.127847240632445,
+          "adjusted": 1.0
+        },
+        "LP2-15_22": {
+          "n": 407,
+          "hits": 10,
+          "expected": 7.052525286706261,
+          "adjusted": 1.0
+        },
+        "LP2-23_26": {
+          "n": 214,
+          "hits": 9,
+          "expected": 3.9908428078381823,
+          "adjusted": 1.0
+        },
+        "LP2-27_32": {
+          "n": 305,
+          "hits": 6,
+          "expected": 5.022234800068058,
+          "adjusted": 1.0
+        },
+        "LP2-33_39": {
+          "n": 357,
+          "hits": 8,
+          "expected": 6.318359754654498,
+          "adjusted": 1.0
+        },
+        "LP2-40_53": {
+          "n": 641,
+          "hits": 12,
+          "expected": 11.127854154391118,
+          "adjusted": 1.0
+        },
+        "LP2-54_55": {
+          "n": 62,
+          "hits": 1,
+          "expected": 1.2045578994385961,
+          "adjusted": 1.0
+        },
+        "LP2-40_55": {
+          "n": 703,
+          "hits": 13,
+          "expected": 12.332412053829714,
+          "adjusted": 1.0
+        }
+      },
+      "alternate": {
+        "n": 2737,
+        "hits": 59,
+        "expected": 48.06277784729268,
+        "adjusted": 1.0
+      }
+    }
+  ],
+  "numeric": {
+    "id": "LP2-50",
+    "edition": "LP2",
+    "page": 50,
+    "complete_page": 67,
+    "runes": "",
+    "text_with_layout": "2M\t0w\t3L\t3D\t2r\t0S\t1p\t15\n3V\t3e\t3I\t0n\t3u\t1O\t0u\t0Z\n3g\t2U\t1C\t0Y\t1N\t3n\t0W\t3Q\n22\t13\t0V\t3c\t0E\t34\t0W\t1t\n1D\t2N\t3H\t47\t0s\t2p\t0Z\t34\n0g\t3v\t1Q\t0s\t0D\t0K\t2h\t3D\n3L\t2x\t1Q\t20\t2n\t2L\t1C\t2p\n0A\t29\t3r\t0D\t45\t0k\t2e\t2W\n25\t3U\t1W\t2r\t46\t2s\t2X\t39\n3p\t0X\t0E\t1q\t0q\t4B\t49\t48\n3r\t3b\t3C\t1M\t1j\t0l\t4A\t48\n40\t3m\t4E\t0s\t2s\t1v\t3T\t0I\n3t\t2B\t2k\t2t\t2O\t0e\t2l\t1L",
+    "layout_scheme": "relikd_literal",
+    "source_refs": [
+      "relikd:pages/p40-53.txt",
+      "iddqd:liber-primus__transcription--master/liber-primus__transcription--master.txt"
+    ],
+    "status": "non_rune",
+    "image_ref": "https://raw.githubusercontent.com/scream314/cicada3301/10733feb487bb8beb9966d534727ee5897aa54fc/assets/2014/liber-primus-complete/67.jpg",
+    "transcription_agreement": true,
+    "rune_count": 0,
+    "runes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "gate_passed": true,
+  "new_decryptions": []
+}

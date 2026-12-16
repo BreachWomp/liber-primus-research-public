@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "project": "Liber Primus Research",
-  "status": "thirtyfirst_batch_difference_substitution_no_supported_decryption",
+  "status": "phase42_running_shifts_no_supported_decryption",
   "primary_objective": "Attempt a previously unknown independently reproducible decryption; never fabricate a success.",
   "secondary_objective": "Produce documented falsifiable research findings.",
   "new_decryptions": [],
   "session_budget": {
-    "phase": "thirtyfirst fixed-IV difference substitution",
-    "max_compute_wall_seconds": 1800,
+    "phase": "42 second differences and running shifts",
+    "max_compute_wall_seconds": 900,
     "max_experiment_wall_seconds": 180,
     "memory_ceiling_mib": 768,
     "workers": 1,
@@ -10795,30 +10795,443 @@
       "output": "results/E086-null-LP2-02-18-e6309233da95.json",
       "sha256": "baf6b80d6e053900369451895175334a818f69bf2c0e8ad8b8742ddd910b058d",
       "fingerprint": "e6309233da95b252271b4d1b511bd48f8233d73f3cf13ad0d7c2e31285182d00"
+    },
+    {
+      "id": "E087-word-orbits",
+      "output": "results/E087-word-orbits-8d0413676e99.json",
+      "sha256": "4088022129681933f21cc6ee2085b743a23a590b5b9d93324ab1d403a0254742",
+      "fingerprint": "8d0413676e99d92d36a4de46ecbfa1bbdbb28bf24e857782d817cf92d6bb3393"
+    },
+    {
+      "id": "E088-word-orbits",
+      "output": "results/E088-word-orbits-1cb82c45f4b0.json",
+      "sha256": "1ce4d93724edf5a17c388de98a135e30b8d05c79745710965748a5162bc7db7c",
+      "fingerprint": "1cb82c45f4b094ff62b260250ab3001af7053d4556825e5f2f0aae0c78e11c80"
+    },
+    {
+      "id": "E089-short-transfer",
+      "output": "results/E089-short-transfer-856de0cbf9f2.json",
+      "sha256": "0e86f360698a2846ffcaacda585d8bfff0c791d0d777d66b0521d00f54012f3b",
+      "fingerprint": "856de0cbf9f2b57b060ad1662be419497245f0e66a42d51fd59fd1f036efd8cd"
+    },
+    {
+      "id": "E090-page-stream",
+      "output": "results/E090-page-stream-2b2de76c86e2.json",
+      "sha256": "61f8208969b622e0115c1c0d49ba8638d22be7b62583fc287727e256f70d123c",
+      "fingerprint": "2b2de76c86e2d18f8c6de838f4d421bbe7f7c1b6021938eba9642dc436d22325"
+    },
+    {
+      "id": "E091-stream-transfer",
+      "output": "results/E091-stream-transfer-d567e0f7f8b4.json",
+      "sha256": "ab4c0aa39133599bdb395b6e9bda3964d5fd222ea28d91a79983aba8bd58d570",
+      "fingerprint": "d567e0f7f8b452ef33fe0b9959f02c44dcc2781770463327c3b93a8dcf85e2c6"
+    },
+    {
+      "id": "E092-affine-transitions",
+      "output": "results/E092-affine-transitions-8f08613e3679.json",
+      "sha256": "8c73dd76c9bd9388766b31fb733c832fb04f67a2a1a10170f014bce1a2e9b52c",
+      "fingerprint": "8f08613e36790b244137efd50eb9076ba76ca5894d2ee1c2a45151db9c8d1a8b"
+    },
+    {
+      "id": "E093-transition-profile",
+      "output": "results/E093-transition-profile-830868df9785.json",
+      "sha256": "50554994e49b038c0eff18b7d666f7404df0af28a8d61867062e91e3af5bb693",
+      "fingerprint": "830868df978518e869ebc10bcc2bc6567c09e80f9a70c5ed317b1a09cd1b32d7"
+    },
+    {
+      "id": "E094-collision-bound",
+      "output": "results/E094-collision-bound-84270eb96cc6.json",
+      "sha256": "9e84058132e06e379828401497c075a9df258fa0b5551b72c8faa0ccc0210225",
+      "fingerprint": "84270eb96cc6351979edab1be4773525257ad2592af90d6b5d70a4d264b2e041"
+    },
+    {
+      "id": "E095-layout-collisions",
+      "output": "results/E095-layout-collisions-7da2d7109560.json",
+      "sha256": "189d6d78b6fdedf6f944009a43a5e003e0f21360fe53e2bb6c1108d76ead96b0",
+      "fingerprint": "7da2d71095602c755adeab48c535e6c29bc17025ada7c70639868343ad71d975"
+    },
+    {
+      "id": "E096-step-cipher",
+      "output": "results/E096-step-cipher-cc03f3a800f8.json",
+      "sha256": "a19a04dd479806e2916574d7a8ed7153ec8c40b0fb039087f7c7197d44eacb00",
+      "fingerprint": "cc03f3a800f8ac9fbbe4dfc9d8b500168d287f399b61e6cbbdb9b10c147e162e"
+    },
+    {
+      "id": "E097-marker",
+      "output": "results/E097-marker-9fe4c7211e17.json",
+      "sha256": "c2a473684ffa073499d26729ad5e238ea8cd14aa2f0f2e4ad8d693f4ae23ed24",
+      "fingerprint": "9fe4c7211e1796e8945eef56b96ee9f7152520b69a9a3da902c4862ec7f05fd5"
+    },
+    {
+      "id": "E098-marker-envelope",
+      "output": "results/E098-marker-envelope-88c0c9454bec.json",
+      "sha256": "ac3abc1509538bc81e4a5a9763419aef9cadbd281162c4168fe43374ae2e7532",
+      "fingerprint": "88c0c9454bec2c0446823a677f9831e63fc58e88df8b5e9edd912c4d27fe1c71"
+    },
+    {
+      "id": "E099-word-position",
+      "output": "results/E099-word-position-4568fc87ea0e.json",
+      "sha256": "fcaaaaa5893e356d4dabc4deb82974977313f941f943f72b7f6c596273ccfada",
+      "fingerprint": "4568fc87ea0e11803f7d1cbf5b7d966814d1807adb8afc57ae574a7015f1ec7f"
+    },
+    {
+      "id": "E100-section-marker",
+      "output": "results/E100-section-marker-b9a5515790bf.json",
+      "sha256": "8abd87fa4026564badc113cba931c727f0600eb797461e437f74dd4e1af62203",
+      "fingerprint": "b9a5515790bfe64e22d656c64a6c4e743c30c68c6e6e6a6572569f707c994038"
+    },
+    {
+      "id": "E101-local-marker",
+      "output": "results/E101-local-marker-5d8b4cf70b74.json",
+      "sha256": "de2cc19ea57d0e9b37e61b302fae2b9be46c3ffb80b2af54347e10fa19b6d71e",
+      "fingerprint": "5d8b4cf70b743e12ac28368f3ae5ee695cd3a2a92503bb520ffd7adb88ad2cca"
+    },
+    {
+      "id": "E102-marker-stress",
+      "output": "results/E102-marker-stress-c778eb86724b.json",
+      "sha256": "4b03b2c1eee1da17adcea57bc28ac78a393c989588af9efe24cf12783cc45c7e",
+      "fingerprint": "c778eb86724bd8797fde6ef9e1884c2d541e2bfcef2efb6bc4ea3f878beba551"
+    },
+    {
+      "id": "E103-reverse-marker",
+      "output": "results/E103-reverse-marker-79786211f0b8.json",
+      "sha256": "fc041cff09c9d6751a58076375eae8e9857c7eb1f36b2727d5b4817b5c5ba01f",
+      "fingerprint": "79786211f0b84e10f74ec9444871379c2aca5a78b2f1efbeb0e01af506462b66"
+    },
+    {
+      "id": "E104-interior",
+      "output": "results/E104-interior-b82d08207faa.json",
+      "sha256": "3b032a23d13d29629d21411c21bcb5c4808abf9d227f25bf5f4abf715d76b435",
+      "fingerprint": "b82d08207faa5cb158a494364e51e6dd2bed1252fe12e240e326e8347e0a7eeb"
+    },
+    {
+      "id": "E105-pair-feedback",
+      "output": "results/E105-pair-feedback-a329e78f9f48.json",
+      "sha256": "7389ac3db7840dc617421627a82e8706a8645a3bb787793020bce37e05851406",
+      "fingerprint": "a329e78f9f48170115d4e2057fac5b81b3edc2bf58ad2310c9e8cee4b3c632a5"
+    },
+    {
+      "id": "E106-pair-words",
+      "output": "results/E106-pair-words-119b185fafdf.json",
+      "sha256": "82104379ce9849e39a965bf8cee74f198e9d3512280ea4249b9cab5dec66991d",
+      "fingerprint": "119b185fafdf5bf125fdd20982b8d467c397bb3b90cd77d437457d50ec7e6c76"
+    },
+    {
+      "id": "E107-pair-local",
+      "output": "results/E107-pair-local-e734b31643a3.json",
+      "sha256": "d9146d1a88a141d542d6726a68a9c85a165474041b5b801b200fae2337438f6c",
+      "fingerprint": "e734b31643a39584eec3df4dc32ac769e7c341035386c4aa5850f4d03448399a"
+    },
+    {
+      "id": "E108-multiplicative-pair",
+      "output": "results/E108-multiplicative-pair-58d27abe49cd.json",
+      "sha256": "34f5f9ce5fe02f0f9429b0cdf6619789fdd142c9268ac65f5481b2ce5090618d",
+      "fingerprint": "58d27abe49cdc8e679e962167ef8cf5f30d8e57cdfd4fa059d5017deeabe2e3c"
+    },
+    {
+      "id": "E109-pair-refine",
+      "output": "results/E109-pair-refine-1bc0156d0c88.json",
+      "sha256": "27c09c2a7c649b07f629eb5532110950e7a5652d5beaededf0c616331735ee19",
+      "fingerprint": "1bc0156d0c88bd14030c6acf5d08bb5d7cfeb5a30a6d2bc23f255a99be82f67f"
+    },
+    {
+      "id": "E110-pair-fixed",
+      "output": "results/E110-pair-fixed-f27e3ead4ba6.json",
+      "sha256": "6206224615384958810bc5c10cfa6ce4c64a85bdeb7f2d1958f44eeb88180bd2",
+      "fingerprint": "f27e3ead4ba6eebb419d9cf4304707b130e72ade1da6797d8c91fdd7f2ee95bc"
+    },
+    {
+      "id": "E111-boundary-transfer",
+      "output": "results/E111-boundary-transfer-03deb354fb24.json",
+      "sha256": "3f358f1c232b7ef5e575cb654e0d3a0071df5b6a8fc5c1a3879fc8aea4fb0923",
+      "fingerprint": "03deb354fb24c7457b3bdf5ea91d1c8b30ae7d8ba188d95eaf5eb692051c65b5"
+    },
+    {
+      "id": "E112-boundary-split",
+      "output": "results/E112-boundary-split-b13937c2e8ba.json",
+      "sha256": "0f35451bc6362b960ba2d65cb195761054643211c0c4a28fda5adbf192ab01bf",
+      "fingerprint": "b13937c2e8ba3cab82e0049df37e0684fe346fa5fff8904c506da3eeefc7d4e9"
+    },
+    {
+      "id": "E113-cut-specificity",
+      "output": "results/E113-cut-specificity-361ebb849b7e.json",
+      "sha256": "a8ef26910a679b12a8863055c28b8e1ece427049d28b706832d4090364ed677d",
+      "fingerprint": "361ebb849b7ea9b6ef5f0c5bdc6f9f3b61581e38e54a8006f0b43cd05feed00c"
+    },
+    {
+      "id": "E114-word-equality",
+      "output": "results/E114-word-equality-1f32f3d8bd75.json",
+      "sha256": "d59b06af1a612a5337b140fcc65d56d857ac83eb52633fa01f3333304215d30a",
+      "fingerprint": "1f32f3d8bd75bfd2d74ce4a1b83aab79bb66d889cdab35d6f4b5440878587b1a"
+    },
+    {
+      "id": "E115-state-reset",
+      "output": "results/E115-state-reset-2a3cd7b1ab23.json",
+      "sha256": "50a584125cdf32423895b6d22559ea96ecf5c1c834002f8d47ec907082f585d0",
+      "fingerprint": "2a3cd7b1ab23ce6403853871aab69c6d95f71c980106611e8d87a582ef9a6534"
+    },
+    {
+      "id": "E116-phase-equality",
+      "output": "results/E116-phase-equality-54be996496e4.json",
+      "sha256": "eae6f02855bb411eefd4c7af55196991944ca160ccb24ed49c77999568761922",
+      "fingerprint": "54be996496e4852007f3a9ddddc3c691d4ad7b9b6e1eef534ca278c4bc9fd952"
+    },
+    {
+      "id": "E117-phase-capacity",
+      "output": "results/E117-phase-capacity-48bb2b736336.json",
+      "sha256": "0e13c7a97a364ad3d823ab0aff8e8a5d249666834e178d464435b53d8f0c9b09",
+      "fingerprint": "48bb2b7363361dd92ddbd30c12a49855a966fbf36c94316529eba0c513ccd018"
+    },
+    {
+      "id": "E118-f-cursor",
+      "output": "results/E118-f-cursor-0c45dc7a1ea3.json",
+      "sha256": "19af7360d9153cc3adf8e0c4e000535218b842b96dafb9b3c1f255c9a0adadb1",
+      "fingerprint": "0c45dc7a1ea30321990b0d92416f15ea3f47b03c5469ac3d388f469ca176c432"
+    },
+    {
+      "id": "E119-f-intervals",
+      "output": "results/E119-f-intervals-a180ee081bb7.json",
+      "sha256": "ebbf1784313dc2abd2fae59ddc6b6ab8630400d816bdaf04421b216edf11f14d",
+      "fingerprint": "a180ee081bb733ea00e49a60db2e8b14f197d952de1e71691304bd989c0bab86"
+    },
+    {
+      "id": "E120-f-carrier",
+      "output": "results/E120-f-carrier-ce342a8f534a.json",
+      "sha256": "eb3582c0e6ceae120537a3ee585d71ee342c0a7245ad6e4e3bf01d24d1987468",
+      "fingerprint": "ce342a8f534af35ee880f11a8e78469de889a994e3dbe741b0d8911b91943758"
+    },
+    {
+      "id": "E121-f-double",
+      "output": "results/E121-f-double-e3cc665faeeb.json",
+      "sha256": "095b486b5c9115808d4f681c559d768490576ca6a1b535eac5f8212ee551380b",
+      "fingerprint": "e3cc665faeeb563e4d1fffcc844c8527610d5e12eef4af7ab7266e2bb29c51ac"
+    },
+    {
+      "id": "E122-f-runs",
+      "output": "results/E122-f-runs-b49f08a1d913.json",
+      "sha256": "6bfa694edc7ca1278d1accea7c0f644b0a3d4be3fb551c7e67f1dbee8237d141",
+      "fingerprint": "b49f08a1d913d60b914f5f3766f90a3b2c0243012fa46a9a772aa0b5efb014d8"
+    },
+    {
+      "id": "E123-hold-gate",
+      "output": "results/E123-hold-gate-6d8cc977047c.json",
+      "sha256": "5d14852bee1a69a48be911ab3aab9253ac1c1ab936568575e2bbc29ede19b479",
+      "fingerprint": "6d8cc977047c4ace49e825fdadb34ec8adb903c29726c6617fd36c6d787d5e51"
+    },
+    {
+      "id": "E124-hold-delta",
+      "output": "results/E124-hold-delta-acec81675510.json",
+      "sha256": "548f97dc1a4fb45343303c5e8d22546170b1dfdbeb6f63c6a90c0d65bc0c6064",
+      "fingerprint": "acec816755104e1797665b08138199400a41f34a041c7d3c818ed94c99330091"
+    },
+    {
+      "id": "E125-hold-keys",
+      "output": "results/E125-hold-keys-20fe8fcba6d9.json",
+      "sha256": "ea6d313e00f8477d3817ec07fc533845af484d715dfa70d1e2fcbd1a74e34da7",
+      "fingerprint": "20fe8fcba6d974ad8811657f6742f6419aed278a5c63c987aff194526de2bfb0"
+    },
+    {
+      "id": "E126-hold-cribs",
+      "output": "results/E126-hold-cribs-ba80a717cf46.json",
+      "sha256": "b8f679e9ff2c0909664b8a098740a6d8885baab815c96b5cbec771488a32c432",
+      "fingerprint": "ba80a717cf46b0fb80607216f5676c8bbebd4a550013d15e1654be2297dedf9d"
+    },
+    {
+      "id": "E127-hold-predict",
+      "output": "results/E127-hold-predict-e42e4d1c1fff.json",
+      "sha256": "17141c970d2aa70ea626a650694cee849e466792e551075de9e3ec8089e1c103",
+      "fingerprint": "e42e4d1c1ffff7a2153be1bd476030a6d62f91802dda27483e742176588091ed"
+    },
+    {
+      "id": "E128-hold-bound",
+      "output": "results/E128-hold-bound-ddd0efc1f4ea.json",
+      "sha256": "e11f5ef750fe7ed747be5b169ac2263b5917d40e67bf637dba678384373b45d2",
+      "fingerprint": "ddd0efc1f4ea45eb77f38dfe2b942cece825eaf7b73a2aa824708604cf0172f9"
+    },
+    {
+      "id": "E129-avoid-swap",
+      "output": "results/E129-avoid-swap-7d5444be6f95.json",
+      "sha256": "38165de94262e705f0219ccaaef58d96d4a195530083be8392ddbb052cb1bc97",
+      "fingerprint": "7d5444be6f950c9edde3100127ed6499709f784f94d3d5fda510c6ec209837be"
+    },
+    {
+      "id": "E130-avoid-words",
+      "output": "results/E130-avoid-words-cf730caf9cb9.json",
+      "sha256": "98e101fa07f0a23b246da085bb777e632b8097acc68880f45ec85aa47d4235d4",
+      "fingerprint": "cf730caf9cb9f762e8755bf4da50b305670d78bf56c42e2218acc67141b656e3"
+    },
+    {
+      "id": "E131-avoid-profile",
+      "output": "results/E131-avoid-profile-d2e0235bd53c.json",
+      "sha256": "66b6abf4449c287a2d45dc509720f134a7488a1dd5c60e3331dd8b012672af09",
+      "fingerprint": "d2e0235bd53c74cc7c190863e8108b8fa9931593510661b08b57cb1fc93f25e4"
+    },
+    {
+      "id": "E132-avoid-spacing",
+      "output": "results/E132-avoid-spacing-a29efc82fbf0.json",
+      "sha256": "26b4b9ce2ff6f68a7e7849aacd183bb08724c73540200a70edc22009094b92d3",
+      "fingerprint": "a29efc82fbf0c6d707ef56303f6432aad201c09cc53596f22806eb93ac79f577"
+    },
+    {
+      "id": "E133-avoid-repair",
+      "output": "results/E133-avoid-repair-c250dba801fa.json",
+      "sha256": "49f8614275ecb3e51320823f95103f2229a6b23b809dd5f13eaef47d3218bf27",
+      "fingerprint": "c250dba801faef328041cb4b104ef8e846f39201f5261b6668d15adf8ebc9b51"
+    },
+    {
+      "id": "E134-avoid-identity",
+      "output": "results/E134-avoid-identity-ce50d0c84542.json",
+      "sha256": "231a8d94f747d1d91293719294ef89bc8883e34c534c6baff37c967b9df35fe3",
+      "fingerprint": "ce50d0c845423e07ff52502db3428e3e0212c7788515f4550a8031e6d7a0b99e"
+    },
+    {
+      "id": "E135-mix-envelope",
+      "output": "results/E135-mix-envelope-b3c4eaadf161.json",
+      "sha256": "a6e76c57f621d2fe584e242853dd4d289980b9b47a09cbb5c1d24841bbf84818",
+      "fingerprint": "b3c4eaadf1612a2f05d904fa58e307de65e4960c99685c11a34d120051b44f89"
+    },
+    {
+      "id": "E136-mix-robust",
+      "output": "results/E136-mix-robust-7ddd1e90d806.json",
+      "sha256": "652f5fc49a060e6ca3a144eb7b448f64162f92c7a898cd2a97aa86fac83a3d9b",
+      "fingerprint": "7ddd1e90d80643ccd53b85582679da60366cdff0dea7ecb4d324e9341f997a7d"
+    },
+    {
+      "id": "E137-mix-pairs",
+      "output": "results/E137-mix-pairs-c204887754ae.json",
+      "sha256": "afa033d01e2b74947ceffe0f0064de7a360d6025d7b371c653207cb143c4bb91",
+      "fingerprint": "c204887754ae3aba33b5917f9a96b493edd046a5956ff794e646f00a3a206ecc"
+    },
+    {
+      "id": "E138-mix-product",
+      "output": "results/E138-mix-product-aa7496511f8f.json",
+      "sha256": "5af4029b9a7b8214177b821e0b992c97dfd70f48b8458909971a01be15e56a5e",
+      "fingerprint": "aa7496511f8fd8cd9555865e6080e59414dd833414975f6b92022f86449af720"
+    },
+    {
+      "id": "E139-mix-feedback",
+      "output": "results/E139-mix-feedback-3247f35d48dc.json",
+      "sha256": "65df2e581ac9ac42fa5087cf3f779275e8c7161f113d4079fb888da045289bd0",
+      "fingerprint": "3247f35d48dcac20755f3ae82a01d7132ecbd74ac07a3b528cc53ad11249fa67"
+    },
+    {
+      "id": "E140-mix-transfer",
+      "output": "results/E140-mix-transfer-160e71949457.json",
+      "sha256": "ef9b8d351a314499c1a5ec8ef55db133aa0abe67a2b07cf3b1ae7fb5da0d57a3",
+      "fingerprint": "160e71949457e980d2b0e3a3851d63354086dd2077975f5884ce740ba1668121"
+    },
+    {
+      "id": "E141-mix-lookup",
+      "output": "results/E141-mix-lookup-1749337b36b9.json",
+      "sha256": "19f00b46817a55512d17e01ab8dcde72377568497649cc31590f2d396dd268bb",
+      "fingerprint": "1749337b36b94a702ddc3f325c434ad683e4619c29cb28a7b590b721244f430b"
+    },
+    {
+      "id": "E142-plain-front",
+      "output": "results/E142-plain-front-398d3d44967f.json",
+      "sha256": "b347590653e795b463a3654ed98afb7f6df50e0a7be4e89c94d0d3181def60c6",
+      "fingerprint": "398d3d44967f4e8967cd3d125ff951fb41d2a75ea21bbc9f559eb6322a164835"
+    },
+    {
+      "id": "E143-plain-transfer",
+      "output": "results/E143-plain-transfer-7261a66096b2.json",
+      "sha256": "fc2bd19666a5d587868e75cb3ea08685f2d9112b5d8575ebfde1646e99b6acf1",
+      "fingerprint": "7261a66096b2af9067fad883c354fa82bb34baab4de5ad369bd8fa38ea538540"
+    },
+    {
+      "id": "E144-plain-sections",
+      "output": "results/E144-plain-sections-8ed63a60a984.json",
+      "sha256": "85d2a6a8b7c87c473a274ef237f9358f063908ba108f3ae714229696af26102e",
+      "fingerprint": "8ed63a60a9848f8e9d3534623ccb79e12510146f4b58fa6e7d751fa53b6ae837"
+    },
+    {
+      "id": "E145-plain-capacity",
+      "output": "results/E145-plain-capacity-43ed58e81744.json",
+      "sha256": "38f140c502238df8f99fb64a196b35a7d000e573e59196e9a22573e7bb37ee73",
+      "fingerprint": "43ed58e817444ddfeb6b77ea585ab3fc5bc2d27b2ac3d3ccbcdd09a7b7820e2b"
+    },
+    {
+      "id": "E146-plain-distinct",
+      "output": "results/E146-plain-distinct-fbd8997bad91.json",
+      "sha256": "2b6b47e6c44fa05a056a9f29bc2d5c87082d3af7d60220e7a1ee3d9c45932680",
+      "fingerprint": "fbd8997bad91188f570b69410c7268b41a04e68dabaea0d0e043a3339a05cdd6"
+    },
+    {
+      "id": "E147-plain-stream",
+      "output": "results/E147-plain-stream-45ae449da0f7.json",
+      "sha256": "e41715c0248e6ccae839a5500e98c7effa83033f3936697615eda06addb48448",
+      "fingerprint": "45ae449da0f7224f0c341ffa4e097ead210cb7890dc145cdd859e81282e7886b"
+    },
+    {
+      "id": "E148-plain-period",
+      "output": "results/E148-plain-period-aece7cc5e058.json",
+      "sha256": "5b006ed69c3e92958f0ceea890e06dc160bd5831a07780222aa34e765ffdce7a",
+      "fingerprint": "aece7cc5e058a01d9ec93b33e5cc9b74acc80825953c7aff4d473672d0cf4c0b"
+    },
+    {
+      "id": "E149-curve-fit",
+      "output": "results/E149-curve-fit-04098d041f28.json",
+      "sha256": "2700bcb8a37f57a9805b16fa5b0ace09dce57c03c7595567aa551df328eddf04",
+      "fingerprint": "04098d041f2886d059af648b7898f974c3e57450d801c603cd139fe5f7f324e7"
+    },
+    {
+      "id": "E150-curve-bound",
+      "output": "results/E150-curve-bound-2504756250d7.json",
+      "sha256": "511799d4672ca7f4277ba4d9c6ab528120c7bf438d7e539fe66d3a6c241512af",
+      "fingerprint": "2504756250d711acac55226b24050b18d00c28688361845e55bb791edcc99e92"
+    },
+    {
+      "id": "E151-curve-filters",
+      "output": "results/E151-curve-filters-195bef0e6a02.json",
+      "sha256": "a36732458fd60a1f3440d58983f71e8659ec081238e04df438e43e5bd3a7c647",
+      "fingerprint": "195bef0e6a02868d4fa7daf139c72284a0e3460bed4b8fb0bc0a64c9bf30ea1f"
+    },
+    {
+      "id": "E152-curve-guard",
+      "output": "results/E152-curve-guard-05a4b1a88b4b.json",
+      "sha256": "79f60fed841c1d1f9ece773c2b2874824dfab4fc8a3bcb7ae0e230592586f9f7",
+      "fingerprint": "05a4b1a88b4b2f40f3cd9f26705cf543a82dd4c998d926e2b08df8fb9d639cdd"
+    },
+    {
+      "id": "E153-curve-ratio",
+      "output": "results/E153-curve-ratio-d6abdf276d44.json",
+      "sha256": "449c0eb53fcc86adc5d914dd853c575ac904a7e6f205ffa8608257245edc88a3",
+      "fingerprint": "d6abdf276d44d526dec556ef7016adce7982ec1ad5814095f29fe755ede255c0"
+    },
+    {
+      "id": "E154-curve-visible",
+      "output": "results/E154-curve-visible-25942b90e8d1.json",
+      "sha256": "88948604dd3a28b0822156e0dd093d4e61e9b87db096a2a58c7196fc7d9b3363",
+      "fingerprint": "25942b90e8d1ab5a9db3c1bd4ac80cee2ca133f439d6a46e8ec867563c4ec391"
+    },
+    {
+      "id": "E155-curve-profile",
+      "output": "results/E155-curve-profile-54be62654c4d.json",
+      "sha256": "ce63b14dd34bd5d14ceaadc4a5bbe38cfc4f53396b0df766dad5105118c8c5aa",
+      "fingerprint": "54be62654c4d95cbcf2a90d452a7f36aa48d10aba31360be199b4c3b8fde8131"
     }
   ],
   "next_experiments": [
-    "H053",
-    "H031"
+    "H083",
+    "H031",
+    "H053"
   ],
   "notes": [
-    "No previously unknown plaintext confirmed. All runes including first preserved with explicit zero initial value.",
-    "Control reuse is replication through exact reduction, not12 fresh independent recoveries. Frozen model/search unchanged.",
-    "Original C-space nulls preserve counts/endpoints/doublets and lexical endpoints; transformed nonzero-D counts not fixed.",
-    "Nine shorter rune pages and numericLP2-50 preserved; no inference to nonzero IVs or short pages.",
-    "Historical results preserved; no running research jobs."
+    "No plaintext verified. Second differences allow four five-rune repeats and zero six-rune repeats within pages.",
+    "Investigate persistent phase changes.",
+    "All source pages retained, no jobs running."
   ],
-  "updated_at": "2026-11-02T16:57:03.709216+00:00",
+  "updated_at": "2026-12-16T23:18:28.527828+00:00",
   "promising_candidates": [],
-  "scoring_gate": "E085 exact algebraic transport of12 prior E083 controls and3 diagnostic nulls, no optimizer reruns. E08646 pages>=200runes plus19 original-C-space matched full-search nulls, IV0 only.",
+  "scoring_gate": "Controls passed. No corrected positive prediction.",
   "known_solutions": {
     "fixtures_exact": 9,
     "fixtures_matching_canonical": 8,
     "disputed_fixture": "LP1-06_09_atbash_shift"
   },
   "validation": {
-    "tests_passed": 145,
-    "path": "results/validation_phase31.txt",
+    "tests_passed": 198,
+    "path": "results/validation_phase42.txt",
     "phase17_candidate_records_recomputed": 342,
     "phase17_pool_records_recomputed": 72,
     "phase17_independent_schedule_optima": 6,
@@ -11036,11 +11449,26 @@
         "independent_final_neighbor_scores": 535920,
         "cumulative_original_cipher_reencryptions": 1320
       }
-    }
+    },
+    "phase32": [
+      "results/phase32_controls_validation.json",
+      "results/phase32_unknown_validation.json",
+      "results/phase32_followups_validation.json"
+    ],
+    "phase33": "results/phase33_validation.json",
+    "phase34": "results/phase34_final_validation.json",
+    "phase35": "results/phase35_validation.json",
+    "phase36": "results/phase36_validation.json",
+    "phase37": "results/phase37_validation.json",
+    "phase38": "results/phase38_validation.json",
+    "phase39": "results/phase39_validation.json",
+    "phase40": "results/phase40_validation.json",
+    "phase41": "results/phase41_validation.json",
+    "phase42": "results/phase42_validation.json"
   },
   "resources": {
-    "recorded_successful_experiment_runs": 1799,
-    "recorded_experiment_subprocess_wall_seconds": 17324.915342001594,
+    "recorded_successful_experiment_runs": 1868,
+    "recorded_experiment_subprocess_wall_seconds": 17780.612691301663,
     "phase4_wall_seconds": 878.0502581999754,
     "phase4_budget_audit": {
       "phase_budget_seconds": 900,
@@ -11087,9 +11515,31 @@
     "phase30_wall_seconds": 243.6256878997665,
     "phase30_supervised_seconds_including_preflight_failure": 295.176214199746,
     "phase31_wall_seconds": 255.93216289987322,
-    "phase31_supervised_seconds": 312.747960099834
+    "phase31_supervised_seconds": 312.747960099834,
+    "phase32_wall_seconds": 22.709172699978808,
+    "phase32_supervised_seconds": 40.09664730002987,
+    "phase33_wall_seconds": 14.396164900012081,
+    "phase33_supervised_seconds": 19.821053800027585,
+    "phase34_wall_seconds": 20.55144609999843,
+    "phase34_supervised_seconds": 26.098878600052558,
+    "phase35_wall_seconds": 34.367004900064785,
+    "phase35_supervised_seconds": 39.09302580001531,
+    "phase36_wall_seconds": 19.791117500019027,
+    "phase36_supervised_seconds": 24.830899799999315,
+    "phase37_wall_seconds": 23.46975759995985,
+    "phase37_supervised_seconds": 27.323495199991157,
+    "phase38_wall_seconds": 31.01848629998858,
+    "phase38_supervised_seconds": 35.339258899970446,
+    "phase39_wall_seconds": 34.46582560002571,
+    "phase39_supervised_seconds": 38.84497389997705,
+    "phase40_wall_seconds": 67.18059810002887,
+    "phase40_supervised_seconds": 72.14133250000305,
+    "phase41_wall_seconds": 91.61213009999483,
+    "phase41_supervised_seconds": 96.68056749999232,
+    "phase42_wall_seconds": 96.13564549999865,
+    "phase42_supervised_seconds": 101.6915624000103
   },
-  "latest_report": "reports/attack_phase31_report.md",
+  "latest_report": "reports/attack_phase42_report.md",
   "repository": {
     "created": true,
     "owner": "BreachWomp",
@@ -11138,6 +11588,25 @@
     "E079 delay2 affine feedback with constants,55 pages: 10/19 full-search nulls >= selection; Bonferroni55=1. No supported decryption; discarded families not excluded.",
     "E081 explicit-word-end substitution:8/9 controls exact; new67-rune control65/67, wrong TRAPS/YANS outranks true TRAYS/PANS. E080 diagnostic passed but full optimizer gate failed; no E082 unknown scan.",
     "E084 general substitution/BOS-EOS score on46pages>=200runes: 15/19 full-search matched nulls >= winner, corrected p=1. No supported decryption; finite search not an exclusion of all bijections.",
-    "E086 first differences+general substitution, IV0,46pages>=200runes: 9/19 original-C-space matched nulls >= winner, Bonferroni46=1. No supported decryption; arbitrary IVs untested."
+    "E086 first differences+general substitution, IV0,46pages>=200runes: 9/19 original-C-space matched nulls >= winner, Bonferroni46=1. No supported decryption; arbitrary IVs untested.",
+    "E088 and E089. Free word shifts gave no pooled advantage. The LP2-25 parameters did not predict short-word patterns beyond matched shuffles.",
+    "E090 and E091. No shared stream passed correction. The frozen LP2-40 to LP2-55 stream failed to predict the four shorter rune pages.",
+    "E092 and E093. The +13 enrichment failed transfer. Three profile tests gave no further signal.",
+    "E096. The 672 shared step recipes failed discovery and transfer despite exact synthetic recovery.",
+    "E097 no global fixed marker. E099 shared word-position offsets failed both tests.",
+    "E101 earlier EA signal on LP2-15 through LP2-22 depends on LP2-19 and training material. E103 failed on 701 nonzero transfer sites.",
+    "E105 keyed ranks failed conditional transfer. E107 local (8,19) score had adjusted p=0.1846.",
+    "E108 stopped after three of eight exact controls. E109 and E110 recovered the controls but failed manuscript transfer, including E110 p=0.353 for the forced relation.",
+    "E111 stopped before the manuscript because the pooled relation increased boundary hits in controls. E112 separated the checks. No E106 rule transferred after correction.",
+    "E115 partial word reset failed all three nonzero-step prediction tests.",
+    "E121 double OF did not predict LP2-27 outside the cribs. E122 showed no corrected enrichment within ciphertext F-free runs.",
+    "E125 encrypted F catalog suffix test failed. None of the four E126 OF THE placements passed E127. E128 strains the pooled hypothesis under independent empirical blocks.",
+    "E129 reversible exchange failed suffix transfer. E131 specific minimizing schedules fail step prediction. E132 no periodic exceptions. E133 next-rune exchange and fixed displacement mismatched LP2 under uniform proposals.",
+    "E137 stopped on low control power. E138 remained uninformative for arbitrary bank changes.",
+    "E139 binary shift failed suffix correction and E140 transfer. E141 ciphertext-indexed tables did not predict held pages.",
+    "E143 failed corrected prediction. E144 stopped at calibration for every section.",
+    "E145–E147 restrict fixed plaintext feedback. E148 strains short periodic tables under two Emerson comparisons.",
+    "E149 and E154 failed prediction. E150, E151 and E153 show limited repeat capacity.",
+    "E152 loses power for free marker with free filter. E155 no corrected difference from step permutations."
   ]
 }

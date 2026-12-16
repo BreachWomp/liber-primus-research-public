@@ -1,0 +1,58 @@
+[
+  {
+    "experiment": "E142-plain-front",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 22.036081600002944,
+    "peak_sampled_bytes": 197865472,
+    "log": "results/E142-plain-front-process.txt"
+  },
+  {
+    "experiment": "E143-plain-transfer",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 29.047806599999603,
+    "peak_sampled_bytes": 193851392,
+    "log": "results/E143-plain-transfer-process.txt"
+  },
+  {
+    "experiment": "E144-plain-sections",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 22.53612250000151,
+    "peak_sampled_bytes": 198041600,
+    "log": "results/E144-plain-sections-process.txt"
+  },
+  {
+    "experiment": "E145-plain-capacity",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 2.7607082999966224,
+    "peak_sampled_bytes": 200003584,
+    "log": "results/E145-plain-capacity-process.txt"
+  },
+  {
+    "experiment": "E146-plain-distinct",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 5.013634299997648,
+    "peak_sampled_bytes": 195280896,
+    "log": "results/E146-plain-distinct-process.txt"
+  },
+  {
+    "experiment": "E147-plain-stream",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 5.013601299993752,
+    "peak_sampled_bytes": 201302016,
+    "log": "results/E147-plain-stream-process.txt"
+  },
+  {
+    "experiment": "E148-plain-period",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 10.27261290000024,
+    "peak_sampled_bytes": 192962560,
+    "log": "results/E148-plain-period-process.txt"
+  }
+]

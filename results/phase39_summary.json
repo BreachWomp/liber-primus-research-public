@@ -1,0 +1,154 @@
+{
+  "created_at": "2026-12-11T23:55:48.636186+00:00",
+  "status": "phase39_avoidance_models_no_supported_decryption",
+  "report": "reports/attack_phase39_report.md",
+  "entries": [
+    {
+      "id": "E129-avoid-swap",
+      "output": "results/E129-avoid-swap-7d5444be6f95.json",
+      "sha256": "38165de94262e705f0219ccaaef58d96d4a195530083be8392ddbb052cb1bc97",
+      "fingerprint": "7d5444be6f950c9edde3100127ed6499709f784f94d3d5fda510c6ec209837be"
+    },
+    {
+      "id": "E130-avoid-words",
+      "output": "results/E130-avoid-words-cf730caf9cb9.json",
+      "sha256": "98e101fa07f0a23b246da085bb777e632b8097acc68880f45ec85aa47d4235d4",
+      "fingerprint": "cf730caf9cb9f762e8755bf4da50b305670d78bf56c42e2218acc67141b656e3"
+    },
+    {
+      "id": "E131-avoid-profile",
+      "output": "results/E131-avoid-profile-d2e0235bd53c.json",
+      "sha256": "66b6abf4449c287a2d45dc509720f134a7488a1dd5c60e3331dd8b012672af09",
+      "fingerprint": "d2e0235bd53c74cc7c190863e8108b8fa9931593510661b08b57cb1fc93f25e4"
+    },
+    {
+      "id": "E132-avoid-spacing",
+      "output": "results/E132-avoid-spacing-a29efc82fbf0.json",
+      "sha256": "26b4b9ce2ff6f68a7e7849aacd183bb08724c73540200a70edc22009094b92d3",
+      "fingerprint": "a29efc82fbf0c6d707ef56303f6432aad201c09cc53596f22806eb93ac79f577"
+    },
+    {
+      "id": "E133-avoid-repair",
+      "output": "results/E133-avoid-repair-c250dba801fa.json",
+      "sha256": "49f8614275ecb3e51320823f95103f2229a6b23b809dd5f13eaef47d3218bf27",
+      "fingerprint": "c250dba801faef328041cb4b104ef8e846f39201f5261b6668d15adf8ebc9b51"
+    },
+    {
+      "id": "E134-avoid-identity",
+      "output": "results/E134-avoid-identity-ce50d0c84542.json",
+      "sha256": "231a8d94f747d1d91293719294ef89bc8883e34c534c6baff37c967b9df35fe3",
+      "fingerprint": "ce50d0c845423e07ff52502db3428e3e0212c7788515f4550a8031e6d7a0b99e"
+    }
+  ],
+  "results": {
+    "H071": {
+      "hits": 59,
+      "bounds": [
+        31.509127440871765,
+        48.06113954748381
+      ],
+      "profile_lower": [
+        0.0002,
+        0.0002
+      ]
+    },
+    "H072": {
+      "control_repeats": [
+        10,
+        129
+      ],
+      "pooled": [
+        0.75,
+        0.579,
+        0.6204
+      ]
+    },
+    "H073": {
+      "observed": [
+        86,
+        435,
+        801
+      ],
+      "clock_p": [
+        0.228,
+        0.7228,
+        0.8611
+      ],
+      "minimum_gap": 6,
+      "repair": {
+        "S": [
+          1.0,
+          0.011,
+          1.0
+        ],
+        "D": [
+          1.0,
+          1.0,
+          0.011
+        ],
+        "R": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "conditional": [
+          null,
+          1.0,
+          1.0
+        ]
+      },
+      "equivalence": [
+        {
+          "r": [
+            81,
+            100
+          ],
+          "repeat_weight": 532,
+          "nonrepeat_weight": 2881,
+          "denominator": 81200,
+          "checks": 1390173
+        },
+        {
+          "r": [
+            10407,
+            12901
+          ],
+          "repeat_weight": 69832,
+          "nonrepeat_weight": 371635,
+          "denominator": 10475612,
+          "checks": 1390173
+        }
+      ]
+    }
+  },
+  "validation_sha256": {
+    "results/phase39_validation.json": "3914743f44db1a346216245ee4739b0f3ebfeb521fe358aa8c8d5c3d42fad92e",
+    "results/validation_phase39.txt": "b6e087cb80c08c31e77f3c8957534b48393a362e716e0287a39ddbc0f5ce5d3e",
+    "results/phase39_processes.json": "1f48330b1239a78e5e95b2b8cd99836e665403868dec7e3a8c30e9d1a0dc5f3c"
+  },
+  "tests_passed": 183,
+  "successful_tasks": 6,
+  "failed_launches": 0,
+  "stopped_at_control_gate": [],
+  "seconds": 34.46582560002571,
+  "supervised_seconds": 38.84497389997705,
+  "peak_sampled_bytes": 270217216,
+  "new_decryptions": [],
+  "next_queue": [
+    {
+      "id": "H074",
+      "priority": 1,
+      "task": "Bound the tradeoff between repeat suppression and nonzero difference structure for mixtures of length-specific additive keys under a complete word prior."
+    },
+    {
+      "id": "H031",
+      "priority": 2,
+      "task": "Short-page word-frequency counterexample remains unresolved; do not extrapolate long-page capability."
+    },
+    {
+      "id": "H053",
+      "priority": 3,
+      "task": "Benchmark exact profiling of all29 unknown initial values per candidate permutation: only first plaintext rune changes. Freeze model/initializer and fresh control criteria before testing unknown pages; explicitly retain first-rune ambiguity and no omitted source rune. Do not claim E086 covered nonzero IVs."
+    }
+  ]
+}

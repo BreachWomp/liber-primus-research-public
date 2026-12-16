@@ -1,7 +1,7 @@
 # Liber Primus: reproducible cryptanalysis under uncertainty
 
 **No previously unknown Liber Primus page has been decrypted by this project.**
-This repository publishes the complete research file snapshot from 31 phases of
+This repository publishes the complete research file snapshot from 42 phases of
 bounded cryptanalysis: implementations, source provenance, hypotheses, controls,
 candidate outputs, null experiments, failed attempts, and validation records.
 
@@ -11,8 +11,8 @@ plausible-looking output from becoming a false claim of success.
 ## Start here
 
 - [Research engineering case study](PORTFOLIO.md): three concrete decisions, their evidence, and their limitations.
-- [English research index](docs/en/INDEX.md): all 31 phases and supporting documentation.
-- [Latest results: differences and general substitution](docs/en/phase31.md).
+- [English research index](docs/en/INDEX.md): all 42 phases and supporting documentation.
+- [Latest results on running shifts and second differences](reports/attack_phase42_report.md).
 - [Research protocol](reports/research_protocol.md), [hypotheses](hypotheses.json), and [saved state](research_state.json).
 - [Publication and integrity notes](PUBLICATION.md), including what is preserved and what is new.
 
@@ -21,22 +21,25 @@ plausible-looking output from becoming a false claim of success.
 | Measure | Published research snapshot |
 |---|---:|
 | Catalogued manuscript pages | 75: LP1 has 17, LP2 has 58 |
-| Research phases | 31 |
-| Completed registered runs | 1,799 |
-| Distinct completed experiment groups | 84 |
-| Research test cases at the snapshot | 145 |
-| Original tracked files preserved | 3,822 |
-| Original file content | 2,644,068,564 bytes, about 2.64 GB |
+| Research phases | 42 |
+| Completed registered runs | 1,868 |
+| Distinct completed experiment groups | 153 |
+| Research test cases at the snapshot | 198 |
+| Original tracked files preserved | 4,225 |
+| Original file content | 2,788,044,872 bytes, about 2.79 GB |
 | New confirmed decryptions | **0** |
 
 Counts describe work performed, not independent discoveries. Some runs are
 controls, null replications, or validations. In particular, E085 transfers
 existing controls algebraically; it does not perform twelve new blind searches.
 
-The latest attack tested a fixed-initial-value difference transform followed by
-general substitution on 46 longer unknown LP2 pages. Nine of nineteen matched
-null searches scored at least as highly as the selected page: raw Monte Carlo
-`p = 0.50`, page-adjusted `p = 1.00`. That is not evidence of decryption.
+The latest study tests whether the preceding plaintext rune controls changes
+in the ciphertext step. The rule permits only four repeated five-rune sequences
+within the 55 unknown rune pages. Four comparable natural texts have 302 to
+382 repeats when omitting the first slot on each page. The search recovered
+three of four injected texts exactly and failed to predict the reserved LP2
+pages. The [report](reports/attack_phase42_report.md) separates the exact
+constraint from the comparisons that depend on the language model.
 
 ## Inspect and verify
 

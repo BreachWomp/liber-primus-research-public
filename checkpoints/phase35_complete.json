@@ -1,0 +1,135 @@
+{
+  "created_at": "2026-12-11T22:57:01.150012+00:00",
+  "status": "phase35_pair_feedback_no_supported_decryption",
+  "summary": "results/phase35_summary.json",
+  "report": "reports/attack_phase35_report.md",
+  "experiments": [
+    {
+      "id": "E105-pair-feedback",
+      "output": "results/E105-pair-feedback-a329e78f9f48.json",
+      "sha256": "7389ac3db7840dc617421627a82e8706a8645a3bb787793020bce37e05851406",
+      "fingerprint": "a329e78f9f48170115d4e2057fac5b81b3edc2bf58ad2310c9e8cee4b3c632a5"
+    },
+    {
+      "id": "E106-pair-words",
+      "output": "results/E106-pair-words-119b185fafdf.json",
+      "sha256": "82104379ce9849e39a965bf8cee74f198e9d3512280ea4249b9cab5dec66991d",
+      "fingerprint": "119b185fafdf5bf125fdd20982b8d467c397bb3b90cd77d437457d50ec7e6c76"
+    },
+    {
+      "id": "E107-pair-local",
+      "output": "results/E107-pair-local-e734b31643a3.json",
+      "sha256": "d9146d1a88a141d542d6726a68a9c85a165474041b5b801b200fae2337438f6c",
+      "fingerprint": "e734b31643a39584eec3df4dc32ac769e7c341035386c4aa5850f4d03448399a"
+    },
+    {
+      "id": "E108-multiplicative-pair",
+      "output": "results/E108-multiplicative-pair-58d27abe49cd.json",
+      "sha256": "34f5f9ce5fe02f0f9429b0cdf6619789fdd142c9268ac65f5481b2ce5090618d",
+      "fingerprint": "58d27abe49cdc8e679e962167ef8cf5f30d8e57cdfd4fa059d5017deeabe2e3c"
+    },
+    {
+      "id": "E109-pair-refine",
+      "output": "results/E109-pair-refine-1bc0156d0c88.json",
+      "sha256": "27c09c2a7c649b07f629eb5532110950e7a5652d5beaededf0c616331735ee19",
+      "fingerprint": "1bc0156d0c88bd14030c6acf5d08bb5d7cfeb5a30a6d2bc23f255a99be82f67f"
+    },
+    {
+      "id": "E110-pair-fixed",
+      "output": "results/E110-pair-fixed-f27e3ead4ba6.json",
+      "sha256": "6206224615384958810bc5c10cfa6ce4c64a85bdeb7f2d1958f44eeb88180bd2",
+      "fingerprint": "f27e3ead4ba6eebb419d9cf4304707b130e72ade1da6797d8c91fdd7f2ee95bc"
+    }
+  ],
+  "failed_approaches": [
+    "E105 keyed ranks failed conditional transfer. E107 local (8,19) score had adjusted p=0.1846.",
+    "E108 stopped after three of eight exact controls. E109 and E110 recovered the controls but failed manuscript transfer, including E110 p=0.353 for the forced relation."
+  ],
+  "promising_candidates": [],
+  "new_decryptions": [],
+  "tests_passed": 162,
+  "resources": {
+    "recorded_successful_experiment_runs": 1823,
+    "recorded_experiment_subprocess_wall_seconds": 17416.939130601648,
+    "phase4_wall_seconds": 878.0502581999754,
+    "phase4_budget_audit": {
+      "phase_budget_seconds": 900,
+      "E016_E017_completed_seconds": 489.05164860002697,
+      "E018_orchestration_budget_seconds": 400,
+      "termination_allowance_seconds": 2,
+      "combined_conservative_seconds": 891.051648600027,
+      "interrupted_batch": "LP2-35_39",
+      "completed_E018_pages": 35,
+      "null_pending": true,
+      "note": "400 seconds includes all E018 successful subprocesses, startup overhead and interrupted batch; do not add it again to successful E018 runtimes. The two-second allowance is conservative accounting, not measured termination time."
+    },
+    "phase5_wall_seconds": 436.11826630000724,
+    "phase5_orchestration_seconds": {
+      "selective": 245.18468569999095,
+      "feedback": 11.29065619999892,
+      "confirmation": 187.11349950000294
+    },
+    "phase6_wall_seconds": 272.8142835999315,
+    "phase7_wall_seconds": 320.63428039988503,
+    "phase8_wall_seconds": 674.7702466000046,
+    "phase9_wall_seconds": 347.3776854002208,
+    "phase10_wall_seconds": 334.77297870008624,
+    "phase11_wall_seconds": 365.3408134000492,
+    "phase12_wall_seconds": 192.48050900013186,
+    "phase13_wall_seconds": 359.5731512000784,
+    "phase14_wall_seconds": 261.9614447001368,
+    "phase15_wall_seconds": 254.22615869983565,
+    "phase16_wall_seconds": 234.44142730004387,
+    "phase17_wall_seconds": 162.74954809999326,
+    "phase18_wall_seconds": 494.1289425000432,
+    "phase19_wall_seconds": 395.4941546000191,
+    "phase20_wall_seconds": 253.68537840002682,
+    "phase21_wall_seconds": 2041.6518867003033,
+    "phase21_interrupted_budget_charge_seconds": 185.0,
+    "phase22_wall_seconds": 497.7076644001063,
+    "phase23_wall_seconds": 657.4603464000975,
+    "phase24_wall_seconds": 986.1437173004379,
+    "phase25_wall_seconds": 3004.272100100061,
+    "phase26_wall_seconds": 1983.9615841004415,
+    "phase27_wall_seconds": 349.58306270005414,
+    "phase28_wall_seconds": 193.2789307999774,
+    "phase29_wall_seconds": 28.110665899992455,
+    "phase30_wall_seconds": 243.6256878997665,
+    "phase30_supervised_seconds_including_preflight_failure": 295.176214199746,
+    "phase31_wall_seconds": 255.93216289987322,
+    "phase31_supervised_seconds": 312.747960099834,
+    "phase32_wall_seconds": 22.709172699978808,
+    "phase32_supervised_seconds": 40.09664730002987,
+    "phase33_wall_seconds": 14.396164900012081,
+    "phase33_supervised_seconds": 19.821053800027585,
+    "phase34_wall_seconds": 20.55144609999843,
+    "phase34_supervised_seconds": 26.098878600052558,
+    "phase35_wall_seconds": 34.367004900064785,
+    "phase35_supervised_seconds": 39.09302580001531
+  },
+  "next_queue": [
+    {
+      "id": "H066",
+      "priority": 1,
+      "task": "Freeze a word-boundary reset test. Check the cross-word edges omitted by E106 before expanding the feedback search."
+    },
+    {
+      "id": "H031",
+      "priority": 2,
+      "task": "Short-page word-frequency counterexample remains unresolved; do not extrapolate long-page capability."
+    },
+    {
+      "id": "H053",
+      "priority": 3,
+      "task": "Benchmark exact profiling of all29 unknown initial values per candidate permutation: only first plaintext rune changes. Freeze model/initializer and fresh control criteria before testing unknown pages; explicitly retain first-rune ambiguity and no omitted source rune. Do not claim E086 covered nonzero IVs."
+    }
+  ],
+  "sha256": {
+    "results/phase35_summary.json": "be62defa5dc0099ad028105bf0ab4a425e5e8cac4ffb9031977f63aa494c1443",
+    "reports/attack_phase35_report.md": "cc15272430c8e0dd967cee56b365a30d5d6ebcc6560b1d79f86d0f248b105154",
+    "research_state.json": "a48f3db666095f941b2b640b2a538b9499a3d5b8c466d5975a125f19c5f5d17b",
+    "hypotheses.json": "7adf3f34cf39fedb91ab4e46f79a29fed635cd4247bf45f8932d3e6e2dcc4632",
+    "experiment_log.jsonl": "ce504ddcaa027d877ce5112e7d0df3595988064e43e72ee5fa305e3a86048c36",
+    "README.md": "7fd682aaab564007045609fdba77e1b40a0b4c5225869194fcd6919137f5229a"
+  }
+}

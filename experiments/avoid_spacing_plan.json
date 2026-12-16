@@ -1,0 +1,16 @@
+{
+  "experiment": "E132-avoid-spacing",
+  "hypothesis": "H073",
+  "test": "Do occasional enabled positions or enforced cooldowns explain exceptions? Every adjacent pair wholly within an LP2 rune page is eligible. Position is zero-based second rune index. Scan periods 2..64. For each of page-reset, section-reset (first nine E012 groups), and continuous rune count (numeric page adds no runes), take largest standardized residue occupancy with expected count and variance conditional on page totals (hypergeometric). Also count within-page pairs of close exceptions at distance <=1,2,4,8,16,32,64 with two directions, studentized including observed. Three period maxima and one absolute spacing maximum, Bonferroni 4. Report smallest cyclic residue support at periods 5,8,13,29 descriptively. Exact check of a strict cooldown. LP2-00..55 retain numeric 50.",
+  "null": "9999 PCG64(3913200) placements, uniform without replacement separately within each page and pinned page totals, sampled by rejection on duplicate positions. No independent page total inference from this conditional test. Separately test a single homogeneous soft rejection rate by allocating the 86 exceptions uniformly among all edges, Pearson dispersion of per-page counts, plus-one two-sided doubled minimum tail over 9999 PCG64(3913201) replicates. Descriptive exact likelihood under random retries, calibrate rate from counts. Bonferroni 5 applied instead of 4 for final inference.",
+  "controls": "Use the same page lengths and counts in a simulated page-reset period 5 residue 2, section-reset period 13 residue 4, continuous period 8 residue 3, and clustered pairs. 499 draws PCG64(3913210+i), injections Python Random(3913220+i). Require correct period (or divisor if tied after scan), phase and corrected p<=.05 in relevant clock, corrected spacing p<=.05 for clustering. Keep max 1000 retries. Reused data, no identification of intent.",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1,
+    "max_runes": 16000,
+    "max_page_runes": 1024
+  }
+}

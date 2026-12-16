@@ -1,0 +1,15 @@
+{
+  "experiment": "E123-hold-gate",
+  "hypothesis": "H070",
+  "test": "Fixed GP order. C=P+K mod 29, advance after nonzero plaintext only. Exhaust complete GP pairs under 29 starts with second shift k+1, and all length 1..7 ternary strings over F,1,28 under repeating keys [0], [1,28], [0,2,5]. Require unique outputs per key and length, exact inverse, shift reconstruction, cursor and F successor identity. Re-encrypt three established interrupted plaintexts under the new rule and check how the historical ciphertext differs. Replication only for the historical rule.",
+  "controls": "Use Emerson X-XII contiguous plaintext offsets 271,13480,26530,40111 in LP2 page lengths. Python Random(381230+i) independent keys per page, periods 8,13,31 and independent uniform stream respectively. Require exact full and split inversions, exact delta at every nonterminal F. Deterministic identity checks, no statistical inference.",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1,
+    "max_runes": 16000,
+    "max_page_runes": 1024
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "experiment": "E131-avoid-profile",
+  "hypothesis": "H071",
+  "requires": "E130. Test its specific minimizing key witnesses by their nonzero difference distributions, independent of the already known repeat deficit. Two clocks with witness keyed by entire GP word length. Allow arbitrary initial shift per token. For each eligible length 2..10 and internal position tabulate nonzero differences after encrypting the Emerson I,III-IX bank. Add 28 uniform pseudo-observations, score log probability vs uniform over 28. Keep all zero sites fixed. Compare alignment against independent pooled permutations of nonzero internal differences within each page and length, 1999 PCG64(3913100+i) x2 clocks (i=0 ordinary,1 encrypted F). Secondary direct model check by 4999 length matched empirical simulations PCG64(3913120+i), lower tail of total score with zero terms scored zero. Bonferroni 4. No inference against other minimizers or families.",
+  "controls": "Two model-generated controls per clock (PCG64(3913130+2*i+j) conditional on LP2 interior lengths), full independent draws from Emerson, arbitrary word initial offset irrelevant. Require upper tail <=.05 after x4 on 199 shuffles each, PCG64(3913140+2*i+j). Also inspect transfer on four contiguous E123 Emerson windows with natural cuts. Retain numeric LP2-50, no whole page reading.",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1,
+    "max_runes": 16000,
+    "max_page_runes": 1024
+  }
+}

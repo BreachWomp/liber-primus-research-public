@@ -1,0 +1,15 @@
+{
+  "experiment": "E130-avoid-words",
+  "hypothesis": "H071",
+  "test": "Follow E128 with independent complete interior tokens conditional on length from Emerson I and III-IX, LP2 E026 page layouts. Optimize probability of at least one internal repeated pair per word under both standard additive encryption and the encrypted F clock. Allow arbitrary key at each word chosen from all past and the layout before sampling this word. For each token type record active-edge target sets, including forced FF for F holds. Exact minimum union over all possible key difference vectors by bitset branch-and-bound, search lengths 2..10 only, 200000 nodes per cell. If exhausted retain explicit lower bound max of column-wise minima plus forced mass, never use upper witness as lower. Longer lengths use forced only. Compare to observed words containing repeats. Poisson-binomial lower tail x22 across two rules and pooled plus ten sections. Alternate LP2-35 cut descriptive.",
+  "controls": "Directly enumerate 29^(length-1) targets independently for lengths 2..4 vs exact solver. Check inverse at minimizing witness, including forced words. Python Random(3913000+i) empirical draws matching lengths. Require minimizing simulation corrected bound >.05 and deliberately avoiding simulation with rejection up to 1000 corrected bound <=.05 if even zero hits can reach threshold, else record lack of power. Descriptive application to E123 contiguous controls. Check monotonicity and all minima against scalar tests.",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1,
+    "max_runes": 16000,
+    "max_page_runes": 1024
+  }
+}

@@ -1,0 +1,641 @@
+{
+  "models": {
+    "Emerson": {
+      "minimum": 9740,
+      "windows": 206082,
+      "target": [
+        7,
+        7,
+        7
+      ],
+      "q": 0.04726274007433934
+    },
+    "LP1": {
+      "minimum": 86,
+      "windows": 2001,
+      "target": [
+        7,
+        7,
+        7
+      ],
+      "q": 0.04297851074462768
+    }
+  },
+  "controls": [
+    {
+      "minimizer": {
+        "blocks": 3219,
+        "observed": 151,
+        "lower_expectation": 152.13876029929833,
+        "probability_bound": 0.48383281949418316,
+        "adjusted_bound": 1.0
+      },
+      "independent": {
+        "blocks": 3219,
+        "observed": 324,
+        "lower_expectation": 152.13876029929833,
+        "probability_bound": 1.0,
+        "adjusted_bound": 1.0
+      },
+      "avoidance": {
+        "blocks": 3219,
+        "observed": 0,
+        "lower_expectation": 152.13876029929833,
+        "probability_bound": 2.0633364853687024e-68,
+        "adjusted_bound": 4.5393402678111456e-67
+      },
+      "passed": true
+    },
+    {
+      "minimizer": {
+        "blocks": 3219,
+        "observed": 120,
+        "lower_expectation": 138.3478260869565,
+        "probability_bound": 0.05806461730052136,
+        "adjusted_bound": 1.0
+      },
+      "independent": {
+        "blocks": 3219,
+        "observed": 342,
+        "lower_expectation": 138.3478260869565,
+        "probability_bound": 1.0,
+        "adjusted_bound": 1.0
+      },
+      "avoidance": {
+        "blocks": 3219,
+        "observed": 0,
+        "lower_expectation": 138.3478260869565,
+        "probability_bound": 3.8629496066337584e-62,
+        "adjusted_bound": 8.498489134594268e-61
+      },
+      "passed": true
+    }
+  ],
+  "gate_passed": true,
+  "new_decryptions": [],
+  "numeric": {
+    "id": "LP2-50",
+    "edition": "LP2",
+    "page": 50,
+    "complete_page": 67,
+    "runes": "",
+    "text_with_layout": "2M\t0w\t3L\t3D\t2r\t0S\t1p\t15\n3V\t3e\t3I\t0n\t3u\t1O\t0u\t0Z\n3g\t2U\t1C\t0Y\t1N\t3n\t0W\t3Q\n22\t13\t0V\t3c\t0E\t34\t0W\t1t\n1D\t2N\t3H\t47\t0s\t2p\t0Z\t34\n0g\t3v\t1Q\t0s\t0D\t0K\t2h\t3D\n3L\t2x\t1Q\t20\t2n\t2L\t1C\t2p\n0A\t29\t3r\t0D\t45\t0k\t2e\t2W\n25\t3U\t1W\t2r\t46\t2s\t2X\t39\n3p\t0X\t0E\t1q\t0q\t4B\t49\t48\n3r\t3b\t3C\t1M\t1j\t0l\t4A\t48\n40\t3m\t4E\t0s\t2s\t1v\t3T\t0I\n3t\t2B\t2k\t2t\t2O\t0e\t2l\t1L",
+    "layout_scheme": "relikd_literal",
+    "source_refs": [
+      "relikd:pages/p40-53.txt",
+      "iddqd:liber-primus__transcription--master/liber-primus__transcription--master.txt"
+    ],
+    "status": "non_rune",
+    "image_ref": "https://raw.githubusercontent.com/scream314/cicada3301/10733feb487bb8beb9966d534727ee5897aa54fc/assets/2014/liber-primus-complete/67.jpg",
+    "transcription_agreement": true,
+    "rune_count": 0,
+    "runes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "by_page": {
+    "LP2-00": {
+      "blocks": 65,
+      "remainder": 2,
+      "hit_starts": [
+        120,
+        204
+      ]
+    },
+    "LP2-01": {
+      "blocks": 66,
+      "remainder": 2,
+      "hit_starts": [
+        192
+      ]
+    },
+    "LP2-02": {
+      "blocks": 50,
+      "remainder": 1,
+      "hit_starts": [
+        124
+      ]
+    },
+    "LP2-03": {
+      "blocks": 54,
+      "remainder": 1,
+      "hit_starts": [
+        52,
+        200
+      ]
+    },
+    "LP2-04": {
+      "blocks": 65,
+      "remainder": 1,
+      "hit_starts": [
+        32
+      ]
+    },
+    "LP2-05": {
+      "blocks": 65,
+      "remainder": 3,
+      "hit_starts": []
+    },
+    "LP2-06": {
+      "blocks": 49,
+      "remainder": 0,
+      "hit_starts": [
+        120
+      ]
+    },
+    "LP2-07": {
+      "blocks": 52,
+      "remainder": 0,
+      "hit_starts": []
+    },
+    "LP2-08": {
+      "blocks": 63,
+      "remainder": 3,
+      "hit_starts": [
+        104,
+        140
+      ]
+    },
+    "LP2-09": {
+      "blocks": 67,
+      "remainder": 0,
+      "hit_starts": [
+        60
+      ]
+    },
+    "LP2-10": {
+      "blocks": 65,
+      "remainder": 3,
+      "hit_starts": [
+        180
+      ]
+    },
+    "LP2-11": {
+      "blocks": 68,
+      "remainder": 1,
+      "hit_starts": []
+    },
+    "LP2-12": {
+      "blocks": 65,
+      "remainder": 1,
+      "hit_starts": [
+        204
+      ]
+    },
+    "LP2-13": {
+      "blocks": 68,
+      "remainder": 0,
+      "hit_starts": []
+    },
+    "LP2-14": {
+      "blocks": 34,
+      "remainder": 1,
+      "hit_starts": []
+    },
+    "LP2-15": {
+      "blocks": 39,
+      "remainder": 3,
+      "hit_starts": []
+    },
+    "LP2-16": {
+      "blocks": 66,
+      "remainder": 3,
+      "hit_starts": [
+        88
+      ]
+    },
+    "LP2-17": {
+      "blocks": 68,
+      "remainder": 1,
+      "hit_starts": []
+    },
+    "LP2-18": {
+      "blocks": 65,
+      "remainder": 0,
+      "hit_starts": [
+        84
+      ]
+    },
+    "LP2-19": {
+      "blocks": 67,
+      "remainder": 3,
+      "hit_starts": [
+        16,
+        44,
+        108,
+        148
+      ]
+    },
+    "LP2-20": {
+      "blocks": 67,
+      "remainder": 1,
+      "hit_starts": [
+        240
+      ]
+    },
+    "LP2-21": {
+      "blocks": 68,
+      "remainder": 1,
+      "hit_starts": [
+        156
+      ]
+    },
+    "LP2-22": {
+      "blocks": 32,
+      "remainder": 3,
+      "hit_starts": [
+        100
+      ]
+    },
+    "LP2-23": {
+      "blocks": 53,
+      "remainder": 1,
+      "hit_starts": []
+    },
+    "LP2-24": {
+      "blocks": 67,
+      "remainder": 2,
+      "hit_starts": [
+        56,
+        104,
+        116,
+        248
+      ]
+    },
+    "LP2-25": {
+      "blocks": 68,
+      "remainder": 1,
+      "hit_starts": [
+        28,
+        232
+      ]
+    },
+    "LP2-26": {
+      "blocks": 66,
+      "remainder": 1,
+      "hit_starts": [
+        60,
+        100
+      ]
+    },
+    "LP2-27": {
+      "blocks": 58,
+      "remainder": 2,
+      "hit_starts": [
+        12,
+        88,
+        120,
+        228
+      ]
+    },
+    "LP2-28": {
+      "blocks": 67,
+      "remainder": 1,
+      "hit_starts": []
+    },
+    "LP2-29": {
+      "blocks": 69,
+      "remainder": 1,
+      "hit_starts": [
+        112,
+        200
+      ]
+    },
+    "LP2-30": {
+      "blocks": 65,
+      "remainder": 3,
+      "hit_starts": [
+        72
+      ]
+    },
+    "LP2-31": {
+      "blocks": 67,
+      "remainder": 1,
+      "hit_starts": []
+    },
+    "LP2-32": {
+      "blocks": 30,
+      "remainder": 1,
+      "hit_starts": [
+        28
+      ]
+    },
+    "LP2-33": {
+      "blocks": 53,
+      "remainder": 2,
+      "hit_starts": [
+        180
+      ]
+    },
+    "LP2-34": {
+      "blocks": 65,
+      "remainder": 1,
+      "hit_starts": [
+        20,
+        132,
+        208
+      ]
+    },
+    "LP2-35": {
+      "blocks": 67,
+      "remainder": 3,
+      "hit_starts": [
+        200,
+        264
+      ]
+    },
+    "LP2-36": {
+      "blocks": 59,
+      "remainder": 2,
+      "hit_starts": [
+        68
+      ]
+    },
+    "LP2-37": {
+      "blocks": 57,
+      "remainder": 0,
+      "hit_starts": []
+    },
+    "LP2-38": {
+      "blocks": 57,
+      "remainder": 0,
+      "hit_starts": []
+    },
+    "LP2-39": {
+      "blocks": 60,
+      "remainder": 0,
+      "hit_starts": []
+    },
+    "LP2-40": {
+      "blocks": 57,
+      "remainder": 3,
+      "hit_starts": []
+    },
+    "LP2-41": {
+      "blocks": 68,
+      "remainder": 1,
+      "hit_starts": [
+        44,
+        268
+      ]
+    },
+    "LP2-42": {
+      "blocks": 68,
+      "remainder": 0,
+      "hit_starts": [
+        20
+      ]
+    },
+    "LP2-43": {
+      "blocks": 68,
+      "remainder": 2,
+      "hit_starts": [
+        152
+      ]
+    },
+    "LP2-44": {
+      "blocks": 68,
+      "remainder": 1,
+      "hit_starts": [
+        68
+      ]
+    },
+    "LP2-45": {
+      "blocks": 67,
+      "remainder": 2,
+      "hit_starts": [
+        224
+      ]
+    },
+    "LP2-46": {
+      "blocks": 67,
+      "remainder": 2,
+      "hit_starts": [
+        108
+      ]
+    },
+    "LP2-47": {
+      "blocks": 68,
+      "remainder": 2,
+      "hit_starts": []
+    },
+    "LP2-48": {
+      "blocks": 67,
+      "remainder": 3,
+      "hit_starts": []
+    },
+    "LP2-49": {
+      "blocks": 16,
+      "remainder": 2,
+      "hit_starts": []
+    },
+    "LP2-50": {
+      "blocks": 0,
+      "remainder": 0,
+      "hit_starts": []
+    },
+    "LP2-51": {
+      "blocks": 23,
+      "remainder": 0,
+      "hit_starts": [
+        0
+      ]
+    },
+    "LP2-52": {
+      "blocks": 65,
+      "remainder": 3,
+      "hit_starts": []
+    },
+    "LP2-53": {
+      "blocks": 44,
+      "remainder": 3,
+      "hit_starts": []
+    },
+    "LP2-54": {
+      "blocks": 58,
+      "remainder": 0,
+      "hit_starts": []
+    },
+    "LP2-55": {
+      "blocks": 19,
+      "remainder": 0,
+      "hit_starts": [
+        56
+      ]
+    }
+  },
+  "unknown": {
+    "Emerson": {
+      "pooled": {
+        "blocks": 3219,
+        "observed": 54,
+        "lower_expectation": 152.13876029929833,
+        "probability_bound": 8.209504966434544e-21,
+        "adjusted_bound": 1.8060910926155997e-19
+      },
+      "LP2-00_02": {
+        "blocks": 181,
+        "observed": 4,
+        "lower_expectation": 8.55455595345542,
+        "probability_bound": 0.06734013123654253,
+        "adjusted_bound": 1.0
+      },
+      "LP2-03_07": {
+        "blocks": 285,
+        "observed": 4,
+        "lower_expectation": 13.46988092118671,
+        "probability_bound": 0.0022484402913554046,
+        "adjusted_bound": 0.0494656864098189
+      },
+      "LP2-08_14": {
+        "blocks": 430,
+        "observed": 5,
+        "lower_expectation": 20.322978231965916,
+        "probability_bound": 4.209171291228273e-05,
+        "adjusted_bound": 0.0009260176840702201
+      },
+      "LP2-15_22": {
+        "blocks": 472,
+        "observed": 9,
+        "lower_expectation": 22.308013315088168,
+        "probability_bound": 0.0010152471154593085,
+        "adjusted_bound": 0.022335436540104787
+      },
+      "LP2-23_26": {
+        "blocks": 254,
+        "observed": 8,
+        "lower_expectation": 12.004735978882191,
+        "probability_bound": 0.1484193329570074,
+        "adjusted_bound": 1.0
+      },
+      "LP2-27_32": {
+        "blocks": 356,
+        "observed": 8,
+        "lower_expectation": 16.825535466464803,
+        "probability_bound": 0.012303402471635529,
+        "adjusted_bound": 0.27067485437598165
+      },
+      "LP2-33_39": {
+        "blocks": 418,
+        "observed": 7,
+        "lower_expectation": 19.75582535107384,
+        "probability_bound": 0.0007440265174181762,
+        "adjusted_bound": 0.016368583383199877
+      },
+      "LP2-40_53": {
+        "blocks": 746,
+        "observed": 8,
+        "lower_expectation": 35.258004095457146,
+        "probability_bound": 2.1946876811261225e-08,
+        "adjusted_bound": 4.82831289847747e-07
+      },
+      "LP2-54_55": {
+        "blocks": 77,
+        "observed": 1,
+        "lower_expectation": 3.639230985724129,
+        "probability_bound": 0.11586660477546133,
+        "adjusted_bound": 1.0
+      },
+      "LP2-40_55": {
+        "blocks": 823,
+        "observed": 9,
+        "lower_expectation": 38.89723508118127,
+        "probability_bound": 5.251207365633917e-09,
+        "adjusted_bound": 1.1552656204394617e-07
+      }
+    },
+    "LP1": {
+      "pooled": {
+        "blocks": 3219,
+        "observed": 54,
+        "lower_expectation": 138.3478260869565,
+        "probability_bound": 7.528548859321596e-17,
+        "adjusted_bound": 1.6562807490507513e-15
+      },
+      "LP2-00_02": {
+        "blocks": 181,
+        "observed": 4,
+        "lower_expectation": 7.7791104447776105,
+        "probability_bound": 0.10776138497872124,
+        "adjusted_bound": 1.0
+      },
+      "LP2-03_07": {
+        "blocks": 285,
+        "observed": 4,
+        "lower_expectation": 12.24887556221889,
+        "probability_bound": 0.005611113760580007,
+        "adjusted_bound": 0.12344450273276016
+      },
+      "LP2-08_14": {
+        "blocks": 430,
+        "observed": 5,
+        "lower_expectation": 18.480759620189904,
+        "probability_bound": 0.00018126677867822194,
+        "adjusted_bound": 0.003987869130920882
+      },
+      "LP2-15_22": {
+        "blocks": 472,
+        "observed": 9,
+        "lower_expectation": 20.285857071464267,
+        "probability_bound": 0.0036469459243055422,
+        "adjusted_bound": 0.08023281033472193
+      },
+      "LP2-23_26": {
+        "blocks": 254,
+        "observed": 8,
+        "lower_expectation": 10.916541729135432,
+        "probability_bound": 0.23366504987337325,
+        "adjusted_bound": 1.0
+      },
+      "LP2-27_32": {
+        "blocks": 356,
+        "observed": 8,
+        "lower_expectation": 15.300349825087455,
+        "probability_bound": 0.0293735627012377,
+        "adjusted_bound": 0.6462183794272294
+      },
+      "LP2-33_39": {
+        "blocks": 418,
+        "observed": 7,
+        "lower_expectation": 17.965017491254372,
+        "probability_bound": 0.002532315863060199,
+        "adjusted_bound": 0.05571094898732438
+      },
+      "LP2-40_53": {
+        "blocks": 746,
+        "observed": 8,
+        "lower_expectation": 32.06196901549225,
+        "probability_bound": 2.890967892061578e-07,
+        "adjusted_bound": 6.360129362535471e-06
+      },
+      "LP2-54_55": {
+        "blocks": 77,
+        "observed": 1,
+        "lower_expectation": 3.309345327336332,
+        "probability_bound": 0.15139328325201537,
+        "adjusted_bound": 1.0
+      },
+      "LP2-40_55": {
+        "blocks": 823,
+        "observed": 9,
+        "lower_expectation": 35.37131434282858,
+        "probability_bound": 8.854027439098932e-08,
+        "adjusted_bound": 1.947886036601765e-06
+      }
+    }
+  },
+  "external": {
+    "Emerson": {
+      "blocks": 3219,
+      "observed": 125,
+      "lower_expectation": 152.13876029929833,
+      "probability_bound": 0.011724619264520172,
+      "adjusted_bound": 0.2579416238194438
+    },
+    "LP1": {
+      "blocks": 3219,
+      "observed": 125,
+      "lower_expectation": 138.3478260869565,
+      "probability_bound": 0.13130112529562543,
+      "adjusted_bound": 1.0
+    }
+  }
+}

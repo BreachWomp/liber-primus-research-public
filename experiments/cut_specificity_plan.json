@@ -1,0 +1,14 @@
+{
+  "experiment": "E113-cut-specificity",
+  "hypothesis": "H066",
+  "motivation": "E112 found 23 repeats at 2877 cuts, including zero of 434 at LP2-15..22. Distinguish the existing low adjacency rate from an additional cut-specific effect. Adaptive, no new historical discovery.",
+  "test": "Condition on each page's exact number of repeats among all successive runes, no page join. Under uniform repeat locations on that page compute exact distribution of cut hits via hypergeometric polynomial, convolve within pooled and ten E012 groups. Two-sided doubled smaller inclusive tail, Bonferroni 11. Alternate LP2-35 cut at index 80 removed as descriptive sensitivity. Retain all other E026 cuts and numeric LP2-50.",
+  "controls": "Combinatorial normalization and expectation per page, exhaustive eight-edge test, and two pooled extreme synthetic patterns with five repeats assigned to cuts or five to interior per page (cap at available count). Both adjusted tails <=.05 and correct direction. Exact, no draws. No assumption of equal plaintext likelihood by word.",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1
+  }
+}

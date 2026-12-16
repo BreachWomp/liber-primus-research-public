@@ -1,0 +1,159 @@
+{
+  "created_at": "2026-12-11T22:17:59.528426+00:00",
+  "status": "phase33_transition_tests_and_conditional_collision_bounds_no_supported_decryption",
+  "report": "reports/attack_phase33_report.md",
+  "entries": [
+    {
+      "id": "E092-affine-transitions",
+      "output": "results/E092-affine-transitions-8f08613e3679.json",
+      "sha256": "8c73dd76c9bd9388766b31fb733c832fb04f67a2a1a10170f014bce1a2e9b52c",
+      "fingerprint": "8f08613e36790b244137efd50eb9076ba76ca5894d2ee1c2a45151db9c8d1a8b"
+    },
+    {
+      "id": "E093-transition-profile",
+      "output": "results/E093-transition-profile-830868df9785.json",
+      "sha256": "50554994e49b038c0eff18b7d666f7404df0af28a8d61867062e91e3af5bb693",
+      "fingerprint": "830868df978518e869ebc10bcc2bc6567c09e80f9a70c5ed317b1a09cd1b32d7"
+    },
+    {
+      "id": "E094-collision-bound",
+      "output": "results/E094-collision-bound-84270eb96cc6.json",
+      "sha256": "9e84058132e06e379828401497c075a9df258fa0b5551b72c8faa0ccc0210225",
+      "fingerprint": "84270eb96cc6351979edab1be4773525257ad2592af90d6b5d70a4d264b2e041"
+    },
+    {
+      "id": "E095-layout-collisions",
+      "output": "results/E095-layout-collisions-7da2d7109560.json",
+      "sha256": "189d6d78b6fdedf6f944009a43a5e003e0f21360fe53e2bb6c1108d76ead96b0",
+      "fingerprint": "7da2d71095602c755adeab48c535e6c29bc17025ada7c70639868343ad71d975"
+    },
+    {
+      "id": "E096-step-cipher",
+      "output": "results/E096-step-cipher-cc03f3a800f8.json",
+      "sha256": "a19a04dd479806e2916574d7a8ed7153ec8c40b0fb039087f7c7197d44eacb00",
+      "fingerprint": "cc03f3a800f8ac9fbbe4dfc9d8b500168d287f399b61e6cbbdb9b10c147e162e"
+    }
+  ],
+  "results": {
+    "H056": {
+      "discovery": {
+        "a": 1,
+        "b": 13,
+        "sign": 1,
+        "hits": 273,
+        "expected": 229.32142857142858,
+        "p": 0.8944
+      },
+      "transfer": {
+        "a": 1,
+        "b": 13,
+        "sign": 1,
+        "hits": 226,
+        "expected": 228.35714285714286,
+        "p": 0.5722
+      }
+    },
+    "H057": {
+      "same": 0.5054,
+      "ordered": 0.4382,
+      "step": 0.3422
+    },
+    "H058": {
+      "pooled": {
+        "Emerson": {
+          "blocks": 3219,
+          "observed": 54,
+          "lower_expectation": 152.13876029929833,
+          "probability_bound": 8.209504966434544e-21,
+          "adjusted_bound": 1.8060910926155997e-19
+        },
+        "LP1": {
+          "blocks": 3219,
+          "observed": 54,
+          "lower_expectation": 138.3478260869565,
+          "probability_bound": 7.528548859321596e-17,
+          "adjusted_bound": 1.6562807490507513e-15
+        }
+      },
+      "layout": {
+        "blocks": 3219,
+        "observed": 54,
+        "expected": 96.27104023134277,
+        "tail": 1.3877327191056731e-06,
+        "sensitivity": {
+          "2": {
+            "bound": 0.005701463307295986,
+            "t": 0.2,
+            "groups": 1625
+          },
+          "4": {
+            "bound": 0.05689303616117125,
+            "t": 0.15,
+            "groups": 825
+          },
+          "8": {
+            "bound": 0.23238701158478423,
+            "t": 0.076,
+            "groups": 435
+          },
+          "16": {
+            "bound": 0.4753217177451854,
+            "t": 0.039,
+            "groups": 239
+          },
+          "page": {
+            "bound": 0.831162029196773,
+            "t": 0.01,
+            "groups": 55
+          },
+          "whole": {
+            "bound": 1.0,
+            "t": 0.0,
+            "groups": 1
+          }
+        }
+      }
+    },
+    "H059": {
+      "rule": [
+        27,
+        -1,
+        "prime",
+        true,
+        2
+      ],
+      "discovery": 0.1906,
+      "transfer": 0.8437,
+      "exact_controls": 3
+    }
+  },
+  "validation_sha256": {
+    "results/phase33_validation.json": "9277eddd641ae95cdce6f22a3208b0d1bbcfbba45864ef0e03bf2108754f5a26",
+    "results/validation_phase33.txt": "10a5284f860b4b273d1754d79435ddf4b1e13851a37efe3787c2e1e0bb3648c2",
+    "results/phase33_processes.json": "8280e099cda99b889f4412bcd7a5d3a3c7c0b67a73c486d909a47d4f04657fe4"
+  },
+  "tests_passed": 153,
+  "successful_tasks": 5,
+  "failed_launches": 1,
+  "seconds": 14.396164900012081,
+  "supervised_seconds": 19.821053800027585,
+  "peak_sampled_bytes": 213663744,
+  "new_decryptions": [],
+  "next_queue": [
+    {
+      "id": "H060",
+      "priority": 1,
+      "task": "Freeze a lexical position test for the zero-step marker before any further key search. Require held-out transfer and matched layout controls."
+    },
+    {
+      "id": "H031",
+      "priority": 2,
+      "task": "Short-page word-frequency counterexample remains unresolved; do not extrapolate long-page capability."
+    },
+    {
+      "id": "H053",
+      "priority": 3,
+      "task": "Benchmark exact profiling of all29 unknown initial values per candidate permutation: only first plaintext rune changes. Freeze model/initializer and fresh control criteria before testing unknown pages; explicitly retain first-rune ambiguity and no omitted source rune. Do not claim E086 covered nonzero IVs."
+    }
+  ]
+}

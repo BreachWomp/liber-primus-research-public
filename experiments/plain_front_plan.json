@@ -1,0 +1,15 @@
+{
+  "experiment": "E142-plain-front",
+  "hypothesis": "H077",
+  "test": "P_i=sign*(C_i-C_prev)+K[P_prev] mod 29. Both previous states zero at page starts. All 29 table entries free. No reset at cuts. A second mode uses raw C_i instead of difference. Search signs and modes blindly. Parallel page prefixes start at F. For each partial table advance every page until its next missing entry. Assign the entry blocking most pages, tie most common training symbol then smallest. Try every value in 0..28. Rank by summed log odds against uniform using equal weights of E125 within-word transition and E141 positional log probabilities. Keep 64 partial tables per sign and mode after each expansion, use zero for unreachable entries. Archive winner on reserved inputs only after controls.",
+  "controls": "Use E123 natural plaintext windows 0..3. Train pages with page%4 != i, predict others. Draw Python Random(4114200+i) keys uniform on 29, except i=1 uses [11,12,14,21,22,25,27,28] to model reduced repeats, i=3 uniform permutation. Modes difference,difference,raw,raw and signs +,-,+,-. Require exact complete fit text and correct visited table entries for >=3/4 with at least one per mode, and >=3/4 matched prediction p<=.01. No oracle signs or entries. Separately report unvisited entries, exact reserved text and suffix accuracy. No unknowns in E142. PCG64(4114210+i) 199 shuffles of nonzero first differences inside each reserved page pinning first rune and zero locations, upper inclusive plus one pooled prediction p per trial, no real-data claim. Roundtrip controls. Supervised cap, 64 beam, maximum 29 rounds.",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1,
+    "max_runes": 16000,
+    "max_page_runes": 1024
+  }
+}

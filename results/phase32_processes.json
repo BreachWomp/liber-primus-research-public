@@ -1,0 +1,50 @@
+[
+  {
+    "experiment": "E087-word-orbits",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 1.760485900013009,
+    "peak_sampled_bytes": 143060992,
+    "log": "results/E087-word-orbits-process.txt"
+  },
+  {
+    "experiment": "E088-word-orbits",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 4.012191900023026,
+    "peak_sampled_bytes": 144363520,
+    "log": "results/E088-word-orbits-process.txt"
+  },
+  {
+    "experiment": "E089-short-transfer",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 4.264059799985262,
+    "peak_sampled_bytes": 134311936,
+    "log": "results/E089-short-transfer-process.txt"
+  },
+  {
+    "experiment": "E090-page-stream",
+    "exit_code": 1,
+    "reason": null,
+    "seconds": 14.274431199999526,
+    "peak_sampled_bytes": 183316480,
+    "log": "results/E090-page-stream-process.txt"
+  },
+  {
+    "experiment": "E090-page-stream",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 14.526356500020484,
+    "peak_sampled_bytes": 194691072,
+    "log": "results/E090-page-stream-attempt02-process.txt"
+  },
+  {
+    "experiment": "E091-stream-transfer",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 1.2591219999885652,
+    "peak_sampled_bytes": 186892288,
+    "log": "results/E091-stream-transfer-process.txt"
+  }
+]

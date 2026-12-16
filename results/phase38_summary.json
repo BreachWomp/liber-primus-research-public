@@ -1,0 +1,107 @@
+{
+  "created_at": "2026-12-11T23:39:23.504426+00:00",
+  "status": "phase38_encrypted_f_clock_no_supported_decryption",
+  "report": "reports/attack_phase38_report.md",
+  "entries": [
+    {
+      "id": "E123-hold-gate",
+      "output": "results/E123-hold-gate-6d8cc977047c.json",
+      "sha256": "5d14852bee1a69a48be911ab3aab9253ac1c1ab936568575e2bbc29ede19b479",
+      "fingerprint": "6d8cc977047c4ace49e825fdadb34ec8adb903c29726c6617fd36c6d787d5e51"
+    },
+    {
+      "id": "E124-hold-delta",
+      "output": "results/E124-hold-delta-acec81675510.json",
+      "sha256": "548f97dc1a4fb45343303c5e8d22546170b1dfdbeb6f63c6a90c0d65bc0c6064",
+      "fingerprint": "acec816755104e1797665b08138199400a41f34a041c7d3c818ed94c99330091"
+    },
+    {
+      "id": "E125-hold-keys",
+      "output": "results/E125-hold-keys-20fe8fcba6d9.json",
+      "sha256": "ea6d313e00f8477d3817ec07fc533845af484d715dfa70d1e2fcbd1a74e34da7",
+      "fingerprint": "20fe8fcba6d974ad8811657f6742f6419aed278a5c63c987aff194526de2bfb0"
+    },
+    {
+      "id": "E126-hold-cribs",
+      "output": "results/E126-hold-cribs-ba80a717cf46.json",
+      "sha256": "b8f679e9ff2c0909664b8a098740a6d8885baab815c96b5cbec771488a32c432",
+      "fingerprint": "ba80a717cf46b0fb80607216f5676c8bbebd4a550013d15e1654be2297dedf9d"
+    },
+    {
+      "id": "E127-hold-predict",
+      "output": "results/E127-hold-predict-e42e4d1c1fff.json",
+      "sha256": "17141c970d2aa70ea626a650694cee849e466792e551075de9e3ec8089e1c103",
+      "fingerprint": "e42e4d1c1ffff7a2153be1bd476030a6d62f91802dda27483e742176588091ed"
+    },
+    {
+      "id": "E128-hold-bound",
+      "output": "results/E128-hold-bound-ddd0efc1f4ea.json",
+      "sha256": "e11f5ef750fe7ed747be5b169ac2263b5917d40e67bf637dba678384373b45d2",
+      "fingerprint": "ddd0efc1f4ea45eb77f38dfe2b942cece825eaf7b73a2aa824708604cf0172f9"
+    }
+  ],
+  "results": {
+    "H070": {
+      "toy": 34226,
+      "delta": [
+        0.0217,
+        0.1637,
+        0.0268
+      ],
+      "recipes": 5830,
+      "pooled": 0.3484,
+      "placements": {
+        "OF THE": 4,
+        "OF A": 1,
+        "FOR": 23
+      },
+      "adjusted_predict": {
+        "7": 1.0,
+        "11": 0.99,
+        "20": 0.376,
+        "33": 0.402
+      },
+      "observed": 54,
+      "expected": [
+        149.23344105744314,
+        148.0,
+        100.48266538525489
+      ],
+      "adjusted_bound": [
+        1.7592207447630785e-19,
+        4.025866769210717e-19,
+        5.670241305298568e-07
+      ]
+    }
+  },
+  "validation_sha256": {
+    "results/phase38_validation.json": "d1858f3c1df63f7a340bac34ca63e3f2f30791a0616646791870b3ccb51fecbe",
+    "results/validation_phase38.txt": "3f354e4a24c1dc5c895a02a2175467725f04aebf1d63bd635eaa52d448704396",
+    "results/phase38_processes.json": "8c9e2f281c9a47ba78201a00de623fd0bffad79f85cd05d88bd62e9ae8abbdef"
+  },
+  "tests_passed": 177,
+  "successful_tasks": 6,
+  "failed_launches": 0,
+  "stopped_at_control_gate": [],
+  "seconds": 31.01848629998858,
+  "supervised_seconds": 35.339258899970446,
+  "peak_sampled_bytes": 195448832,
+  "new_decryptions": [],
+  "next_queue": [
+    {
+      "id": "H071",
+      "priority": 1,
+      "task": "Evaluate encrypted F with complete empirical words sampled at fixed lengths. Check power against deliberately repeat-avoiding schedules and apply section corrections."
+    },
+    {
+      "id": "H031",
+      "priority": 2,
+      "task": "Short-page word-frequency counterexample remains unresolved; do not extrapolate long-page capability."
+    },
+    {
+      "id": "H053",
+      "priority": 3,
+      "task": "Benchmark exact profiling of all29 unknown initial values per candidate permutation: only first plaintext rune changes. Freeze model/initializer and fresh control criteria before testing unknown pages; explicitly retain first-rune ambiguity and no omitted source rune. Do not claim E086 covered nonzero IVs."
+    }
+  ]
+}

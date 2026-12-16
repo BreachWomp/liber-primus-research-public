@@ -1,0 +1,15 @@
+{
+  "experiment": "E145-plain-capacity",
+  "hypothesis": "H077",
+  "requires": "E142. Key-independent test after E144 failed. A fixed previous-plaintext table makes internal signed differences or raw ciphertext suffixes from offset one deterministic for each plaintext word, even if page-initial states unknown. Under any such table, counts of any single 3-rune word are bounded by maximum category occupancy. Test GP AND [24,9,23], most frequent in both earlier banks. Complete E026 interiors only, ignore page fragments. Scopes 11 (pooled and ten E012), raw, differences, or the larger of the two capacities per page allowing both sign and mode changes. Compute one-table per scope raw and differences and one per page with free mode. Under independent empirical tokens at fixed lengths from training Emerson or LP1 eligible interior draws, exact binomial lower tail on observed upper bound. Bonferroni 66. Also record descriptive per-page bounds, two-rune THE cap and alternate LP2-35. No decryption claim.",
+  "controls": "Use E142 four full planted windows, arbitrary page-specific mode (alternating raw/difference by page), sign, key and IV Python Random(4114500+i), check resynthesis, verify upper bounds for every word using expected category-invariance. Also test pooled constant rule in both modes. Recount actual frequencies in the contiguous Emerson windows. Numeric LP2-50 explicit.",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1,
+    "max_runes": 16000,
+    "max_page_runes": 1024
+  }
+}

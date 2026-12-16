@@ -1,0 +1,15 @@
+{
+  "experiment": "E128-hold-bound",
+  "hypothesis": "H070",
+  "requires": "E123. Adapt E094/E095 repeat deficit to the encrypted F clock. Before each 4-rune block permit any 4 shifts chosen using all past data and layout, independent of current draw. Advance only after nonzero plaintext. Collision if FF or active edge difference equals corresponding consumed shift difference. Minimize union over all 29^3 shift difference triples for each of 3 empirical models. Unconditional Emerson paragraph windows (I, III-IX), LP1 six eligible fixtures, and Emerson by E026 internal cut mask. Include FF as forced. No cross-block edges. Independent block draws within each model, conditional lower probability bound valid even with adaptive choice from past. Poisson-binomial lower tail, Bonferroni 3 pooled tests. No assumption across manuscript beyond stated models.",
+  "controls": "Rowwise literal encryption and inverse on every training block with minimizing target, compare to algebraic count. Check all triples on 100 toy windows of length four sampled from GP indices [0,0,1,2,28] using Python Random(3812800). Test simulated minimizing schedules vs deliberate repeat avoidance on 3219 blocks using Python Random(3812801+i), cap 1000 per block. Require ordinary adjusted p>.05 and avoidance <=.05 in all three before manuscript test. Report four contiguous E123 Emerson windows with natural cuts for context, no inference.",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1,
+    "max_runes": 16000,
+    "max_page_runes": 1024
+  }
+}

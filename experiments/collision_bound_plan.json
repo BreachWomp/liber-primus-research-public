@@ -1,0 +1,18 @@
+{
+  "experiment": "E094-collision-bound",
+  "hypothesis": "H058",
+  "motivation": "The observed repeat deficit persists without a transferable E092 rule. The minimum marginal difference frequency was inspected on the Emerson training set and LP1. This is an adaptive model diagnostic.",
+  "model": "Every complete disjoint block of four GP runes, from offset zero per page, is an independent uniform draw from all overlapping 4-rune windows of a specified corpus, counted with multiplicity. A window stays inside its paragraph (Emerson I,III-IX) or fixture (six LP1 eligible). Ignore leftover positions and interblock edges only for scoring. Two separate empirical models, without word conditioning. Source layouts and numeric LP2-50 retained.",
+  "cipher": "C_i=a*P_i+K_i mod 29, a nonzero constant within a block. Arbitrary K independent of the sampled plaintext, no plaintext-dependent skips. A collision on edge j iff deltaP_j= (K_j-K_(j+1))/a. Every target triple realizable. Minimize probability of at least one collision per block over all 29^3 triples by exact inclusion-exclusion. No control over other properties of plaintext. Independence across blocks is essential for the tail.",
+  "test": "Count complete blocks containing any equal pair among their three internal edges. Under either model, for any fixed stream the sum stochastically dominates Binomial(n,q_min). Compute the exact rational binomial lower tail at observed count. The bound also holds after mixing independent streams. Test pooled plus ten E012 groups per model with Bonferroni 22 across 2x11 tests. Store numerator inputs, float upper tail bound on lower-tail probability and corrected values, threshold .05. Never claim exclusion beyond these plug-in models or project-wide significance.",
+  "controls": "Python Random(3301095+i) for models i=0 Emerson,1 LP1. Draw n pooled blocks per trial from that model with replacement, test a=11,K[0]=23, K[j+1]=K[j]-a*t[j] using minimizing triple t then independent uniform triple per block then uniform additive triple with all plaintext steps resampled conditional on missing the target (deliberate violation). Verify collision identity and full roundtrip of all control blocks. Require adjusted bound>.05 on the first two and <=.05 for injected avoidance. Check actual contiguous withheld Emerson X-XII prefixes (paragraphs concatenated, first 12956 runes distributed in page lengths) with the fixed minimizing Emerson triple as a descriptive external stress test of independence. Use LP1 separately. No fitting on LP2.",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1,
+    "windows": 300000,
+    "max_draws_per_block": 1000
+  }
+}

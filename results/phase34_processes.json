@@ -1,0 +1,66 @@
+[
+  {
+    "experiment": "E097-marker",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 4.2641368999902625,
+    "peak_sampled_bytes": 182362112,
+    "log": "results/E097-marker-process.txt"
+  },
+  {
+    "experiment": "E098-marker-envelope",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 2.0102779000008013,
+    "peak_sampled_bytes": 193748992,
+    "log": "results/E098-marker-envelope-process.txt"
+  },
+  {
+    "experiment": "E099-word-position",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 9.771380100020906,
+    "peak_sampled_bytes": 235008000,
+    "log": "results/E099-word-position-process.txt"
+  },
+  {
+    "experiment": "E100-section-marker",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 1.7594552999944426,
+    "peak_sampled_bytes": 198512640,
+    "log": "results/E100-section-marker-process.txt"
+  },
+  {
+    "experiment": "E101-local-marker",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 1.7621595000091475,
+    "peak_sampled_bytes": 192012288,
+    "log": "results/E101-local-marker-process.txt"
+  },
+  {
+    "experiment": "E102-marker-stress",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 2.7624621000140905,
+    "peak_sampled_bytes": 188575744,
+    "log": "results/E102-marker-stress-process.txt"
+  },
+  {
+    "experiment": "E103-reverse-marker",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 3.0107119000167586,
+    "peak_sampled_bytes": 193081344,
+    "log": "results/E103-reverse-marker-process.txt"
+  },
+  {
+    "experiment": "E104-interior",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 0.758294900006149,
+    "peak_sampled_bytes": 197509120,
+    "log": "results/E104-interior-process.txt"
+  }
+]

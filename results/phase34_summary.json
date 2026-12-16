@@ -1,0 +1,172 @@
+{
+  "created_at": "2026-12-11T22:44:34.677014+00:00",
+  "status": "phase34_local_repeat_pattern_no_confirmed_marker",
+  "report": "reports/attack_phase34_report.md",
+  "entries": [
+    {
+      "id": "E097-marker",
+      "output": "results/E097-marker-9fe4c7211e17.json",
+      "sha256": "c2a473684ffa073499d26729ad5e238ea8cd14aa2f0f2e4ad8d693f4ae23ed24",
+      "fingerprint": "9fe4c7211e1796e8945eef56b96ee9f7152520b69a9a3da902c4862ec7f05fd5"
+    },
+    {
+      "id": "E098-marker-envelope",
+      "output": "results/E098-marker-envelope-88c0c9454bec.json",
+      "sha256": "ac3abc1509538bc81e4a5a9763419aef9cadbd281162c4168fe43374ae2e7532",
+      "fingerprint": "88c0c9454bec2c0446823a677f9831e63fc58e88df8b5e9edd912c4d27fe1c71"
+    },
+    {
+      "id": "E099-word-position",
+      "output": "results/E099-word-position-4568fc87ea0e.json",
+      "sha256": "fcaaaaa5893e356d4dabc4deb82974977313f941f943f72b7f6c596273ccfada",
+      "fingerprint": "4568fc87ea0e11803f7d1cbf5b7d966814d1807adb8afc57ae574a7015f1ec7f"
+    },
+    {
+      "id": "E100-section-marker",
+      "output": "results/E100-section-marker-b9a5515790bf.json",
+      "sha256": "8abd87fa4026564badc113cba931c727f0600eb797461e437f74dd4e1af62203",
+      "fingerprint": "b9a5515790bfe64e22d656c64a6c4e743c30c68c6e6e6a6572569f707c994038"
+    },
+    {
+      "id": "E101-local-marker",
+      "output": "results/E101-local-marker-5d8b4cf70b74.json",
+      "sha256": "de2cc19ea57d0e9b37e61b302fae2b9be46c3ffb80b2af54347e10fa19b6d71e",
+      "fingerprint": "5d8b4cf70b743e12ac28368f3ae5ee695cd3a2a92503bb520ffd7adb88ad2cca"
+    },
+    {
+      "id": "E102-marker-stress",
+      "output": "results/E102-marker-stress-c778eb86724b.json",
+      "sha256": "4b03b2c1eee1da17adcea57bc28ac78a393c989588af9efe24cf12783cc45c7e",
+      "fingerprint": "c778eb86724bd8797fde6ef9e1884c2d541e2bfcef2efb6bc4ea3f878beba551"
+    },
+    {
+      "id": "E103-reverse-marker",
+      "output": "results/E103-reverse-marker-79786211f0b8.json",
+      "sha256": "fc041cff09c9d6751a58076375eae8e9857c7eb1f36b2727d5b4817b5c5ba01f",
+      "fingerprint": "79786211f0b84e10f74ec9444871379c2aca5a78b2f1efbeb0e01af506462b66"
+    },
+    {
+      "id": "E104-interior",
+      "output": "results/E104-interior-b82d08207faa.json",
+      "sha256": "3b032a23d13d29629d21411c21bcb5c4808abf9d227f25bf5f4abf715d76b435",
+      "fingerprint": "b82d08207faa5cb158a494364e51e6dd2bed1252fe12e240e326e8347e0a7eeb"
+    }
+  ],
+  "results": {
+    "H060": {
+      "controls": [
+        4,
+        4,
+        4
+      ],
+      "discovery": 0.2692,
+      "transfer": 0.4122,
+      "global_max": -43.55964772001519,
+      "section_max": -11.241039457743717,
+      "page_max": 41.64575974215068
+    },
+    "H061": {
+      "controls": [
+        0.9986081039282401,
+        0.9993813795236622,
+        1.0,
+        0.9986081039282401,
+        0.9993813795236622,
+        1.0
+      ],
+      "unknown": [
+        [
+          "C",
+          "start",
+          0.966,
+          0.874
+        ],
+        [
+          "C",
+          "end",
+          0.239,
+          0.583
+        ],
+        [
+          "C",
+          "cell",
+          0.655,
+          0.704
+        ],
+        [
+          "D",
+          "start",
+          0.838,
+          0.875
+        ],
+        [
+          "D",
+          "end",
+          0.872,
+          0.814
+        ],
+        [
+          "D",
+          "cell",
+          0.716,
+          0.797
+        ]
+      ]
+    },
+    "H062": {
+      "group": "LP2-15_22",
+      "adjusted_p": 0.0019,
+      "exceedances": 37,
+      "stress": {
+        "omit": 0.2861,
+        "cyclic": 0.0025,
+        "held": 0.4359,
+        "lp1": 0.9432,
+        "length": 0.0011
+      },
+      "interior": {
+        "expected": 5.477469393992662,
+        "observed": 10,
+        "p": 0.00232278242410379,
+        "adjusted_p": 0.0464556484820758
+      }
+    },
+    "H063": {
+      "scored": [
+        1184,
+        701
+      ],
+      "discovery": 0.072,
+      "transfer": 0.521
+    }
+  },
+  "validation_sha256": {
+    "results/phase34_final_validation.json": "08637be7821027fe1c5c53a3a7d0846d38c1301e628c179df874d7747e6a9f42",
+    "results/validation_phase34.txt": "2e7d543bf83550447b6464a54e6e81bcd53369f27b75ca7020ea4bc4bb46e5fc",
+    "results/phase34_processes.json": "f1e67261830884b7616f83c12d01858016538c833bd5fdde13e1f744f9ecd274"
+  },
+  "tests_passed": 158,
+  "successful_tasks": 8,
+  "failed_launches": 0,
+  "seconds": 20.55144609999843,
+  "supervised_seconds": 26.098878600052558,
+  "peak_sampled_bytes": 235008000,
+  "new_decryptions": [],
+  "next_queue": [
+    {
+      "id": "H064",
+      "priority": 1,
+      "task": "Freeze a pair-dependent zero-step rule and reversible feedback cipher. Test predictions on nonzero steps with the marker sites held fixed."
+    },
+    {
+      "id": "H031",
+      "priority": 2,
+      "task": "Short-page word-frequency counterexample remains unresolved; do not extrapolate long-page capability."
+    },
+    {
+      "id": "H053",
+      "priority": 3,
+      "task": "Benchmark exact profiling of all29 unknown initial values per candidate permutation: only first plaintext rune changes. Freeze model/initializer and fresh control criteria before testing unknown pages; explicitly retain first-rune ambiguity and no omitted source rune. Do not claim E086 covered nonzero IVs."
+    }
+  ]
+}

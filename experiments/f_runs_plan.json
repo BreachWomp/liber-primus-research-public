@@ -1,0 +1,16 @@
+{
+  "experiment": "E122-f-runs",
+  "hypothesis": "H069",
+  "requires": "E118. Complement OF follow-up with a word-independent period search across each E012 group and pooled LP2 rune pages. Retain numeric LP2-50. Conditional on ciphertext F locations, no cursor pause is possible within non-F runs. Same-phase coincidences for periodic substitutions at multiples of period 2..64. Arbitrary page key and origin, no page crossing.",
+  "test": "Count identical runes at positive distances divisible by p within uninterrupted runs. Permute non-F runes among all non-F positions independently by page, keeping every F and the exact page histograms fixed. 4999 PCG64(3701220) permutations, batch 64, studentize per test with observed included. Compare observed to maximum over 11 scopes and 63 periods on each draw (skip zero variance, tie tolerance 1e-8), plus-one upper tail, alpha .05 for joint null. This does not condition on adjacency suppression or establish language. Store pooled curves, all scope peaks, and maximum null.",
+  "controls": "Use exact four E118 synthetic streams, seeds and schedules, pooled, 199 draws per stream PCG64(3701221+i). Require true periods 8 and 13 to lead and clear pooled max upper tail .05. Record power for 31 and 53 without requiring recovery. Abort unknown on failure of either short control. Check observed counts directly for true periods and all unknown pooled periods. No key claim.",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1,
+    "max_runes": 16000,
+    "max_page_runes": 1024
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "experiment": "E127-hold-predict",
+  "hypothesis": "H070",
+  "requires": "E126 OF THE placements at 7:134, 11:47, 20:28, 33:123. Exploratory. Periods 1,2 incompatible with distinct shifts forced. For 3..32 test predictions outside each crib from just its three required active shifts. Unknown phase emissions relaxed to a fresh independent uniform shift on each visit. Fixed page-independent plaintext prior at each position estimated by length and offset from Emerson I and III-IX with 29 pseudo-observations from add-one smoothed marginal. Use marginal at page edges. Given phase zero at crib and phase 3 mod period after, compute likelihood ratio vs uniform, summing over prior hold choices on both sides. Unknown slots carry weights Pr(F) for stay and 1-Pr(F) for advance. Known slots carry weight 29*p(plain) on the unique resulting transition. Reverse prefix via transposed transition, no greedy decisions. This is a predictor, not key recovery.",
+  "test": "Compare maximum log ratio over periods 3..32 for each site against 1999 independent page permutations of unpinned positions, preserving every pair of consecutive length-2 complete segments verbatim. PCG64(3812700+page), plus one upper tail x4. Alpha .05 conditional on site selection. Null ignores adjacency. No attribution from one result.",
+  "controls": "Use first complete OF THE from E123 held corpus at or after 500,13500,26500,39500. Take 250 runes starting 100 before crib with natural cuts. Inject Python Random(3812700+i) uniform shifts with periods 5,8,13,19 respectively, rotate to phase zero at crib. Verify exact inverse, match direct enumeration of toy paths in tests. Require two or more controls with true period leading and maximum-adjusted p<=.05 among 199 draws PCG64(3812800+i), otherwise withhold manuscript test. Batch by 250 permutations.",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1,
+    "max_runes": 16000,
+    "max_page_runes": 1024
+  }
+}

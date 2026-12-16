@@ -1,0 +1,137 @@
+{
+  "created_at": "2026-12-11T23:25:23.368622+00:00",
+  "status": "phase37_selective_f_constraints_no_supported_decryption",
+  "report": "reports/attack_phase37_report.md",
+  "entries": [
+    {
+      "id": "E118-f-cursor",
+      "output": "results/E118-f-cursor-0c45dc7a1ea3.json",
+      "sha256": "19af7360d9153cc3adf8e0c4e000535218b842b96dafb9b3c1f255c9a0adadb1",
+      "fingerprint": "0c45dc7a1ea30321990b0d92416f15ea3f47b03c5469ac3d388f469ca176c432"
+    },
+    {
+      "id": "E119-f-intervals",
+      "output": "results/E119-f-intervals-a180ee081bb7.json",
+      "sha256": "ebbf1784313dc2abd2fae59ddc6b6ab8630400d816bdaf04421b216edf11f14d",
+      "fingerprint": "a180ee081bb733ea00e49a60db2e8b14f197d952de1e71691304bd989c0bab86"
+    },
+    {
+      "id": "E120-f-carrier",
+      "output": "results/E120-f-carrier-ce342a8f534a.json",
+      "sha256": "eb3582c0e6ceae120537a3ee585d71ee342c0a7245ad6e4e3bf01d24d1987468",
+      "fingerprint": "ce342a8f534af35ee880f11a8e78469de889a994e3dbe741b0d8911b91943758"
+    },
+    {
+      "id": "E121-f-double",
+      "output": "results/E121-f-double-e3cc665faeeb.json",
+      "sha256": "095b486b5c9115808d4f681c559d768490576ca6a1b535eac5f8212ee551380b",
+      "fingerprint": "e3cc665faeeb563e4d1fffcc844c8527610d5e12eef4af7ab7266e2bb29c51ac"
+    },
+    {
+      "id": "E122-f-runs",
+      "output": "results/E122-f-runs-b49f08a1d913.json",
+      "sha256": "6bfa694edc7ca1278d1accea7c0f644b0a3d4be3fb551c7e67f1dbee8237d141",
+      "fingerprint": "b49f08a1d913d60b914f5f3766f90a3b2c0243012fa46a9a772aa0b5efb014d8"
+    }
+  ],
+  "results": {
+    "H069": {
+      "known_pauses": 14,
+      "known_cipher_f": 35,
+      "flags": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          29,
+          32
+        ]
+      ],
+      "of_cap": 10,
+      "slots": 443,
+      "excluded_double_of": [
+        1,
+        7
+      ],
+      "double_of_min_raw_p": 0.133,
+      "peak": {
+        "scope": "LP2-40_53",
+        "period": 51,
+        "opportunities": 244,
+        "observed": 19,
+        "mean": 8.429685937187438,
+        "z": 3.716925661508815,
+        "adjusted": 0.3506
+      }
+    }
+  },
+  "validation_sha256": {
+    "results/phase37_validation.json": "99f82a93c40d61286963c4781848abb146cc002924e1b47fc37841a0659d5192",
+    "results/validation_phase37.txt": "cc321feafa08ff14e06d1f07915a61b11d722b5b4b5f916950b793232cb64ad7",
+    "results/phase37_processes.json": "de454e3f1f0d000d914c0048af895b9dc79cdfcf75a76b290ee6ac7e58d75ba5"
+  },
+  "tests_passed": 172,
+  "successful_tasks": 5,
+  "failed_launches": 0,
+  "stopped_at_control_gate": [],
+  "seconds": 23.46975759995985,
+  "supervised_seconds": 27.323495199991157,
+  "peak_sampled_bytes": 202108928,
+  "new_decryptions": [],
+  "next_queue": [
+    {
+      "id": "H070",
+      "priority": 1,
+      "task": "Test an encrypted F that holds the key cursor. Check exact inversion first and test the implied difference to the next active symbol on untouched synthetic controls."
+    },
+    {
+      "id": "H031",
+      "priority": 2,
+      "task": "Short-page word-frequency counterexample remains unresolved; do not extrapolate long-page capability."
+    },
+    {
+      "id": "H053",
+      "priority": 3,
+      "task": "Benchmark exact profiling of all29 unknown initial values per candidate permutation: only first plaintext rune changes. Freeze model/initializer and fresh control criteria before testing unknown pages; explicitly retain first-rune ambiguity and no omitted source rune. Do not claim E086 covered nonzero IVs."
+    }
+  ]
+}

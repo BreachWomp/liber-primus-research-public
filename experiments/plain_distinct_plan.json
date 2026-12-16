@@ -1,0 +1,16 @@
+{
+  "experiment": "E146-plain-distinct",
+  "hypothesis": "H077",
+  "requires": "E145. Any deterministic output symbol (raw mode) or step (difference mode) depending on the current and preceding m plaintext symbols fixes the output suffix after m symbols of each word. Same-length duplicate words imply identical such suffixes on the same page. This allows free table, sign, mode per page with no resets inside words. For m=1,2,3 sum over lengths m+2..8 and pages the token count minus distinct output suffix count, taking the larger excess over modes separately for every length and page. This upper bounds repeated plaintext tokens beyond first occurrences. Scope pooled plus ten E012 groups x 2 empirical banks x 3 depths, Bonferroni 66. E026 complete words, alternate LP2-35 descriptive. No independence of overlapping groups required.",
+  "null": "Independent token draws by length from Emerson I and III-IX or LP1 eligible interiors. Compute exact probability of distinct count via categorical exponential generating function truncated at observed excess, multiply laws across groups (float arithmetic). Also compare actual contiguous E123 Emerson windows with natural lengths. No unconditional minimum memory claim. Include numeric LP2-50.",
+  "controls": "Enumerate all length 0..6 strings of four symbols weighted [1,2,3,4], check distinct-count laws. For each of 4 E123 plaintext windows and 3 depths inject independent random function per page from preceding tuple to a shift with Python Random(4114600+10*window+depth), raw or difference depending on page parity. Verify inverse and upper bound in all cases before manuscript. If length group sizes exceed 64 stop.",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1,
+    "max_runes": 16000,
+    "max_page_runes": 1024
+  }
+}

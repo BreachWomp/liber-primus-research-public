@@ -1,0 +1,17 @@
+{
+  "experiment": "E103-reverse-marker",
+  "hypothesis": "H063",
+  "motivation": "Adaptive attack on E101. Earlier-endpoint EA on LP2-15..22. Conditional test on other steps given the entire zero pattern. Does not use any position scores in fitting.",
+  "cipher": "Anchor final ciphertext rune of every page as an unresolved state, preserve it. For each earlier index i, D_i=(C_i-C_(i+1)) mod29. D_i=0 maps to GP28 (EA). Otherwise P_i=(a*(D_i-1)+K[cursor mod period]) mod28, a any unit mod28. Subtract key, multiply by inverse a, add one, integrate backwards from saved last rune. Cursor runs from left or right starting 0, either counts all steps or nonzero only. Four modes, periods 1..16, common multiplier and common repeating key across pages. No claim for final rune.",
+  "fit": "Train pages LP2-16,18,19,20,22 including the page driving selection. Validate unchanged on LP2-15,17,21. Score only nonzero steps by smoothed Emerson I,III-IX GP unigram log frequencies conditional on not EA (add .5). For each mode, period, unit and residue maximize exactly over 28 shifts, tie ascending. Choose global best unpenalized summed training score (favors long keys), ties within 1e-8 by order left count all, left skip, right count all, right skip, period ascending, a ascending. Validate only this one choice. Save full source, partial prediction and inverse.",
+  "null": "Condition on every zero position and nonzero step multiset per page so selection by marker locations cannot change. Permute nonzeros independently on each page. Reselect all rules on each training draw. Fixed transfer. PCG64 seeds 3403103+split, generate permuted matrices by ascending page. 999 draws. Both plus-one tails at tolerance 1e-7 <=.05 required. No independent historical confirmation, conditional randomization only. No claims for other groups or variable phase.",
+  "controls": "Emerson X-XII contiguous plaintext offsets 0,13000,26000,39000, concatenate per-page lengths minus 1 in LP2 order. Anchor uniform Random(3401103+i) after drawing independent uniform key of length 16 using same RNG. Mode i, a=1,5,11,27 respectively. Require 4/4 correct mode, period, a, exact keys, exact partial recovery and both p<=.05 with 99 draws seeds 3402103+2*i+split. Positive controls only at period16.",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1,
+    "batch": 32
+  }
+}

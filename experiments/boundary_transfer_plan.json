@@ -1,0 +1,18 @@
+{
+  "experiment": "E111-boundary-transfer",
+  "hypothesis": "H066",
+  "scope": "Frozen E106 pooled and section-specific relations for the ten E012 groups. E026 lexical cuts. No page joins. All LP2-00..55 including numeric LP2-50. Primary statistic uses every internal lexical cut, including first/last fragment junctions. Never count an edge ending outside its page.",
+  "test": "At a cut, continued pair feedback predicts equal ciphertext iff first right plaintext symbol equals a times last left plus b. For the probability use adjacent word tokens within Emerson I,III-IX paragraphs, conditioning on exact left and right lengths. Smooth with 20 pseudo-pairs at the overall empirical cross-word rate for the same relation, itself smoothed by 29 pseudo-pairs at rate 1/29. Compare log Bernoulli scores against an independent uniform 1/29 boundary reset. Also test deficit of total boundary repeats. These statistics are diagnostics under permutation, not independent trials.",
+  "null": "Permute complete ciphertext segments within each page and length, including the two possible edge fragments in their length strata. This fixes every position and length, rune counts and internal word masks as a multiset. The E106 fit uses interior segments only, so additionally pin the first and last segment of each page. E106 selection is then invariant. Both statistics are upper tails (negative count and log ratio) on 11 scopes with Bonferroni 22, ties at 1e-8, plus one. Null models exchangeability of words conditional on lengths, not every state reset. NumPy PCG64 seed 3603111 for 4999 draws. Use shared draws for overlapping groups.",
+  "controls": "Four length-matched simulations. Draw plaintext tokens with replacement from training by exact length (uniform independent runes for missing lengths), Python Random(3601111+i). Enforce E106 pooled relation (15,27) across cuts only, with one first cipher symbol chosen uniformly except when the step is forced to be zero by the relation. At other positions use uniform cipher symbols. Require exact rule flags and both pooled adjusted tails <=.05 in >=3/4 cases before unknown. Use 999 draws seeds PCG64 3602111+i. Control checks rate and power, not actual decryption.",
+  "limits": "The within-page matched null tests cross-word order only. Pinned fragments and unique lengths reduce effective sample size. Sparse training cells and dependence of consecutive words limit probability interpretations. The corpus was previously examined.",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1,
+    "max_runes": 16000,
+    "max_page_runes": 1024
+  }
+}

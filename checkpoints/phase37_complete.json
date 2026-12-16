@@ -1,0 +1,132 @@
+{
+  "created_at": "2026-12-11T23:25:23.368622+00:00",
+  "status": "phase37_selective_f_constraints_no_supported_decryption",
+  "summary": "results/phase37_summary.json",
+  "report": "reports/attack_phase37_report.md",
+  "experiments": [
+    {
+      "id": "E118-f-cursor",
+      "output": "results/E118-f-cursor-0c45dc7a1ea3.json",
+      "sha256": "19af7360d9153cc3adf8e0c4e000535218b842b96dafb9b3c1f255c9a0adadb1",
+      "fingerprint": "0c45dc7a1ea30321990b0d92416f15ea3f47b03c5469ac3d388f469ca176c432"
+    },
+    {
+      "id": "E119-f-intervals",
+      "output": "results/E119-f-intervals-a180ee081bb7.json",
+      "sha256": "ebbf1784313dc2abd2fae59ddc6b6ab8630400d816bdaf04421b216edf11f14d",
+      "fingerprint": "a180ee081bb733ea00e49a60db2e8b14f197d952de1e71691304bd989c0bab86"
+    },
+    {
+      "id": "E120-f-carrier",
+      "output": "results/E120-f-carrier-ce342a8f534a.json",
+      "sha256": "eb3582c0e6ceae120537a3ee585d71ee342c0a7245ad6e4e3bf01d24d1987468",
+      "fingerprint": "ce342a8f534af35ee880f11a8e78469de889a994e3dbe741b0d8911b91943758"
+    },
+    {
+      "id": "E121-f-double",
+      "output": "results/E121-f-double-e3cc665faeeb.json",
+      "sha256": "095b486b5c9115808d4f681c559d768490576ca6a1b535eac5f8212ee551380b",
+      "fingerprint": "e3cc665faeeb563e4d1fffcc844c8527610d5e12eef4af7ab7266e2bb29c51ac"
+    },
+    {
+      "id": "E122-f-runs",
+      "output": "results/E122-f-runs-b49f08a1d913.json",
+      "sha256": "6bfa694edc7ca1278d1accea7c0f644b0a3d4be3fb551c7e67f1dbee8237d141",
+      "fingerprint": "b49f08a1d913d60b914f5f3766f90a3b2c0243012fa46a9a772aa0b5efb014d8"
+    }
+  ],
+  "failed_approaches": [
+    "E121 double OF did not predict LP2-27 outside the cribs. E122 showed no corrected enrichment within ciphertext F-free runs."
+  ],
+  "promising_candidates": [],
+  "new_decryptions": [],
+  "tests_passed": 172,
+  "resources": {
+    "recorded_successful_experiment_runs": 1835,
+    "recorded_experiment_subprocess_wall_seconds": 17460.200005701627,
+    "phase4_wall_seconds": 878.0502581999754,
+    "phase4_budget_audit": {
+      "phase_budget_seconds": 900,
+      "E016_E017_completed_seconds": 489.05164860002697,
+      "E018_orchestration_budget_seconds": 400,
+      "termination_allowance_seconds": 2,
+      "combined_conservative_seconds": 891.051648600027,
+      "interrupted_batch": "LP2-35_39",
+      "completed_E018_pages": 35,
+      "null_pending": true,
+      "note": "400 seconds includes all E018 successful subprocesses, startup overhead and interrupted batch; do not add it again to successful E018 runtimes. The two-second allowance is conservative accounting, not measured termination time."
+    },
+    "phase5_wall_seconds": 436.11826630000724,
+    "phase5_orchestration_seconds": {
+      "selective": 245.18468569999095,
+      "feedback": 11.29065619999892,
+      "confirmation": 187.11349950000294
+    },
+    "phase6_wall_seconds": 272.8142835999315,
+    "phase7_wall_seconds": 320.63428039988503,
+    "phase8_wall_seconds": 674.7702466000046,
+    "phase9_wall_seconds": 347.3776854002208,
+    "phase10_wall_seconds": 334.77297870008624,
+    "phase11_wall_seconds": 365.3408134000492,
+    "phase12_wall_seconds": 192.48050900013186,
+    "phase13_wall_seconds": 359.5731512000784,
+    "phase14_wall_seconds": 261.9614447001368,
+    "phase15_wall_seconds": 254.22615869983565,
+    "phase16_wall_seconds": 234.44142730004387,
+    "phase17_wall_seconds": 162.74954809999326,
+    "phase18_wall_seconds": 494.1289425000432,
+    "phase19_wall_seconds": 395.4941546000191,
+    "phase20_wall_seconds": 253.68537840002682,
+    "phase21_wall_seconds": 2041.6518867003033,
+    "phase21_interrupted_budget_charge_seconds": 185.0,
+    "phase22_wall_seconds": 497.7076644001063,
+    "phase23_wall_seconds": 657.4603464000975,
+    "phase24_wall_seconds": 986.1437173004379,
+    "phase25_wall_seconds": 3004.272100100061,
+    "phase26_wall_seconds": 1983.9615841004415,
+    "phase27_wall_seconds": 349.58306270005414,
+    "phase28_wall_seconds": 193.2789307999774,
+    "phase29_wall_seconds": 28.110665899992455,
+    "phase30_wall_seconds": 243.6256878997665,
+    "phase30_supervised_seconds_including_preflight_failure": 295.176214199746,
+    "phase31_wall_seconds": 255.93216289987322,
+    "phase31_supervised_seconds": 312.747960099834,
+    "phase32_wall_seconds": 22.709172699978808,
+    "phase32_supervised_seconds": 40.09664730002987,
+    "phase33_wall_seconds": 14.396164900012081,
+    "phase33_supervised_seconds": 19.821053800027585,
+    "phase34_wall_seconds": 20.55144609999843,
+    "phase34_supervised_seconds": 26.098878600052558,
+    "phase35_wall_seconds": 34.367004900064785,
+    "phase35_supervised_seconds": 39.09302580001531,
+    "phase36_wall_seconds": 19.791117500019027,
+    "phase36_supervised_seconds": 24.830899799999315,
+    "phase37_wall_seconds": 23.46975759995985,
+    "phase37_supervised_seconds": 27.323495199991157
+  },
+  "next_queue": [
+    {
+      "id": "H070",
+      "priority": 1,
+      "task": "Test an encrypted F that holds the key cursor. Check exact inversion first and test the implied difference to the next active symbol on untouched synthetic controls."
+    },
+    {
+      "id": "H031",
+      "priority": 2,
+      "task": "Short-page word-frequency counterexample remains unresolved; do not extrapolate long-page capability."
+    },
+    {
+      "id": "H053",
+      "priority": 3,
+      "task": "Benchmark exact profiling of all29 unknown initial values per candidate permutation: only first plaintext rune changes. Freeze model/initializer and fresh control criteria before testing unknown pages; explicitly retain first-rune ambiguity and no omitted source rune. Do not claim E086 covered nonzero IVs."
+    }
+  ],
+  "sha256": {
+    "results/phase37_summary.json": "45ee7bf68b3533c8836804725ad789eb00c0557f43258d3bf5da58309c36f601",
+    "reports/attack_phase37_report.md": "f04fc03088579113ff1290b56fa3ffabb44cc44ab92d1122a5dd37b30b972fd6",
+    "research_state.json": "96a9c336a2feb20f5f0849af797d4345026f2ebc4db17db4f7d749284475ef24",
+    "hypotheses.json": "8d5138c1934e092532bf4520ff3593de07dad5cdd8b87e4be7de34aec474ba5a",
+    "experiment_log.jsonl": "6a5cfc1ae1c7e487d4b4185d971f127c91873bbc7ac844a01325475d3321d849",
+    "README.md": "96ae4fc63de32c76e5834d6e59fcf7a7ba5b5b3d6de1cbd73654746a8ce5dcfa"
+  }
+}

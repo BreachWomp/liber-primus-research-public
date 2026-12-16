@@ -1,0 +1,58 @@
+[
+  {
+    "experiment": "E135-mix-envelope",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 13.024878600001102,
+    "peak_sampled_bytes": 197570560,
+    "log": "results/E135-mix-envelope-process.txt"
+  },
+  {
+    "experiment": "E136-mix-robust",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 10.270137200015597,
+    "peak_sampled_bytes": 190291968,
+    "log": "results/E136-mix-robust-process.txt"
+  },
+  {
+    "experiment": "E137-mix-pairs",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 11.021336400008295,
+    "peak_sampled_bytes": 197394432,
+    "log": "results/E137-mix-pairs-process.txt"
+  },
+  {
+    "experiment": "E138-mix-product",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 2.761045399995055,
+    "peak_sampled_bytes": 188055552,
+    "log": "results/E138-mix-product-process.txt"
+  },
+  {
+    "experiment": "E139-mix-feedback",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 5.763673799985554,
+    "peak_sampled_bytes": 192196608,
+    "log": "results/E139-mix-feedback-process.txt"
+  },
+  {
+    "experiment": "E140-mix-transfer",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 21.533267999999225,
+    "peak_sampled_bytes": 222023680,
+    "log": "results/E140-mix-transfer-process.txt"
+  },
+  {
+    "experiment": "E141-mix-lookup",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 7.766993099998217,
+    "peak_sampled_bytes": 196386816,
+    "log": "results/E141-mix-lookup-process.txt"
+  }
+]

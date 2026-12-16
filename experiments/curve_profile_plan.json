@@ -1,0 +1,16 @@
+{
+  "experiment": "E155-curve-profile",
+  "hypothesis": "H079",
+  "test": "Check whether Q alone or ratio stream shows residual structure after conditioning on observed first-step counts and all repeat sites. Two transforms x11 scopes x4 diagnostics: pooled unordered equal pairs of symbols, bigrams, trigrams and sum of within-page repeated four-grams (excess). Matched two-sided tails, Bonferroni 88. In addition evaluate per-page maximum compatible L=5,6 excess including possible page start by assigning Q_1 arbitrarily, computing only deterministic upper bounds. Enumerate 29 values and maximize separately for each length and page.",
+  "null": "4999 independent page permutations of nonzero first steps with D0 and zero locations pinned, PCG64(4215500+pid), same draw for both. Pooled within-scope counts never cross page breaks. Inclusive ranks plus one for both tails.",
+  "controls": "Use E123 window 0 additive running key, E123 window 1 multiplicative scale with rare marker index 25. Random(4215500). Require boundary ceilings contain true counts in full samples and four-gram excess pooled upper p<=.01 vs 199 shuffles on each injection. Compare scalar diagnostics to batched counts.",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1,
+    "max_runes": 16000,
+    "max_page_runes": 1024
+  }
+}

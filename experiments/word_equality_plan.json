@@ -1,0 +1,18 @@
+{
+  "experiment": "E114-word-equality",
+  "hypothesis": "H067",
+  "scope": "E026 complete interior lexical segments only, lengths 2..8. Within each LP2 rune page count unordered pairs of words of equal length with (i) identical full ciphertext (ii) identical successive modular differences (iii) identical affine shape after subtracting the first rune and normalizing the first nonzero remaining value to 1 (all equal is distinct). Use lengths 2..8,3..8,4..8 respectively. Keep words and source indices, no page joins. Pooled, all ten E012 groups, descriptive by length. LP2-50 numeric retained.",
+  "logic": "Under a fixed invertible per-word reset, identical plaintext words have identical ciphertext on the same page. This still forces equal differences after arbitrary per-word additive offsets, and equal affine shapes after arbitrary nonzero per-word multipliers and offsets. These changes apply after any fixed length-preserving word transform. A necessary condition is at least as many observed collisions as plaintext collisions. It does not depend on fitting a word key. Also report distinct-count lower bounds only under deterministic reset. Applies to a reset of effective state and key, not a cursor with changing state.",
+  "null": "Two separate plug-in token distributions conditional on exact lengths: training Emerson I,III-IX GP split words, or six eligible LP1 plaintext fixtures with page-local E026 interiors. For each draw sample independently with replacement per page and length, count plaintext duplicate pairs. Use PCG64 seeds 3603114,3603115, 9999 draws. For shapes compare against actual plaintext equality pairs over their eligible lengths (conservative, additional collisions allowed). Lower inclusive plus-one tails, Bonferroni 66 over 2x3x11. No corpus-wide or genre-general claim. Same simulated page contributions for every group. Also test alternate LP2-35 input via deterministic recount only.",
+  "controls": "Three disjoint held-out Emerson X-XII contiguous windows at 0,13000,26000 cut in LP2 lengths as E097. Each page length and word length gets its own alphabet permutation via Random(3601114+i). For every word draw a random multiplier 1..28 and offset 0..28 after permutation. Require exact identity of collision counts before and after the unshifted permutation, exact roundtrip and non-decrease under matching difference and affine tests for every page and length. Also report descriptive full equality counts per window and six known LP1 plaintext fixtures. No tuning on LP2 equality counts.",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1,
+    "max_runes": 16000,
+    "max_page_runes": 1024,
+    "batch": 256
+  }
+}

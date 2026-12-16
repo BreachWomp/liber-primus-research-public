@@ -1,0 +1,15 @@
+{
+  "experiment": "E135-mix-envelope",
+  "hypothesis": "H074",
+  "test": "LP2-00..55 E026 interior words length 2..10. Fixed independent word token draws from Emerson I and III-IX conditional on length, two clocks ordinary and encrypted F. Allow any next vector of shifts fixed or sampled using length, page, layout, and history before the current word. Construct an evidence factor per word. For each internal edge, build maximum-expected-factor constraints indexed by consumed key slot. An F hold contributes a fixed difference. On active edges, group by consumed slot and allow a different shift difference for each slot on each edge (relaxation). Fit closest shifted empirical mixture to Q by 2048 multiplicative updates from uniform, Q(0)=1/150 or 1/80 and uniform nonzero steps, floor model at 1e-12 only for ratio. Divide Q/P by its exact maximum expectation over component choices, using a sum of maxima. Average factors over all edges in a word or take the single edge maximizing expected log under Q, ties first. Multiply factors over words. Markov upper bound min(1,1/product), Bonferroni 8 over 2 clocks, 2 references, 2 aggregators. Preserve alternate LP2-35 cut descriptively. Fixed design motivated by E001, no project-wide p.",
+  "controls": "Before scoring LP2, use LP2 lengths for synthetic trials. For each clock ordinary and F and each reference/aggregation compare model-consistent random independent shifts, adversarial shifts maximizing arithmetic factor, and Q generated differences. PCG64(4013500+case index). Require all in-model controls to pass at adjusted .05 and at least one Q sample rejected per clock, otherwise stop. Verify per-edge expectation <=1+1e-10 by direct enumeration of schedules for lengths 2..3. Freeze factors by reference law only. Record descriptive results for natural held windows with random shifts.",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1,
+    "max_runes": 16000,
+    "max_page_runes": 1024
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "experiment": "E150-curve-bound",
+  "hypothesis": "H079",
+  "test": "Any fixed per-page pair rule on second differences. Count repeat excess for L=4,5,6 starts 1..n-L to eliminate unknown initial states. Record exact matching start groups, compare pooled and E012 groups x3 (33 tests). Independent exhaustive passage laws for length n-1 from Emerson X-XII. Also compare LP1 descriptively. For arbitrary interruptions report conservative per-page minimum ceil(max(0,control repeats minus observed cap)/(L-1)) affected outputs summed on four fixed windows. Score interruptions in output coordinates only.",
+  "controls": "Random(4215000) page tables sign, all initial values and four E123 samples, assert inversion and inequality with and without replacing one in 31 outputs by additive nonzero error, oracle records offsets. Compare rolling counts to direct slices. Numeric page retained.",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1,
+    "max_runes": 16000,
+    "max_page_runes": 1024
+  }
+}

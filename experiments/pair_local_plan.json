@@ -1,0 +1,16 @@
+{
+  "experiment": "E107-pair-local",
+  "hypothesis": "H064",
+  "scope": "Follow-up to E106. Candidate LP2-15..22 natural-order y=8x+19. Hold number of observed repeat edges fixed per page, sample uniformly without replacement among complete interior within-word edges scored by E106. No assumption on excluded edges. One matched resampling shared by all groups. No claim about overall deficit.",
+  "test": "Use E106 word mask scores exactly, including contributions from words with zero hits. Maximize over all 812 rules and all ten E012 groups per draw. Record p for fixed candidate, within section maximum, global maximum. Only global maximum used for inference, >= including ties 1e-8, plus one. 4999 draws NumPy PCG64 seed 3503107, independent rows of k draws per page, reject duplicate rows in full. Required global p<=.05, descriptive due to preceding selection. No inference on held-out text.",
+  "controls": "Reconstruct E106 score vectors on all 11 observed groups before calibration. Synthetic alternatives on LP2-40..55. For j=0,1 inject rule (28,5) or (1,7) into complete segments of target by independent length-matched training token sampling plus 20 uniform pseudo-tokens, Python Random(3501107+j). Use original observations outside target. Require exact recovery of injected rule on either LP2-40..55 or LP2-40..53 with global p<=.05 on 199 draws seeds PCG64 3502107+j. Preserve all synthetic site counts in null.",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1,
+    "max_runes": 16000,
+    "batch": 32
+  }
+}

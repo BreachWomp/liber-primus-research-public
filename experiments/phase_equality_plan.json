@@ -1,0 +1,17 @@
+{
+  "experiment": "E116-phase-equality",
+  "hypothesis": "H067",
+  "scope": "Follow-up to E114 two duplicate word pairs. Complete interior E026 segments of length 2..8. Any page-, length- and phase-specific deterministic word map forces equal plaintext words at the same phase to give equal ciphertext words. This also covers a repeating key plus word reset, any page start phase and arbitrary mapping by length. Test rune offset or lexical ordinal (all segments count) modulo each period 1..64. No phase continuity required between pages. Excludes content-dependent cursor motion, changing state beyond phase and nonlexical cuts.",
+  "law": "Count total equal ciphertext pairs across page x length x phase buckets. It never exceeds the two pairs in E114. Under each of the two E114 empirical iid length-conditioned token banks, use a truncated occupancy distribution to compute Pr[plaintext pairs <= observed]. For each type with empirical weight p, factor 1+p*z+p^2*z^2*u/2. Keep coefficients through u^2. More than two equal pairs includes every triple. Multiply [z^n] by n! for each bucket, then convolve over buckets. Lower-tail upper bound even without invertibility. Sole decisions at Bonferroni 256 across both banks, clocks and periods. Report first surviving period and all rejections explicitly. Prior E114 inspected the total. Conditional diagnostic only.",
+  "controls": "Combinatorial DP versus enumeration of all draws for 4 weighted types through size 7 and conservation for all buckets of size <=2. Illustrate deterministic phase-specific mapping with three earlier E114 held-out windows, independent substitution permutations per page x length x phase using Random(3601116+i), periods 2,7,23 with rune,word,rune clocks. Require inverse and exact pair counts by bucket. No simulated p values.",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1,
+    "max_runes": 16000,
+    "max_word": 8,
+    "max_bucket": 64
+  }
+}

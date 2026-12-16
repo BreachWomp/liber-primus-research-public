@@ -1,0 +1,15 @@
+{
+  "experiment": "E098-marker-envelope",
+  "hypothesis": "H060",
+  "context": "Adaptive response to E097 negative log likelihood ratios. Check sensitivity to reading direction and clipped page-edge segments. Test model fit directly rather than frequency under the uniform null.",
+  "rule": "Only keep edges with both endpoints outside the FIRST AND LAST lexical segments on each E026 rune page. Count every remaining repeat once. Allow a marker independently chosen on each page from NG,IA,EA and either the earlier or later endpoint per page (forward or reverse difference). Both forms use normal plaintext word order, not reversed word spelling. Retain all excluded edges in the audit. No page joins. Consider two E097 position models: exact length/position as before and coarse start/interior/end/single (same 20 prior strength, 0.5 global pseudocounts).",
+  "test": "Same conditional count likelihood per page as E097 on eligible edges. Pool by sum of pagewise maxima over all six marker/endpoint choices and both models (12 choices per page). For each fixed product law P in this family, event max_L log(L/U) <= observed implies P/U <= exp(observed). U is uniform placements with fixed page counts. Hence its P probability is <= min(1,exp(observed)). This is a conservative composite-null bound, no fitting trials or marker selection penalty needed. Only this global envelope gets a decision at .05. Also give exact-model later endpoint pooled E097 log ratios and descriptive start/middle/end counts. Rely on fixed conditional plug-in distributions and independence across pages. No historic significance claim.",
+  "controls": "E097 windows at 0,13000,26000,39000, marker cycles NG,IA,EA indexed by (page+window)%3. Earlier if (page+window) odd else later. Use control plaintext hits at chosen endpoint and synthetic nonzero steps elsewhere. Require all four envelopes > log(.05) before manuscript. Deterministic calculations, no random draws.",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1
+  }
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "experiment": "E129-avoid-swap",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 10.019650600006571,
+    "peak_sampled_bytes": 270217216,
+    "log": "results/E129-avoid-swap-process.txt"
+  },
+  {
+    "experiment": "E130-avoid-words",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 6.015137999987928,
+    "peak_sampled_bytes": 195670016,
+    "log": "results/E130-avoid-words-process.txt"
+  },
+  {
+    "experiment": "E131-avoid-profile",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 5.7652713999850675,
+    "peak_sampled_bytes": 198385664,
+    "log": "results/E131-avoid-profile-process.txt"
+  },
+  {
+    "experiment": "E132-avoid-spacing",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 4.762552799977129,
+    "peak_sampled_bytes": 208732160,
+    "log": "results/E132-avoid-spacing-process.txt"
+  },
+  {
+    "experiment": "E133-avoid-repair",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 10.522920300019905,
+    "peak_sampled_bytes": 196898816,
+    "log": "results/E133-avoid-repair-process.txt"
+  },
+  {
+    "experiment": "E134-avoid-identity",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 1.7594408000004478,
+    "peak_sampled_bytes": 193519616,
+    "log": "results/E134-avoid-identity-process.txt"
+  }
+]

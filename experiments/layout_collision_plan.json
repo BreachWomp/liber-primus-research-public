@@ -1,0 +1,18 @@
+{
+  "experiment": "E095-layout-collisions",
+  "hypothesis": "H058",
+  "reason": "E094 omitted word boundaries. Retain the three internal cuts per four-rune block, and test sensitivity to its independence assumption. Adaptive diagnostic with no new significance claim.",
+  "inputs": "E026 endpoints and identical block starts to E094. Encode a cut after rune j in 0..2 by bit 2^j. Use only Emerson I,III-IX overlapping within-paragraph four-rune windows grouped by their internal cuts. All 8 empirical strata kept with no smoothing. Report sample sizes even if sparse. The stream may use any internal-cut pattern and vary across blocks independently of plaintext conditional on layout.",
+  "method": "Compute E094 minimum separately per stratum, allow a different triple per block. Primary single pooled lower tail via truncated Poisson-binomial recurrence over 3219 independent blocks. Then compute a sensitivity bound if there is arbitrary dependence within each LP2 page but independence between pages. For each page with m blocks and expected count at least u, convexity gives E[exp(-tX)] <= 1-u/m+(u/m)*exp(-t*m). Multiply over pages and minimize exp(t*observed) times the product on grid t=0..0.200 step .001. Also give same bound for groups of up to 2,4,8,16 consecutive complete blocks from each page start (independence between groups). All five are sensitivity descriptions only. Report unrestricted-dependence single-group bound too. No optimization over grouping or pages for a decision.",
+  "control": "Random(3301096), per LP2 block draw one empirical training word window with same cuts. Apply minimizing triple and verify inversion and nonrejection at .05. Same seed stream continuing for second trial, resample until zero collisions per block, require tail <=.05. Gate on both. Stress check X-XII contiguous text with its own cuts as E094, no fit on held-out chapters. Explicitly retain LP2-50.",
+  "limits": "The block model conditions on just three binary boundary indicators. Concentration bounds require the stated independence plus marginal empirical lower bounds in every block. Estimates ignore corpus uncertainty. The E094 result and these checks concern specified models only.",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1,
+    "windows": 300000,
+    "max_draws_per_block": 1000
+  }
+}

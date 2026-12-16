@@ -1,0 +1,16 @@
+{
+  "experiment": "E120-f-carrier",
+  "hypothesis": "H069",
+  "requires": "E118. Test all plaintext F copied, ignoring key and cipher family. If true, every OF token, GP indices 3,0, must end in ciphertext F. A more general fixed carrier may map every F to a different fixed rune. Extra accidental carrier hits allowed. LP2-00..55 E026 interior words, LP2-50 retained. Inspect LP2-35 alternate as sensitivity only.",
+  "test": "Compare OF frequency to maximum compatible count for each of 29 candidate carriers. Exact inclusive binomial lower tails using two empirical probabilities conditional on length 2, Bonferroni 58. Also rank F locations via sum of per-position empirical F probabilities by word length and offset (all interiors, absent lengths receive zero). Check enrichment against 9999 independent within-page rune permutations conditional on page totals, PCG64(3701200+i), plus-one upper tails x58. Two separate families at 0.05. Descriptive only if no calibration.",
+  "controls": "Use four E118 contiguous Emerson windows with natural cuts. Random uniform additive streams Python Random(3701200+i) copying all plaintext F without advancing. Require all OF positions and exact inverse, F must lead the Emerson position score in each. Check literal containment on interrupted known fixtures using GP positions. Store individual compatible locations for follow-up.",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1,
+    "max_runes": 16000,
+    "max_page_runes": 1024
+  }
+}

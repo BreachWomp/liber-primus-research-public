@@ -1,0 +1,19 @@
+{
+  "experiment": "E099-word-position",
+  "hypothesis": "H061",
+  "motivation": "The fixed marker test failed. A changing marker could reflect a reset keyed to word position. H054 used a shared slope and free word constants. Here offsets repeat across words independently by position, no free word constant.",
+  "rule": "P[i]=(a*X[i]+K[slot]) mod29 with X=C or D=pagewise first difference with IV zero. Try a=1..28, globally shared. Test three slot definitions: from word start j, from word end L-1-j, (L,j). E026 segments including page edges treated literally. Invert via modular division and integration. No skipped runes. Save result for all pages. LP2-50 numeric retained.",
+  "fit": "Same smoothed Emerson categorical position model as E097. Maximize sum of log probabilities of individual runes given exact (L,j) on EVEN pages. Use a per-cell 29x29 table indexed by a, offset. Sum by slot then maximize each offset exactly. Missing slots use 0 with explicit flag. Ties within 1e-8 by smallest a then offset. No odd page tuning. Evaluate full odd-page sum for frozen rule. Threshold <=.05 after Bonferroni six for discovery and also for transfer. A positive requires both and further verification. No project-wide claim.",
+  "null": "Within each X stream independently rotate each page against original positions. In D rotate the entire vector of IV0 differences. Same shifts across definitions and modes. Preserve within-stream circular order and histogram. Refit all parameters per discovery draw. For transfer tabulate all circular sums per page, then combine independent rotations. Plus-one upper tails with tolerance 1e-7. Unknown 999 draws per split, NumPy PCG64 seed 3403099+split. For speed aggregate cell counts via bincount and multiply by a precomputed table.",
+  "controls": "Emerson X-XII contiguous plaintext offsets 0,13000,26000 for each mode paired with start,end,cell respectively, cuts and lengths as E097. For trial i=0..5 with mode i//3 and slot i%3 use Python Random(3401099+i) for a=1..28 then independent uniform offsets for all sorted slots across both partitions. Score only the corresponding family for calibration. Require all six correct multipliers, exact inversion, >=90% odd rune accuracy, and both corrected tails <=.05 with 199 draws seeds PCG64 3402099+2*i+split. Corpus reused. Sparse slots have no recovery guarantee.",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1,
+    "max_runes": 16000,
+    "max_cells": 1024,
+    "batch": 16
+  }
+}

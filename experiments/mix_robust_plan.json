@@ -1,0 +1,15 @@
+{
+  "experiment": "E136-mix-robust",
+  "hypothesis": "H074",
+  "test": "After E135 allow switching between ordinary and encrypted-F clocks each word, with the schedule selected before sampling the token. Use arbitrary dependencies on layout and history. References q0=1/150, remaining steps uniform. Four independent-token null models by length: Emerson I,III-IX, LP1 training interiors, Emerson X-XII, or an arbitrary mixture of all three per word, including correlated choice of bank and clock. Fit one factor per length and edge using 2048 Frank-Wolfe steps (2/(t+3)) on convex hull of model distributions, choosing max expectation of Q/P each round, damp denominator at 1e-14. Allow shift difference to depend on consumed slot with independent maximization per slot. Retain iterate maximizing expected log after normalization by worst-case expectation. Average factors per word. Test LP2-00..55 E026 length 2..10 interior. 4 banks x11 scopes incl pooled and 10 E012 x2 orientations (C=P+K or C=K-P with encrypted F), Bonferroni 88. No new claim of independent replication. LP2-35 alternate descriptive.",
+  "controls": "One random-switch synthetic trial for each bank and orientation using LP2 lengths, PCG64(4013600+2*bank+sign_index), latent bank uniform for joint, shifts and clocks uniform. One alternative from Q on same layout. Require all null trials to stay above adjusted .05 pooled and both ordinary training-bank alternatives below, otherwise withhold. Verify all factor constraints. Report weakest-case bound permitting arbitrary dependence within pages by averaging within each and multiplying across pages as a diagnostic only. Numeric page retained.",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1,
+    "max_runes": 16000,
+    "max_page_runes": 1024
+  }
+}

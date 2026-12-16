@@ -1,0 +1,58 @@
+[
+  {
+    "experiment": "E111-boundary-transfer",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 2.01034510001773,
+    "peak_sampled_bytes": 196591616,
+    "log": "results/E111-boundary-transfer-process.txt"
+  },
+  {
+    "experiment": "E112-boundary-split",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 3.0115508000017144,
+    "peak_sampled_bytes": 189349888,
+    "log": "results/E112-boundary-split-process.txt"
+  },
+  {
+    "experiment": "E113-cut-specificity",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 0.7582590999954846,
+    "peak_sampled_bytes": 191672320,
+    "log": "results/E113-cut-specificity-process.txt"
+  },
+  {
+    "experiment": "E114-word-equality",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 3.261146499979077,
+    "peak_sampled_bytes": 188624896,
+    "log": "results/E114-word-equality-process.txt"
+  },
+  {
+    "experiment": "E115-state-reset",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 5.0137710999988485,
+    "peak_sampled_bytes": 189992960,
+    "log": "results/E115-state-reset-process.txt"
+  },
+  {
+    "experiment": "E116-phase-equality",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 2.0093539000081364,
+    "peak_sampled_bytes": 188555264,
+    "log": "results/E116-phase-equality-process.txt"
+  },
+  {
+    "experiment": "E117-phase-capacity",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 8.766473299998324,
+    "peak_sampled_bytes": 188284928,
+    "log": "results/E117-phase-capacity-process.txt"
+  }
+]

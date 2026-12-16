@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "C:\Users\neoro\Documents\ChatGPT\Cicada\experiments\layout_collision.py", line 108, in <module>
+    registered('E095-layout-collisions',load(PLAN),DEPS+list(load(ANCHOR)['anchors']['files'])+
+  File "C:\Users\neoro\Documents\ChatGPT\Cicada\experiments\registry.py", line 27, in registered
+    result=compute()
+           ^^^^^^^^^
+  File "C:\Users\neoro\Documents\ChatGPT\Cicada\experiments\layout_collision.py", line 58, in run
+    models = [envelope(bank) for bank in banks]
+              ^^^^^^^^^^^^^^
+  File "C:\Users\neoro\Documents\ChatGPT\Cicada\src\liberprimus\collisions.py", line 26, in envelope
+    raise ValueError('Empty training distribution')
+ValueError: Empty training distribution

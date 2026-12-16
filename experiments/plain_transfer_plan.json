@@ -1,0 +1,15 @@
+{
+  "experiment": "E143-plain-transfer",
+  "hypothesis": "H077",
+  "requires": "E142 gate. Use the same page-initial F state and 64 beam, same four candidate families on source-preserved E026 LP2 layouts, no tuning. Include numeric LP2-50 metadata, no cipher test on its empty rune stream. Four folds i=0..3, train all 55 rune pages except page number mod 4 == i. Predict held pages. Record any missing key slots, default zero. Save all predicted texts and verify full inverses. Reused pages, exploratory.",
+  "test": "Apply 4999 within-page nonzero delta permutations, pin first ciphertext and all zero sites, PCG64(4114300+i), inclusive plus-one upper tails for each fold over all held pages against fixed learned rule, Bonferroni x4. Require corrected p<=.05 and consistent table and coherent text for follow-up. No pooling of correlated folds as independent. Compare key agreement across folds descriptively. Synthetic recovery is E142.",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1,
+    "max_runes": 16000,
+    "max_page_runes": 1024
+  }
+}

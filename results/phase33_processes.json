@@ -1,0 +1,50 @@
+[
+  {
+    "experiment": "E092-affine-transitions",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 4.514650900004199,
+    "peak_sampled_bytes": 175243264,
+    "log": "results/E092-affine-transitions-process.txt"
+  },
+  {
+    "experiment": "E093-transition-profile",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 4.012394999997923,
+    "peak_sampled_bytes": 194514944,
+    "log": "results/E093-transition-profile-process.txt"
+  },
+  {
+    "experiment": "E094-collision-bound",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 2.2601997000165284,
+    "peak_sampled_bytes": 190181376,
+    "log": "results/E094-collision-bound-process.txt"
+  },
+  {
+    "experiment": "E095-layout-collisions",
+    "exit_code": 1,
+    "reason": null,
+    "seconds": 2.009845900000073,
+    "peak_sampled_bytes": 188219392,
+    "log": "results/E095-layout-collisions-process.txt"
+  },
+  {
+    "experiment": "E095-layout-collisions",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 2.260603300004732,
+    "peak_sampled_bytes": 189755392,
+    "log": "results/E095-layout-collisions-attempt02-process.txt"
+  },
+  {
+    "experiment": "E096-step-cipher",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 4.7633590000041295,
+    "peak_sampled_bytes": 213663744,
+    "log": "results/E096-step-cipher-process.txt"
+  }
+]

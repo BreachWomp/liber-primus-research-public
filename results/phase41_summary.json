@@ -1,0 +1,203 @@
+{
+  "created_at": "2026-12-16T22:11:56.831309+00:00",
+  "status": "phase41_plaintext_feedback_no_supported_decryption",
+  "report": "reports/attack_phase41_report.md",
+  "entries": [
+    {
+      "id": "E142-plain-front",
+      "output": "results/E142-plain-front-398d3d44967f.json",
+      "sha256": "b347590653e795b463a3654ed98afb7f6df50e0a7be4e89c94d0d3181def60c6",
+      "fingerprint": "398d3d44967f4e8967cd3d125ff951fb41d2a75ea21bbc9f559eb6322a164835"
+    },
+    {
+      "id": "E143-plain-transfer",
+      "output": "results/E143-plain-transfer-7261a66096b2.json",
+      "sha256": "fc2bd19666a5d587868e75cb3ea08685f2d9112b5d8575ebfde1646e99b6acf1",
+      "fingerprint": "7261a66096b2af9067fad883c354fa82bb34baab4de5ad369bd8fa38ea538540"
+    },
+    {
+      "id": "E144-plain-sections",
+      "output": "results/E144-plain-sections-8ed63a60a984.json",
+      "sha256": "85d2a6a8b7c87c473a274ef237f9358f063908ba108f3ae714229696af26102e",
+      "fingerprint": "8ed63a60a9848f8e9d3534623ccb79e12510146f4b58fa6e7d751fa53b6ae837"
+    },
+    {
+      "id": "E145-plain-capacity",
+      "output": "results/E145-plain-capacity-43ed58e81744.json",
+      "sha256": "38f140c502238df8f99fb64a196b35a7d000e573e59196e9a22573e7bb37ee73",
+      "fingerprint": "43ed58e817444ddfeb6b77ea585ab3fc5bc2d27b2ac3d3ccbcdd09a7b7820e2b"
+    },
+    {
+      "id": "E146-plain-distinct",
+      "output": "results/E146-plain-distinct-fbd8997bad91.json",
+      "sha256": "2b6b47e6c44fa05a056a9f29bc2d5c87082d3af7d60220e7a1ee3d9c45932680",
+      "fingerprint": "fbd8997bad91188f570b69410c7268b41a04e68dabaea0d0e043a3339a05cdd6"
+    },
+    {
+      "id": "E147-plain-stream",
+      "output": "results/E147-plain-stream-45ae449da0f7.json",
+      "sha256": "e41715c0248e6ccae839a5500e98c7effa83033f3936697615eda06addb48448",
+      "fingerprint": "45ae449da0f7224f0c341ffa4e097ead210cb7890dc145cdd859e81282e7886b"
+    },
+    {
+      "id": "E148-plain-period",
+      "output": "results/E148-plain-period-aece7cc5e058.json",
+      "sha256": "5b006ed69c3e92958f0ceea890e06dc160bd5831a07780222aa34e765ffdce7a",
+      "fingerprint": "aece7cc5e058a01d9ec93b33e5cc9b74acc80825953c7aff4d473672d0cf4c0b"
+    }
+  ],
+  "results": {
+    "H077": {
+      "visited": 115,
+      "prediction": [
+        0.5052,
+        0.19,
+        0.0666,
+        0.7532
+      ],
+      "sections_enabled": 0,
+      "word_bound": {
+        "slots": 705,
+        "bounds": [
+          6,
+          5,
+          66
+        ],
+        "adjusted": [
+          [
+            2.1606835104483695e-55,
+            7.518548613695277e-57,
+            3.5012694359104054e-12
+          ],
+          [
+            5.475591319474008e-29,
+            3.403953757519366e-30,
+            1.0
+          ]
+        ]
+      },
+      "repeat_cap": {
+        "cap": 12,
+        "tokens": 2119,
+        "lower": 2.4532373716520875e-78,
+        "adjusted": 1.6191366652903778e-76
+      },
+      "streams": [
+        {
+          "length": 4,
+          "depth": 1,
+          "cap": 83,
+          "lower": 1.1232224066650209e-61,
+          "adjusted": 4.942178589326092e-60,
+          "minimum": 0,
+          "zero_support": false
+        },
+        {
+          "length": 5,
+          "depth": 1,
+          "cap": 2,
+          "lower": 1.2148838839333887e-51,
+          "adjusted": 5.345489089306911e-50,
+          "minimum": 0,
+          "zero_support": false
+        },
+        {
+          "length": 6,
+          "depth": 2,
+          "cap": 2,
+          "lower": 7.953271368897307e-25,
+          "adjusted": 3.499439402314815e-23,
+          "minimum": 0,
+          "zero_support": false
+        },
+        {
+          "length": 7,
+          "depth": 3,
+          "cap": 2,
+          "lower": 5.823423594259941e-15,
+          "adjusted": 2.562306381474374e-13,
+          "minimum": 0,
+          "zero_support": false
+        }
+      ]
+    },
+    "H078": {
+      "periods": {
+        "4": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          19,
+          20,
+          21,
+          23,
+          26,
+          30
+        ],
+        "5": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          20
+        ]
+      }
+    }
+  },
+  "validation_sha256": {
+    "results/phase41_validation.json": "dc538532536da748be1b130bbc99500c570f4b99614cdefd71979b57954e5bac",
+    "results/validation_phase41.txt": "68144413db5f0a5e60d85092f72bc95f949955c069db1e5ae9c72634430e5e08",
+    "results/phase41_processes.json": "8e53a1a6b6e0759e9e09b04d9e1d99195a23acd442c80ffff94e3b5eb02916fd"
+  },
+  "tests_passed": 193,
+  "successful_tasks": 7,
+  "failed_launches": 0,
+  "stopped_at_control_gate": [
+    "E144"
+  ],
+  "seconds": 91.61213009999483,
+  "supervised_seconds": 96.68056749999232,
+  "peak_sampled_bytes": 201302016,
+  "new_decryptions": [],
+  "next_queue": [
+    {
+      "id": "H079",
+      "priority": 1,
+      "task": "Derive and calibrate a second-difference constraint for running shifts applied to ciphertext steps. Test with and without interruptions."
+    },
+    {
+      "id": "H031",
+      "priority": 2,
+      "task": "Short-page word-frequency counterexample remains unresolved; do not extrapolate long-page capability."
+    },
+    {
+      "id": "H053",
+      "priority": 3,
+      "task": "Benchmark exact profiling of all29 unknown initial values per candidate permutation: only first plaintext rune changes. Freeze model/initializer and fresh control criteria before testing unknown pages; explicitly retain first-rune ambiguity and no omitted source rune. Do not claim E086 covered nonzero IVs."
+    }
+  ]
+}

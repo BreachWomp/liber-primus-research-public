@@ -1,0 +1,195 @@
+{
+  "created_at": "2026-12-11T22:04:00.648699+00:00",
+  "status": "phase32_word_offsets_and_page_streams_no_supported_decryption",
+  "report": "reports/attack_phase32_report.md",
+  "entries": [
+    {
+      "id": "E087-word-orbits",
+      "output": "results/E087-word-orbits-8d0413676e99.json",
+      "sha256": "4088022129681933f21cc6ee2085b743a23a590b5b9d93324ab1d403a0254742",
+      "fingerprint": "8d0413676e99d92d36a4de46ecbfa1bbdbb28bf24e857782d817cf92d6bb3393"
+    },
+    {
+      "id": "E088-word-orbits",
+      "output": "results/E088-word-orbits-1cb82c45f4b0.json",
+      "sha256": "1ce4d93724edf5a17c388de98a135e30b8d05c79745710965748a5162bc7db7c",
+      "fingerprint": "1cb82c45f4b094ff62b260250ab3001af7053d4556825e5f2f0aae0c78e11c80"
+    },
+    {
+      "id": "E089-short-transfer",
+      "output": "results/E089-short-transfer-856de0cbf9f2.json",
+      "sha256": "0e86f360698a2846ffcaacda585d8bfff0c791d0d777d66b0521d00f54012f3b",
+      "fingerprint": "856de0cbf9f2b57b060ad1662be419497245f0e66a42d51fd59fd1f036efd8cd"
+    },
+    {
+      "id": "E090-page-stream",
+      "output": "results/E090-page-stream-2b2de76c86e2.json",
+      "sha256": "61f8208969b622e0115c1c0d49ba8638d22be7b62583fc287727e256f70d123c",
+      "fingerprint": "2b2de76c86e2d18f8c6de838f4d421bbe7f7c1b6021938eba9642dc436d22325"
+    },
+    {
+      "id": "E091-stream-transfer",
+      "output": "results/E091-stream-transfer-d567e0f7f8b4.json",
+      "sha256": "ab4c0aa39133599bdb395b6e9bda3964d5fd222ea28d91a79983aba8bd58d570",
+      "fingerprint": "d567e0f7f8b452ef33fe0b9959f02c44dcc2781770463327c3b93a8dcf85e2c6"
+    }
+  ],
+  "word_offsets": {
+    "unique_control_rules": 12,
+    "pages": 55,
+    "eligible_runes": 9633,
+    "null_mean": 733.1854185418542,
+    "observed": 727,
+    "exceedances": 6768,
+    "pooled_p": 0.6769,
+    "adjusted_p": 1.0,
+    "best_page": {
+      "page": "LP2-25",
+      "score": 24,
+      "eligible_runes": 226,
+      "winner": [
+        0,
+        11,
+        27
+      ],
+      "raw_p": 0.003663003663003663,
+      "adjusted_p": 0.20512820512820512,
+      "matches": [
+        {
+          "start": 97,
+          "word": [
+            13,
+            22,
+            19,
+            15
+          ],
+          "k": 25
+        },
+        {
+          "start": 129,
+          "word": [
+            19,
+            24,
+            23,
+            18
+          ],
+          "k": 24
+        },
+        {
+          "start": 141,
+          "word": [
+            15,
+            18,
+            18,
+            21
+          ],
+          "k": 3
+        },
+        {
+          "start": 161,
+          "word": [
+            11,
+            18,
+            7,
+            15
+          ],
+          "k": 3
+        },
+        {
+          "start": 185,
+          "word": [
+            15,
+            16,
+            18,
+            19
+          ],
+          "k": 26
+        },
+        {
+          "start": 240,
+          "word": [
+            4,
+            1,
+            9,
+            15
+          ],
+          "k": 20
+        }
+      ]
+    },
+    "short_transfer": {
+      "page": "LP2-25",
+      "count": 17,
+      "score": -30.640692948176643,
+      "exceedances": 1242,
+      "raw_p": 0.1243,
+      "adjusted_p": 1.0
+    }
+  },
+  "page_stream": {
+    "global_p": 0.2631,
+    "group_tests": 10,
+    "best_group": {
+      "group": "LP2-40_55",
+      "raw_p": 0.007,
+      "adjusted_p": 0.07,
+      "exceedances": 69
+    },
+    "transfer_pages": [
+      "LP2-49",
+      "LP2-51",
+      "LP2-53",
+      "LP2-55"
+    ],
+    "transfer_sizes": [
+      66,
+      92,
+      179,
+      76
+    ],
+    "controls_correct": [
+      343,
+      335,
+      354,
+      359
+    ],
+    "transfer": {
+      "observed": -1789.783915344176,
+      "exceedances": 78431714,
+      "rotations": 82603488,
+      "raw_p": 0.9494963941474239,
+      "sensitivity_p": 1.0
+    }
+  },
+  "validation_sha256": {
+    "results/phase32_controls_validation.json": "af9a064cc1169a2ce6de89c220fcad3a178c75fc1bfeb8e3966b126053e8ba37",
+    "results/phase32_unknown_validation.json": "163b2d13e48dc7959dbcc5d8188c8c9706d7ca634c2b8caeb76c5a0b0531a18f",
+    "results/phase32_followups_validation.json": "8c764d10e1ced296dd528218ff78f72731dce592dc61095658d294df834bd561",
+    "results/validation_phase32.txt": "263569944e1880238e66d894d673d7c13f39e67de3a26d6395bf321f3f61e59e",
+    "results/phase32_processes.json": "f30ac1ecf9597f702d2849cc04ee05640d706ef55d84be94dce2ce1a39a08ca4"
+  },
+  "tests_passed": 148,
+  "successful_tasks": 5,
+  "failed_launches": 1,
+  "seconds": 22.709172699978808,
+  "supervised_seconds": 40.09664730002987,
+  "peak_sampled_bytes": 194691072,
+  "new_decryptions": [],
+  "next_queue": [
+    {
+      "id": "H056",
+      "priority": 1,
+      "task": "Freeze a page split and test whether a nonidentity affine relation on unequal adjacent runes transfers across pages. Require recovery controls and relabeling nulls."
+    },
+    {
+      "id": "H031",
+      "priority": 2,
+      "task": "Short-page word-frequency counterexample remains unresolved; do not extrapolate long-page capability."
+    },
+    {
+      "id": "H053",
+      "priority": 3,
+      "task": "Benchmark exact profiling of all29 unknown initial values per candidate permutation: only first plaintext rune changes. Freeze model/initializer and fresh control criteria before testing unknown pages; explicitly retain first-rune ambiguity and no omitted source rune. Do not claim E086 covered nonzero IVs."
+    }
+  ]
+}

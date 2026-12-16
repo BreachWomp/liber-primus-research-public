@@ -1,0 +1,103 @@
+{
+  "created_at": "2026-12-11T22:57:01.150012+00:00",
+  "status": "phase35_pair_feedback_no_supported_decryption",
+  "report": "reports/attack_phase35_report.md",
+  "entries": [
+    {
+      "id": "E105-pair-feedback",
+      "output": "results/E105-pair-feedback-a329e78f9f48.json",
+      "sha256": "7389ac3db7840dc617421627a82e8706a8645a3bb787793020bce37e05851406",
+      "fingerprint": "a329e78f9f48170115d4e2057fac5b81b3edc2bf58ad2310c9e8cee4b3c632a5"
+    },
+    {
+      "id": "E106-pair-words",
+      "output": "results/E106-pair-words-119b185fafdf.json",
+      "sha256": "82104379ce9849e39a965bf8cee74f198e9d3512280ea4249b9cab5dec66991d",
+      "fingerprint": "119b185fafdf5bf125fdd20982b8d467c397bb3b90cd77d437457d50ec7e6c76"
+    },
+    {
+      "id": "E107-pair-local",
+      "output": "results/E107-pair-local-e734b31643a3.json",
+      "sha256": "d9146d1a88a141d542d6726a68a9c85a165474041b5b801b200fae2337438f6c",
+      "fingerprint": "e734b31643a39584eec3df4dc32ac769e7c341035386c4aa5850f4d03448399a"
+    },
+    {
+      "id": "E108-multiplicative-pair",
+      "output": "results/E108-multiplicative-pair-58d27abe49cd.json",
+      "sha256": "34f5f9ce5fe02f0f9429b0cdf6619789fdd142c9268ac65f5481b2ce5090618d",
+      "fingerprint": "58d27abe49cdc8e679e962167ef8cf5f30d8e57cdfd4fa059d5017deeabe2e3c"
+    },
+    {
+      "id": "E109-pair-refine",
+      "output": "results/E109-pair-refine-1bc0156d0c88.json",
+      "sha256": "27c09c2a7c649b07f629eb5532110950e7a5652d5beaededf0c616331735ee19",
+      "fingerprint": "1bc0156d0c88bd14030c6acf5d08bb5d7cfeb5a30a6d2bc23f255a99be82f67f"
+    },
+    {
+      "id": "E110-pair-fixed",
+      "output": "results/E110-pair-fixed-f27e3ead4ba6.json",
+      "sha256": "6206224615384958810bc5c10cfa6ce4c64a85bdeb7f2d1958f44eeb88180bd2",
+      "fingerprint": "f27e3ead4ba6eebb419d9cf4304707b130e72ade1da6797d8c91fdd7f2ee95bc"
+    }
+  ],
+  "results": {
+    "H064": {
+      "rank_transfer": [
+        0.9155,
+        0.219,
+        0.373
+      ],
+      "pooled_upper_bound": 0.0001310614985636841,
+      "section_upper_bound": 0.4181104943730428,
+      "local_rule": [
+        8,
+        19
+      ],
+      "local_max_p": 0.1846
+    },
+    "H065": {
+      "first_exact": 3,
+      "refined_exact": 8,
+      "recheck_exact": {
+        "legacy": 8,
+        "fresh": 8,
+        "fixed": 4
+      },
+      "refined_transfer": [
+        0.4775,
+        0.696,
+        0.7455
+      ],
+      "forced_rule_transfer": 0.353
+    }
+  },
+  "validation_sha256": {
+    "results/phase35_validation.json": "79a301150392c71c28a91da2db726908872957a8ba8e5c0c0bfcf798218e1257",
+    "results/validation_phase35.txt": "e5d3152ee8e9ec9fb82789375844d6bbc0832d60a18f75bdd5d92060b38ddf44",
+    "results/phase35_processes.json": "b4d390d0739f6402e62feb002af5cf2fe7331fa057b51f5f184936344e14aef5"
+  },
+  "tests_passed": 162,
+  "successful_tasks": 6,
+  "failed_launches": 0,
+  "seconds": 34.367004900064785,
+  "supervised_seconds": 39.09302580001531,
+  "peak_sampled_bytes": 210259968,
+  "new_decryptions": [],
+  "next_queue": [
+    {
+      "id": "H066",
+      "priority": 1,
+      "task": "Freeze a word-boundary reset test. Check the cross-word edges omitted by E106 before expanding the feedback search."
+    },
+    {
+      "id": "H031",
+      "priority": 2,
+      "task": "Short-page word-frequency counterexample remains unresolved; do not extrapolate long-page capability."
+    },
+    {
+      "id": "H053",
+      "priority": 3,
+      "task": "Benchmark exact profiling of all29 unknown initial values per candidate permutation: only first plaintext rune changes. Freeze model/initializer and fresh control criteria before testing unknown pages; explicitly retain first-rune ambiguity and no omitted source rune. Do not claim E086 covered nonzero IVs."
+    }
+  ]
+}

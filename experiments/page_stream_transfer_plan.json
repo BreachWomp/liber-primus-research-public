@@ -1,0 +1,12 @@
+{
+  "experiment": "E091",
+  "hypothesis": "H055",
+  "motivation": "Adaptive check prompted by E090, LP2-40_55 unadjusted p=.007 and adjusted p=.07. Do not select or refit the key on shorter pages. The four short inputs have been used in earlier research but were excluded from E090. The section was selected with long-page prefixes only.",
+  "frozen_result": "results/E090-page-stream-2b2de76c86e2.json",
+  "group": "LP2-40_55",
+  "pages": ["LP2-49","LP2-51","LP2-53","LP2-55"],
+  "rule": "Use E090 first 200 key values as saved, same sign, phase zero, every rune, same training unigram probabilities. Subtract key from each page, invert by addition. Keep numeric material and lexical separators from canon. LP2-50 has no rune prediction.",
+  "statistic": "Single pooled sum of log probabilities on every rune of the four shorter pages. No per-page discovery decisions. Null uses all independent circular rotations of each ciphertext, with fixed key and no selection. Enumerate exact Cartesian tail via pair sums and binary search, counting ties within 1e-8. Also report diagnostic per-page tails and pooled p times ten for conservative sensitivity to E090 group selection. Do not combine with previous p-values.",
+  "controls": "For each of four E090 trials, apply its 11-page key estimate from exactly those page indices to fresh synthetic short-page encryptions. Truths follow the 9200-rune training input of that trial starting at trial*10000+9200 from X-XII. Same four lengths as LP pages. Encryption uses actual injected trial key. Require >=60% correct rune positions and pooled exact p<=.01 in all four cases, and exact inversion. Reused key-control material and held-out extension of previously inspected corpus.",
+  "bounds": {"wall_seconds":180, "watchdog_seconds":185, "phase_seconds":900, "memory_mib":768, "workers":1}
+}

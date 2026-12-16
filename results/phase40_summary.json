@@ -1,0 +1,135 @@
+{
+  "created_at": "2026-12-16T21:54:49.278031+00:00",
+  "status": "phase40_mixture_constraints_no_supported_decryption",
+  "report": "reports/attack_phase40_report.md",
+  "entries": [
+    {
+      "id": "E135-mix-envelope",
+      "output": "results/E135-mix-envelope-b3c4eaadf161.json",
+      "sha256": "a6e76c57f621d2fe584e242853dd4d289980b9b47a09cbb5c1d24841bbf84818",
+      "fingerprint": "b3c4eaadf1612a2f05d904fa58e307de65e4960c99685c11a34d120051b44f89"
+    },
+    {
+      "id": "E136-mix-robust",
+      "output": "results/E136-mix-robust-7ddd1e90d806.json",
+      "sha256": "652f5fc49a060e6ca3a144eb7b448f64162f92c7a898cd2a97aa86fac83a3d9b",
+      "fingerprint": "7ddd1e90d80643ccd53b85582679da60366cdff0dea7ecb4d324e9341f997a7d"
+    },
+    {
+      "id": "E137-mix-pairs",
+      "output": "results/E137-mix-pairs-c204887754ae.json",
+      "sha256": "afa033d01e2b74947ceffe0f0064de7a360d6025d7b371c653207cb143c4bb91",
+      "fingerprint": "c204887754ae3aba33b5917f9a96b493edd046a5956ff794e646f00a3a206ecc"
+    },
+    {
+      "id": "E138-mix-product",
+      "output": "results/E138-mix-product-aa7496511f8f.json",
+      "sha256": "5af4029b9a7b8214177b821e0b992c97dfd70f48b8458909971a01be15e56a5e",
+      "fingerprint": "aa7496511f8fd8cd9555865e6080e59414dd833414975f6b92022f86449af720"
+    },
+    {
+      "id": "E139-mix-feedback",
+      "output": "results/E139-mix-feedback-3247f35d48dc.json",
+      "sha256": "65df2e581ac9ac42fa5087cf3f779275e8c7161f113d4079fb888da045289bd0",
+      "fingerprint": "3247f35d48dcac20755f3ae82a01d7132ecbd74ac07a3b528cc53ad11249fa67"
+    },
+    {
+      "id": "E140-mix-transfer",
+      "output": "results/E140-mix-transfer-160e71949457.json",
+      "sha256": "ef9b8d351a314499c1a5ec8ef55db133aa0abe67a2b07cf3b1ae7fb5da0d57a3",
+      "fingerprint": "160e71949457e980d2b0e3a3851d63354086dd2077975f5884ce740ba1668121"
+    },
+    {
+      "id": "E141-mix-lookup",
+      "output": "results/E141-mix-lookup-1749337b36b9.json",
+      "sha256": "19f00b46817a55512d17e01ab8dcde72377568497649cc31590f2d396dd268bb",
+      "fingerprint": "1749337b36b94a702ddc3f325c434ad683e4619c29cb28a7b590b721244f430b"
+    }
+  ],
+  "results": {
+    "H074": {
+      "marginal": [
+        1.6200938621991785e-06,
+        7.010882290327624e-07,
+        0.4746759577325049,
+        0.03220092123944563,
+        3.7119433436320367e-06,
+        1.0429789910851888e-06,
+        1.0,
+        1.0
+      ],
+      "pair": [
+        4.279984408067383e-06,
+        3.610282071366592e-07,
+        0.0026643920806362132,
+        0.004332673509795884,
+        1.195352954066392e-05,
+        1.02582491687431e-05,
+        1.0,
+        1.0
+      ],
+      "power": [
+        100,
+        100,
+        36,
+        57,
+        97,
+        98,
+        0,
+        0
+      ]
+    },
+    "H075": {
+      "controls_exact": 13,
+      "pooled": 0.1464,
+      "LP2_29_suffix": 0.0026,
+      "LP2_29_transfer": 0.4778,
+      "min_transfer": 0.009
+    },
+    "H076": {
+      "keys": [
+        29,
+        29,
+        29,
+        29
+      ],
+      "pooled": [
+        0.1454,
+        0.4664
+      ],
+      "minimum": 0.021
+    }
+  },
+  "validation_sha256": {
+    "results/phase40_validation.json": "1dc7586cc1ca0515b0244018e51d6e9258cede010ec336f60ee437cdd115fb73",
+    "results/validation_phase40.txt": "3af8664b955199ebd1e9a48fab84a866c97373e42e6156792a9a239af5c78888",
+    "results/phase40_processes.json": "ab148fc41b0e5999633dd44d74845b9391dddb9f5d78d5c72ea4c11ff6435232"
+  },
+  "tests_passed": 188,
+  "successful_tasks": 7,
+  "failed_launches": 0,
+  "stopped_at_control_gate": [
+    "E137"
+  ],
+  "seconds": 67.18059810002887,
+  "supervised_seconds": 72.14133250000305,
+  "peak_sampled_bytes": 222023680,
+  "new_decryptions": [],
+  "next_queue": [
+    {
+      "id": "H077",
+      "priority": 1,
+      "task": "Evaluate a free shift table indexed by previous plaintext, with a synthetic recovery gate and separate tests for observed entries."
+    },
+    {
+      "id": "H031",
+      "priority": 2,
+      "task": "Short-page word-frequency counterexample remains unresolved; do not extrapolate long-page capability."
+    },
+    {
+      "id": "H053",
+      "priority": 3,
+      "task": "Benchmark exact profiling of all29 unknown initial values per candidate permutation: only first plaintext rune changes. Freeze model/initializer and fresh control criteria before testing unknown pages; explicitly retain first-rune ambiguity and no omitted source rune. Do not claim E086 covered nonzero IVs."
+    }
+  ]
+}

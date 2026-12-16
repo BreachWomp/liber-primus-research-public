@@ -1,0 +1,123 @@
+{
+  "created_at": "2026-12-11T22:04:00.648699+00:00",
+  "status": "phase32_word_offsets_and_page_streams_no_supported_decryption",
+  "summary": "results/phase32_summary.json",
+  "report": "reports/attack_phase32_report.md",
+  "experiments": [
+    {
+      "id": "E087-word-orbits",
+      "output": "results/E087-word-orbits-8d0413676e99.json",
+      "sha256": "4088022129681933f21cc6ee2085b743a23a590b5b9d93324ab1d403a0254742",
+      "fingerprint": "8d0413676e99d92d36a4de46ecbfa1bbdbb28bf24e857782d817cf92d6bb3393"
+    },
+    {
+      "id": "E088-word-orbits",
+      "output": "results/E088-word-orbits-1cb82c45f4b0.json",
+      "sha256": "1ce4d93724edf5a17c388de98a135e30b8d05c79745710965748a5162bc7db7c",
+      "fingerprint": "1cb82c45f4b094ff62b260250ab3001af7053d4556825e5f2f0aae0c78e11c80"
+    },
+    {
+      "id": "E089-short-transfer",
+      "output": "results/E089-short-transfer-856de0cbf9f2.json",
+      "sha256": "0e86f360698a2846ffcaacda585d8bfff0c791d0d777d66b0521d00f54012f3b",
+      "fingerprint": "856de0cbf9f2b57b060ad1662be419497245f0e66a42d51fd59fd1f036efd8cd"
+    },
+    {
+      "id": "E090-page-stream",
+      "output": "results/E090-page-stream-2b2de76c86e2.json",
+      "sha256": "61f8208969b622e0115c1c0d49ba8638d22be7b62583fc287727e256f70d123c",
+      "fingerprint": "2b2de76c86e2d18f8c6de838f4d421bbe7f7c1b6021938eba9642dc436d22325"
+    },
+    {
+      "id": "E091-stream-transfer",
+      "output": "results/E091-stream-transfer-d567e0f7f8b4.json",
+      "sha256": "ab4c0aa39133599bdb395b6e9bda3964d5fd222ea28d91a79983aba8bd58d570",
+      "fingerprint": "d567e0f7f8b452ef33fe0b9959f02c44dcc2781770463327c3b93a8dcf85e2c6"
+    }
+  ],
+  "failed_approaches": [
+    "E088 and E089. Free word shifts gave no pooled advantage. The LP2-25 parameters did not predict short-word patterns beyond matched shuffles.",
+    "E090 and E091. No shared stream passed correction. The frozen LP2-40 to LP2-55 stream failed to predict the four shorter rune pages."
+  ],
+  "promising_candidates": [],
+  "new_decryptions": [],
+  "tests_passed": 148,
+  "resources": {
+    "recorded_successful_experiment_runs": 1804,
+    "recorded_experiment_subprocess_wall_seconds": 17347.624514701572,
+    "phase4_wall_seconds": 878.0502581999754,
+    "phase4_budget_audit": {
+      "phase_budget_seconds": 900,
+      "E016_E017_completed_seconds": 489.05164860002697,
+      "E018_orchestration_budget_seconds": 400,
+      "termination_allowance_seconds": 2,
+      "combined_conservative_seconds": 891.051648600027,
+      "interrupted_batch": "LP2-35_39",
+      "completed_E018_pages": 35,
+      "null_pending": true,
+      "note": "400 seconds includes all E018 successful subprocesses, startup overhead and interrupted batch; do not add it again to successful E018 runtimes. The two-second allowance is conservative accounting, not measured termination time."
+    },
+    "phase5_wall_seconds": 436.11826630000724,
+    "phase5_orchestration_seconds": {
+      "selective": 245.18468569999095,
+      "feedback": 11.29065619999892,
+      "confirmation": 187.11349950000294
+    },
+    "phase6_wall_seconds": 272.8142835999315,
+    "phase7_wall_seconds": 320.63428039988503,
+    "phase8_wall_seconds": 674.7702466000046,
+    "phase9_wall_seconds": 347.3776854002208,
+    "phase10_wall_seconds": 334.77297870008624,
+    "phase11_wall_seconds": 365.3408134000492,
+    "phase12_wall_seconds": 192.48050900013186,
+    "phase13_wall_seconds": 359.5731512000784,
+    "phase14_wall_seconds": 261.9614447001368,
+    "phase15_wall_seconds": 254.22615869983565,
+    "phase16_wall_seconds": 234.44142730004387,
+    "phase17_wall_seconds": 162.74954809999326,
+    "phase18_wall_seconds": 494.1289425000432,
+    "phase19_wall_seconds": 395.4941546000191,
+    "phase20_wall_seconds": 253.68537840002682,
+    "phase21_wall_seconds": 2041.6518867003033,
+    "phase21_interrupted_budget_charge_seconds": 185.0,
+    "phase22_wall_seconds": 497.7076644001063,
+    "phase23_wall_seconds": 657.4603464000975,
+    "phase24_wall_seconds": 986.1437173004379,
+    "phase25_wall_seconds": 3004.272100100061,
+    "phase26_wall_seconds": 1983.9615841004415,
+    "phase27_wall_seconds": 349.58306270005414,
+    "phase28_wall_seconds": 193.2789307999774,
+    "phase29_wall_seconds": 28.110665899992455,
+    "phase30_wall_seconds": 243.6256878997665,
+    "phase30_supervised_seconds_including_preflight_failure": 295.176214199746,
+    "phase31_wall_seconds": 255.93216289987322,
+    "phase31_supervised_seconds": 312.747960099834,
+    "phase32_wall_seconds": 22.709172699978808,
+    "phase32_supervised_seconds": 40.09664730002987
+  },
+  "next_queue": [
+    {
+      "id": "H056",
+      "priority": 1,
+      "task": "Freeze a page split and test whether a nonidentity affine relation on unequal adjacent runes transfers across pages. Require recovery controls and relabeling nulls."
+    },
+    {
+      "id": "H031",
+      "priority": 2,
+      "task": "Short-page word-frequency counterexample remains unresolved; do not extrapolate long-page capability."
+    },
+    {
+      "id": "H053",
+      "priority": 3,
+      "task": "Benchmark exact profiling of all29 unknown initial values per candidate permutation: only first plaintext rune changes. Freeze model/initializer and fresh control criteria before testing unknown pages; explicitly retain first-rune ambiguity and no omitted source rune. Do not claim E086 covered nonzero IVs."
+    }
+  ],
+  "sha256": {
+    "results/phase32_summary.json": "96bf8a82a3da0b041b12fefc95d98abb267123b4530328f5efe4ec029bb76952",
+    "reports/attack_phase32_report.md": "67f2f728e9701b475830194c4187f39590767250dfdd77fcf1edfc99ead5f55e",
+    "research_state.json": "092d15fc947b4f3cca226fff886765b31163efba4f77f27f421de0ac9ce41420",
+    "hypotheses.json": "5a678a1a639da861449eb51320e75d6535a9959d767827ed9cceef445d425829",
+    "experiment_log.jsonl": "3ab579e6126b29c796ba3a6c243ad549a2785c5cbbba97f17f3a0ae98990826a",
+    "README.md": "3896a8418fca09be3a8ac774aaebbac1ac641767395367083e1d53f59f8af1a7"
+  }
+}

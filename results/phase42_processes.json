@@ -1,0 +1,58 @@
+[
+  {
+    "experiment": "E149-curve-fit",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 28.043545500004257,
+    "peak_sampled_bytes": 187101184,
+    "log": "results/E149-curve-fit-process.txt"
+  },
+  {
+    "experiment": "E150-curve-bound",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 4.763918800003012,
+    "peak_sampled_bytes": 206221312,
+    "log": "results/E150-curve-bound-process.txt"
+  },
+  {
+    "experiment": "E151-curve-filters",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 3.7609900000024936,
+    "peak_sampled_bytes": 191488000,
+    "log": "results/E151-curve-filters-process.txt"
+  },
+  {
+    "experiment": "E152-curve-guard",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 9.276852000002691,
+    "peak_sampled_bytes": 189280256,
+    "log": "results/E152-curve-guard-process.txt"
+  },
+  {
+    "experiment": "E153-curve-ratio",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 2.7607942999966326,
+    "peak_sampled_bytes": 171876352,
+    "log": "results/E153-curve-ratio-process.txt"
+  },
+  {
+    "experiment": "E154-curve-visible",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 21.785326500001247,
+    "peak_sampled_bytes": 274440192,
+    "log": "results/E154-curve-visible-process.txt"
+  },
+  {
+    "experiment": "E155-curve-profile",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 31.300135299999965,
+    "peak_sampled_bytes": 232660992,
+    "log": "results/E155-curve-profile-process.txt"
+  }
+]

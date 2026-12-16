@@ -1,0 +1,44 @@
+{
+  "gate_passed": true,
+  "proofs": [
+    {
+      "r": [
+        81,
+        100
+      ],
+      "repeat_weight": 532,
+      "nonrepeat_weight": 2881,
+      "denominator": 81200,
+      "checks": 1390173
+    },
+    {
+      "r": [
+        10407,
+        12901
+      ],
+      "repeat_weight": 69832,
+      "nonrepeat_weight": 371635,
+      "denominator": 10475612,
+      "checks": 1390173
+    }
+  ],
+  "numeric": {
+    "id": "LP2-50",
+    "edition": "LP2",
+    "page": 50,
+    "complete_page": 67,
+    "runes": "",
+    "text_with_layout": "2M\t0w\t3L\t3D\t2r\t0S\t1p\t15\n3V\t3e\t3I\t0n\t3u\t1O\t0u\t0Z\n3g\t2U\t1C\t0Y\t1N\t3n\t0W\t3Q\n22\t13\t0V\t3c\t0E\t34\t0W\t1t\n1D\t2N\t3H\t47\t0s\t2p\t0Z\t34\n0g\t3v\t1Q\t0s\t0D\t0K\t2h\t3D\n3L\t2x\t1Q\t20\t2n\t2L\t1C\t2p\n0A\t29\t3r\t0D\t45\t0k\t2e\t2W\n25\t3U\t1W\t2r\t46\t2s\t2X\t39\n3p\t0X\t0E\t1q\t0q\t4B\t49\t48\n3r\t3b\t3C\t1M\t1j\t0l\t4A\t48\n40\t3m\t4E\t0s\t2s\t1v\t3T\t0I\n3t\t2B\t2k\t2t\t2O\t0e\t2l\t1L",
+    "layout_scheme": "relikd_literal",
+    "source_refs": [
+      "relikd:pages/p40-53.txt",
+      "iddqd:liber-primus__transcription--master/liber-primus__transcription--master.txt"
+    ],
+    "status": "non_rune",
+    "image_ref": "https://raw.githubusercontent.com/scream314/cicada3301/10733feb487bb8beb9966d534727ee5897aa54fc/assets/2014/liber-primus-complete/67.jpg",
+    "transcription_agreement": true,
+    "rune_count": 0,
+    "runes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "new_decryptions": []
+}

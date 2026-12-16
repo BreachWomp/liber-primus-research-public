@@ -1,0 +1,18 @@
+{
+  "experiment": "E105-pair-feedback",
+  "hypothesis": "H064",
+  "scope": "Frozen direct attack on LP2-15..22 (already selected via E101), global LP2-00..55, and complement of LP2-15..22. Numeric LP2-50 retained. Train even pages plus LP2-19, reserve odd except LP2-19 for fixed prediction. Historical use of all pages. No selection using transfer scores.",
+  "cipher": "Traverse page forward or reverse. Copy boundary rune to plaintext as initial state. For current step D=(current C-previous C) mod29 and previous P=x, designate y=(a*x+b) mod29 with a=1..28, b=0..28. If D=0 emit y. Otherwise r=(m*(D-1)+K[j mod L]) mod28. Decode either by sorted GP alphabet excluding y (r+1 when r>=y), or swap y with 28 then take r (28 when r=y). Cursor j starts 0 after anchor and counts all steps or nonzeros only. m unit modulo28. Inverse rank then modular inverse m and cumulative addition. Zero-step flag and nonzero rank use different moduli. No equivalence to a simple linear filter.",
+  "fit": "Emerson GP training I,III-IX. Use within-paragraph bigrams including word boundaries, row smoothing .5. For each of 2 directions x 2 cursors x 2 rank rules, first estimate repeating K from training nonzero steps, maximizing rank unigram log score over all m and periods 1..8 by exact residue histograms. Rank lookup uses .5-smoothed GP marginals averaged over uniform excluded labels other than actual plaintext. Sorted rank r gets weights ((28-r)*p[r]+(r+1)*p[r+1])/28, swap gets p[r]+p[28]/28. Heuristic stage. Then test every 812 affine pair rules for each of the 8 frozen key estimates. Select by sum of natural-order log bigram conditional probabilities for nonzero steps only. Tie within 1e-8 by forward first, all steps first, sorted first, then ascending period,m,offsets,a,b. Save all selected plaintext and inverses, and all 6496 relation scores per scope.",
+  "null": "Sole inference on reserved pages with one frozen rule per scope. Randomly permute nonzero forward steps per page, preserving every zero, step multiset, and both endpoint runes. Reverse traversal reverses and negates steps. PCG64 seed 3503105+scope (target, global, complement), 1999 draws via rng.permuted in page order. Plus-one upper tails at tolerance 1e-7. Bonferroni 21 covering 10 possible sections and their complements plus global. No inference from discovery scores. Each family trained and tested on separate pages. If positive, require new validation before any claim.",
+  "controls": "Emerson X-XII contiguous plaintext offsets i*6500 in LP2-15..22 page lengths. Eight trials i=0..7, reverse=i//4, skip=(i//2)%2, swap=i%2. a,b respectively (20,16),(1,7),(28,5),(9,23),(17,12),(15,12),(3,9),(14,15), m from ascending units index i, period 8 with Random(3501105+i) drawing 8 uniform ranks. Require at least 6/8 exact full rules and recoveries with transfer p<=.05/21 and each mode bit represented both ways. 499 draws PCG64 3502105+i. Exact re-encryption for every case. Controls benchmark only target-sized texts.",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1,
+    "max_runes": 16000,
+    "max_page_runes": 1024
+  }
+}

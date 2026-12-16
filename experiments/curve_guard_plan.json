@@ -1,0 +1,16 @@
+{
+  "experiment": "E152-curve-guard",
+  "hypothesis": "H079",
+  "test": "Allow one arbitrary plaintext marker per page. Q_i can change without restriction when marker occurs in P[i-2:i+1]. Count excess of L=4,5,6 plaintext windows j=1..n-L free of marker including guard position j-1. Necessary upper bound is full E150 cap. Two models: fixed F, or minimum clean repeats over any one of 29 marker choices independently per page after reading hypothetical plaintext. Test pooled E150 and E151 caps, 12 comparisons, matched independent contiguous uniform whole pages of E123 held bank. Descriptive choice by LP1 and four fixed controls.",
+  "controls": "Generate E123 windows with Random(4215200), even pages F, odd random marker. Random shifts disturbed by preceding two marker sites (known to decoder), also nontrivially permute plaintext symbols conditional on prior two with invertible swaps. Check round trips and clean repeat upper bound, compare all 29 optimized counts at E123 offsets to direct counts per page. Require all checks.",
+  "null": "For every length and marker, find neighboring equal overlapping L-grams passing guard, then accumulate intervals of page starts where both are within a page including guard. Take elementwise minimum after evaluating all markers. Exact lower tail via integer convolution. Bonferroni x12.",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1,
+    "max_runes": 16000,
+    "max_page_runes": 1024
+  }
+}

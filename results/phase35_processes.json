@@ -1,0 +1,50 @@
+[
+  {
+    "experiment": "E105-pair-feedback",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 5.51309819999733,
+    "peak_sampled_bytes": 197144576,
+    "log": "results/E105-pair-feedback-process.txt"
+  },
+  {
+    "experiment": "E106-pair-words",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 3.2621666000050027,
+    "peak_sampled_bytes": 194461696,
+    "log": "results/E106-pair-words-process.txt"
+  },
+  {
+    "experiment": "E107-pair-local",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 4.5140911000198685,
+    "peak_sampled_bytes": 184143872,
+    "log": "results/E107-pair-local-process.txt"
+  },
+  {
+    "experiment": "E108-multiplicative-pair",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 3.01124369999161,
+    "peak_sampled_bytes": 199258112,
+    "log": "results/E108-multiplicative-pair-process.txt"
+  },
+  {
+    "experiment": "E109-pair-refine",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 6.015413699991768,
+    "peak_sampled_bytes": 210259968,
+    "log": "results/E109-pair-refine-process.txt"
+  },
+  {
+    "experiment": "E110-pair-fixed",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 16.777012500009732,
+    "peak_sampled_bytes": 194117632,
+    "log": "results/E110-pair-fixed-process.txt"
+  }
+]

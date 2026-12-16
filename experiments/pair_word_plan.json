@@ -1,0 +1,17 @@
+{
+  "experiment": "E106-pair-words",
+  "hypothesis": "H064",
+  "scope": "Follow-up to E105. Compare key-independent mandatory marker placements. All LP2-00..55 rune pages. Retain numeric LP2-50 and every page edge, but only score internal adjacent pairs within complete interior E026 segments of length 2..14. Use same clipped sample space for all groups. No across-word requirements. All local claims exploratory.",
+  "law": "Each word of given length L is independently sampled from the Emerson I,III-IX GP word token bank of that length, with 20 pseudo-tokens of iid uniform GP background. Predict the full binary mask of pairs y=(a*x+b) mod29 within the word, in natural order. All 812 affine permutations (inverse included so covers both directions). Background exact mask probability (1/29)^hits*(28/29)^(L-1-hits) since each next rune is independent uniform. Reference U: shared hit rate integrated against Beta(1/2,1/2) across eligible edges of the entire tested scope, yielding a proper law on the whole mask. Score by natural log likelihood ratio P/U.",
+  "test": "Composite upper bound on low fit for any fixed affine law <= exp(min(0,max log ratio)), since on that event P/U never exceeds this bound. Pooled, 10 E012 sections separately and one differing pair rule per section (maximize over both partitions). 12 bounds times 12 Bonferroni. No inference for other plaintext models. Save all 812 group scores. Also report selected pooled law and number of hits expected, training text empirically reused. This is a fit check, not a significance test for plaintext.",
+  "controls": "Four model-generated controls on the pooled LP2 layout, fixed rules (20,16),(1,7),(28,5),(9,23). Python Random(3501106+i) uniform index in bank length plus 20, draw uniform runes if pseudo-token. Require all injected log ratios >log(.05/12) and exact pooled maximizers. Check envelope on held-out Emerson X-XII contiguous stream distributed in page lengths, with true cuts and same clipping. Four injected rules, no rejection threshold on these descriptive checks. No independent historical confirmation.",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1,
+    "max_runes": 16000,
+    "max_word": 14
+  }
+}

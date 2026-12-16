@@ -1,0 +1,16 @@
+{
+  "experiment": "E139-mix-feedback",
+  "hypothesis": "H075",
+  "test": "Direct reversible binary shift attack. Decrypt P_i = sign*(C_i-C_prev) + k[class(P_prev)] modulo 29, C_prev=P_prev=0 at page start, no resets at cuts. Thus C_i=P_i+K_i with sign + and K_i=C_prev-k[class(P_prev)]. Includes fixed plaintext marker for a zero difference conditional on class. Classes preselected by GP index parity, index prime, index >=15, GP prime value mod 4 equals 1, GP vowels including vowel groups [1,3,10,12,18,22,24,25,26,27,28], F only, and the 14 most frequent GP symbols in Emerson I and III-IX (ties increasing index). All 841 shift pairs incl equal, signs + and -, E125 initial/transition model. Maximize prefix through first end >=60%. Ties class order, positive sign then negative, lexicographic shifts. Retain all runes, first IV fixed. LP2-00..55 E026 numeric 50 retained.",
+  "validation": "Predict fixed suffix with fitted rule. Compare suffix score to 4999 PCG64(4013900+page) shuffles of nonzero suffix differences, including join, holding every repeat site and prefix fixed. Pooled and 55 page plus-one upper tails x56. Positive only if corrected p<=.05 and independent review. Store roundtrip and full outputs as search records.",
+  "controls": "Use E123 windows 0,1. First seven pages with at least 200 runes per window. Inject each class once per window, positive and negative respectively, shifts [21,28] then [27,14]. Require 12/14 exact plaintexts, 12/14 raw suffix p<=.05 using 199 permutations PCG64(4014000+i) zero based. Store class ambiguity where applicable. Independent check all manuscript inverses.",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1,
+    "max_runes": 16000,
+    "max_page_runes": 1024
+  }
+}

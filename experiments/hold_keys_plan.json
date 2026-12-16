@@ -1,0 +1,16 @@
+{
+  "experiment": "E125-hold-keys",
+  "hypothesis": "H070",
+  "requires": "E123. Direct encrypted-F screen with existing pinned LP1 catalog of 381 cycles including reversals, every rotation. Add prime minus one, prime and integer totient streams at offsets 0..255. Test both shift signs with ciphertext sign fixed positive. Reset at page start, no plaintext skips beyond the mandatory F rule. Catalog order then offset order, positive encryption first within each recipe. Save full winning plaintext for reproducibility only.",
+  "test": "Use Emerson I and III-IX smoothed first-order within-word and initial log probabilities. Train on first complete segment end at or beyond 60% of runes. Pick one maximum per page on prefix, ties first. Freeze key and cursor. Evaluate suffix with 4999 matched permutations of nonzero suffix differences (including join delta) keeping zeros and prefix pinned. Within page upper plus one, Bonferroni 55. Additional pooled sum with aligned permutations gives one common test. Multiply both by two for two endpoints at .05. LP2-00..55 E026, numeric 50 retained. No prior independence of pages assumed outside randomization model.",
+  "controls": "Use E123 natural plaintext from first four pages of window 0 plus LP2-49 length of window 2, inject historical DIVINITY, CIRCUMFERENCE (F spelling), negative prime-1 offset 51, positive integer totient offset 127 and negative DIVINITY. Add one held window 3 LP2-19 length with negative prime offset 200. Exact recovery all six plaintexts and suffix p<=.05 on at least four of six with 399 draws, PCG64(3812500+i) zero based, manuscript PCG64(3812600+page). Require inverse for every winner. If gate fails do not run unknowns. Log score smoothing start +0.5 per rune, transition +5 times smoothed marginal.",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1,
+    "max_runes": 16000,
+    "max_page_runes": 1024
+  }
+}

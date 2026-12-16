@@ -1,0 +1,14 @@
+{
+  "experiment": "E102-marker-stress",
+  "hypothesis": "H062",
+  "context": "Adaptive robustness analysis of the E101 LP2-15..22 earlier-endpoint EA observation. Same manuscript. No independent confirmation from reusing these sites.",
+  "statistics": "Freeze the original E101 rule and group for reporting its score. Recompute the maximum over all 120 options on each null for each diagnostic. Compare that maximum to the frozen candidate. Tests A: original Emerson, omit the page with most retained hits in each section, tie lowest page number (LP2-19 in selected section). B: original Emerson, rotate every eligible edge set as one within-page pattern against the eligible linear list with circular wrap. C: Emerson X-XII only, refit same lexical model, same pages. D: LP1 six eligible fixtures, page-local cuts from E026 plus plaintext rune alignment, refit, all pages. E: condition on observed word lengths and page counts. Stratify eligible edges by length of the EARLIER rune's word. Score E101 statistics without changing weights. Also re-evaluate selection across all 120 under this conditional null. E is direction-specific, hence diagnostic only.",
+  "null": "For A,C,D independent uniform k-subsets as E101. B independent uniform cyclic shift per page. E independent uniform k-subsets within page and earlier-word length. 9999 draws via PCG64 seeds 3403102+i i=0..4, plus-one upper tails at tolerance 1e-8. Reuse E101 positive controls by reproducing both full observed score tables from their saved sites, all original E101 cells and the selected rule. Show sensitivity adjustment x5 separately. No new discovery threshold. Fixed candidate always LP2-15_22 rule 10, earlier exact EA. Report signed log ratio from each page, actual source rune offsets, aligned segments and word coordinates. Also describe all ten observed interior positions and matched expectation, no post-hoc p for this feature.",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1
+  }
+}

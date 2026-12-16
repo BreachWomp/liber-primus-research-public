@@ -1,0 +1,14 @@
+{
+  "experiment": "E112-boundary-split",
+  "hypothesis": "H066",
+  "reason": "E111 stopped before the manuscript. The frozen pooled E106 relation predicts an excess at cuts. A requirement for a deficit under that law was incoherent. Keep both statistics, thresholds and correction frozen. Reuse E111 results for the relation-score control and add a separate targeted deficit control without re-running those cases.",
+  "controls": "Require E111 original pooled ratio adjusted p<=.05 in >=3/4 cases (retrospective, all four already known). Four new relation controls as in E111 with seeds 3601111+i for i=100..103 and new deficit controls i=200..203. For deficit, use the same generator, replace the relation condition by rng.randrange(150)==0, a 1/150 rate independent of the training draws. 999 permutations each using 3602111+i. Require each designated tail adjusted p<=.05 in at least 3/4 fresh trials separately.",
+  "test": "Apply both E111 planned tests unchanged including the 22-fold correction, PCG64 seed 3603111, 4999 draws. No empirical claim of manuscript direction until both positive controls pass. Interpret ratio only relative to the shuffled values. Absolute model fit is distinct. Previous E001 counted adjacency with a different lexical convention.",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1
+  }
+}

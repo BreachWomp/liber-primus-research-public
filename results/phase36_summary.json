@@ -1,0 +1,315 @@
+{
+  "created_at": "2026-12-11T23:09:27.553282+00:00",
+  "status": "phase36_word_boundary_constraints_no_supported_decryption",
+  "report": "reports/attack_phase36_report.md",
+  "entries": [
+    {
+      "id": "E111-boundary-transfer",
+      "output": "results/E111-boundary-transfer-03deb354fb24.json",
+      "sha256": "3f358f1c232b7ef5e575cb654e0d3a0071df5b6a8fc5c1a3879fc8aea4fb0923",
+      "fingerprint": "03deb354fb24c7457b3bdf5ea91d1c8b30ae7d8ba188d95eaf5eb692051c65b5"
+    },
+    {
+      "id": "E112-boundary-split",
+      "output": "results/E112-boundary-split-b13937c2e8ba.json",
+      "sha256": "0f35451bc6362b960ba2d65cb195761054643211c0c4a28fda5adbf192ab01bf",
+      "fingerprint": "b13937c2e8ba3cab82e0049df37e0684fe346fa5fff8904c506da3eeefc7d4e9"
+    },
+    {
+      "id": "E113-cut-specificity",
+      "output": "results/E113-cut-specificity-361ebb849b7e.json",
+      "sha256": "a8ef26910a679b12a8863055c28b8e1ece427049d28b706832d4090364ed677d",
+      "fingerprint": "361ebb849b7ea9b6ef5f0c5bdc6f9f3b61581e38e54a8006f0b43cd05feed00c"
+    },
+    {
+      "id": "E114-word-equality",
+      "output": "results/E114-word-equality-1f32f3d8bd75.json",
+      "sha256": "d59b06af1a612a5337b140fcc65d56d857ac83eb52633fa01f3333304215d30a",
+      "fingerprint": "1f32f3d8bd75bfd2d74ce4a1b83aab79bb66d889cdab35d6f4b5440878587b1a"
+    },
+    {
+      "id": "E115-state-reset",
+      "output": "results/E115-state-reset-2a3cd7b1ab23.json",
+      "sha256": "50a584125cdf32423895b6d22559ea96ecf5c1c834002f8d47ec907082f585d0",
+      "fingerprint": "2a3cd7b1ab23ce6403853871aab69c6d95f71c980106611e8d87a582ef9a6534"
+    },
+    {
+      "id": "E116-phase-equality",
+      "output": "results/E116-phase-equality-54be996496e4.json",
+      "sha256": "eae6f02855bb411eefd4c7af55196991944ca160ccb24ed49c77999568761922",
+      "fingerprint": "54be996496e4852007f3a9ddddc3c691d4ad7b9b6e1eef534ca278c4bc9fd952"
+    },
+    {
+      "id": "E117-phase-capacity",
+      "output": "results/E117-phase-capacity-48bb2b736336.json",
+      "sha256": "0e13c7a97a364ad3d823ab0aff8e8a5d249666834e178d464435b53d8f0c9b09",
+      "fingerprint": "48bb2b7363361dd92ddbd30c12a49855a966fbf36c94316529eba0c513ccd018"
+    }
+  ],
+  "results": {
+    "H066": {
+      "cuts": 2877,
+      "observed": 23,
+      "shuffle_mean": 99.19883976795359,
+      "adjusted_p": 0.0044,
+      "conditional_expected": 19.002372926873278,
+      "conditional_p": 0.35887301703240065
+    },
+    "H067": {
+      "matches": [
+        2,
+        8,
+        2
+      ],
+      "capacity": [
+        [
+          56,
+          263
+        ],
+        [
+          55,
+          268
+        ]
+      ],
+      "period_flags": {
+        "rune": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            53
+          ],
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64
+          ]
+        ],
+        "word": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            33
+          ],
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37
+          ]
+        ]
+      }
+    },
+    "H068": {
+      "controls": 8,
+      "transfer": [
+        0.4125,
+        0.139,
+        0.6065
+      ]
+    }
+  },
+  "validation_sha256": {
+    "results/phase36_validation.json": "6b5aff0ce1e8d430b1d1f16642a9088a4ebc9c810273b38a53eb066922d38a7b",
+    "results/validation_phase36.txt": "fa0b48ab019954d62631264b0091824001fe27e0da24bc6f0733f38d8ca2ec28",
+    "results/phase36_processes.json": "16ef68e6e2f21a09c9a9711027269579dce9b9eeb027748c42d775277aa9121d"
+  },
+  "tests_passed": 167,
+  "successful_tasks": 7,
+  "failed_launches": 0,
+  "stopped_at_control_gate": [
+    "E111"
+  ],
+  "seconds": 19.791117500019027,
+  "supervised_seconds": 24.830899799999315,
+  "peak_sampled_bytes": 196591616,
+  "new_decryptions": [],
+  "next_queue": [
+    {
+      "id": "H069",
+      "priority": 1,
+      "task": "Derive exact possible phase alignments under selective F interruptions. Check known controls before testing word recurrence limits on LP2."
+    },
+    {
+      "id": "H031",
+      "priority": 2,
+      "task": "Short-page word-frequency counterexample remains unresolved; do not extrapolate long-page capability."
+    },
+    {
+      "id": "H053",
+      "priority": 3,
+      "task": "Benchmark exact profiling of all29 unknown initial values per candidate permutation: only first plaintext rune changes. Freeze model/initializer and fresh control criteria before testing unknown pages; explicitly retain first-rune ambiguity and no omitted source rune. Do not claim E086 covered nonzero IVs."
+    }
+  ]
+}

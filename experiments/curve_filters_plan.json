@@ -1,0 +1,15 @@
+{
+  "experiment": "E151-curve-filters",
+  "hypothesis": "H080",
+  "test": "Exhaust all 841 filters Q_i=C_i-a*C_prev-b*C_prevprev mod 29. Allow arbitrary pair output Q_i=F(P_prev,P_i), any initial state, filter selected separately per page and L. For L=4,5,6 compute maximum repeat capacity over all filters for starts 1..n-L, ties lexicographic. Pooled + E012 scopes, Bonferroni x33 with E150 matched empirical laws. Also report selected maxima for a common filter descriptively.",
+  "controls": "All E123 samples, independent random (a,b), previous plaintext and two ciphertext IVs per page, a shuffled output alphabet for each previous plaintext. Check inversion, output and excess at injected filter. Exhaust all filters on first control page against scalar checks. Random(4215100).",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1,
+    "max_runes": 16000,
+    "max_page_runes": 1024
+  }
+}

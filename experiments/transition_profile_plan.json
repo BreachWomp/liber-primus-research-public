@@ -1,0 +1,16 @@
+{
+  "experiment": "E093-transition-profile",
+  "hypothesis": "H057",
+  "motivation": "The top E092 rule did not transfer. Test distributed effects without fitting one affine rule, including identity-specific exceptions to the known repeat deficit. Adaptive exploratory follow-up.",
+  "inputs": "E092 pages and source checks, same even/odd split, directed within-page counts without wrap. Use all 55 unknown rune pages and retain LP2-50.",
+  "statistics": "Three predeclared upper tails. For each profile take a dot product of even and odd pooled counts. (1) diagonal by rune, (2) all unequal pairs by ordered label, (3) all nonzero modular steps y-x. Higher implies cross-split alignment. Subtracting the uniform allocation expectation is a constant. For interpretation only show both diagonal vectors, both step vectors and largest combined diagonal count. No separate local p-values.",
+  "null": "Independent pagewise uniform label permutations via E092 distribution, separately seeded even and odd draws, paired in index order. Keeps each page graph and its repeat deficit. Plus-one including ties and Bonferroni times three. A positive may reflect consistent rune marginals and needs a stricter null. Prior E092 looked at the same pages.",
+  "controls": "Page length matched synthetic controls i=0,1,2. Starting uniform, choose from ascending labels repeated by integer weights via Python Random(3301094+i). i=0 self-repeat weight 8 if x=0, 0 otherwise, all off-diagonal weight 1. i=1 target y=(x+1)%29 weight 6, i=2 targets (y-x)%29 in 1,5,11,19 weight 3, all other unequal weight 1, equal 0. Require each designated statistic adjusted p<=.05, 199 draws seeds PCG64 3304093+2*i+split. For unknown 9999 draws seeds 3305093+split.",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1
+  }
+}

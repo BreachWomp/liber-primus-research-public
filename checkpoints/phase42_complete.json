@@ -1,0 +1,155 @@
+{
+  "created_at": "2026-12-16T23:18:28.527828+00:00",
+  "status": "phase42_running_shifts_no_supported_decryption",
+  "summary": "results/phase42_summary.json",
+  "report": "reports/attack_phase42_report.md",
+  "experiments": [
+    {
+      "id": "E149-curve-fit",
+      "output": "results/E149-curve-fit-04098d041f28.json",
+      "sha256": "2700bcb8a37f57a9805b16fa5b0ace09dce57c03c7595567aa551df328eddf04",
+      "fingerprint": "04098d041f2886d059af648b7898f974c3e57450d801c603cd139fe5f7f324e7"
+    },
+    {
+      "id": "E150-curve-bound",
+      "output": "results/E150-curve-bound-2504756250d7.json",
+      "sha256": "511799d4672ca7f4277ba4d9c6ab528120c7bf438d7e539fe66d3a6c241512af",
+      "fingerprint": "2504756250d711acac55226b24050b18d00c28688361845e55bb791edcc99e92"
+    },
+    {
+      "id": "E151-curve-filters",
+      "output": "results/E151-curve-filters-195bef0e6a02.json",
+      "sha256": "a36732458fd60a1f3440d58983f71e8659ec081238e04df438e43e5bd3a7c647",
+      "fingerprint": "195bef0e6a02868d4fa7daf139c72284a0e3460bed4b8fb0bc0a64c9bf30ea1f"
+    },
+    {
+      "id": "E152-curve-guard",
+      "output": "results/E152-curve-guard-05a4b1a88b4b.json",
+      "sha256": "79f60fed841c1d1f9ece773c2b2874824dfab4fc8a3bcb7ae0e230592586f9f7",
+      "fingerprint": "05a4b1a88b4b2f40f3cd9f26705cf543a82dd4c998d926e2b08df8fb9d639cdd"
+    },
+    {
+      "id": "E153-curve-ratio",
+      "output": "results/E153-curve-ratio-d6abdf276d44.json",
+      "sha256": "449c0eb53fcc86adc5d914dd853c575ac904a7e6f205ffa8608257245edc88a3",
+      "fingerprint": "d6abdf276d44d526dec556ef7016adce7982ec1ad5814095f29fe755ede255c0"
+    },
+    {
+      "id": "E154-curve-visible",
+      "output": "results/E154-curve-visible-25942b90e8d1.json",
+      "sha256": "88948604dd3a28b0822156e0dd093d4e61e9b87db096a2a58c7196fc7d9b3363",
+      "fingerprint": "25942b90e8d1ab5a9db3c1bd4ac80cee2ca133f439d6a46e8ec867563c4ec391"
+    },
+    {
+      "id": "E155-curve-profile",
+      "output": "results/E155-curve-profile-54be62654c4d.json",
+      "sha256": "ce63b14dd34bd5d14ceaadc4a5bbe38cfc4f53396b0df766dad5105118c8c5aa",
+      "fingerprint": "54be62654c4d95cbcf2a90d452a7f36aa48d10aba31360be199b4c3b8fde8131"
+    }
+  ],
+  "failed_approaches": [
+    "E149 and E154 failed prediction. E150, E151 and E153 show limited repeat capacity.",
+    "E152 loses power for free marker with free filter. E155 no corrected difference from step permutations."
+  ],
+  "promising_candidates": [],
+  "new_decryptions": [],
+  "tests_passed": 198,
+  "resources": {
+    "recorded_successful_experiment_runs": 1868,
+    "recorded_experiment_subprocess_wall_seconds": 17780.612691301663,
+    "phase4_wall_seconds": 878.0502581999754,
+    "phase4_budget_audit": {
+      "phase_budget_seconds": 900,
+      "E016_E017_completed_seconds": 489.05164860002697,
+      "E018_orchestration_budget_seconds": 400,
+      "termination_allowance_seconds": 2,
+      "combined_conservative_seconds": 891.051648600027,
+      "interrupted_batch": "LP2-35_39",
+      "completed_E018_pages": 35,
+      "null_pending": true,
+      "note": "400 seconds includes all E018 successful subprocesses, startup overhead and interrupted batch; do not add it again to successful E018 runtimes. The two-second allowance is conservative accounting, not measured termination time."
+    },
+    "phase5_wall_seconds": 436.11826630000724,
+    "phase5_orchestration_seconds": {
+      "selective": 245.18468569999095,
+      "feedback": 11.29065619999892,
+      "confirmation": 187.11349950000294
+    },
+    "phase6_wall_seconds": 272.8142835999315,
+    "phase7_wall_seconds": 320.63428039988503,
+    "phase8_wall_seconds": 674.7702466000046,
+    "phase9_wall_seconds": 347.3776854002208,
+    "phase10_wall_seconds": 334.77297870008624,
+    "phase11_wall_seconds": 365.3408134000492,
+    "phase12_wall_seconds": 192.48050900013186,
+    "phase13_wall_seconds": 359.5731512000784,
+    "phase14_wall_seconds": 261.9614447001368,
+    "phase15_wall_seconds": 254.22615869983565,
+    "phase16_wall_seconds": 234.44142730004387,
+    "phase17_wall_seconds": 162.74954809999326,
+    "phase18_wall_seconds": 494.1289425000432,
+    "phase19_wall_seconds": 395.4941546000191,
+    "phase20_wall_seconds": 253.68537840002682,
+    "phase21_wall_seconds": 2041.6518867003033,
+    "phase21_interrupted_budget_charge_seconds": 185.0,
+    "phase22_wall_seconds": 497.7076644001063,
+    "phase23_wall_seconds": 657.4603464000975,
+    "phase24_wall_seconds": 986.1437173004379,
+    "phase25_wall_seconds": 3004.272100100061,
+    "phase26_wall_seconds": 1983.9615841004415,
+    "phase27_wall_seconds": 349.58306270005414,
+    "phase28_wall_seconds": 193.2789307999774,
+    "phase29_wall_seconds": 28.110665899992455,
+    "phase30_wall_seconds": 243.6256878997665,
+    "phase30_supervised_seconds_including_preflight_failure": 295.176214199746,
+    "phase31_wall_seconds": 255.93216289987322,
+    "phase31_supervised_seconds": 312.747960099834,
+    "phase32_wall_seconds": 22.709172699978808,
+    "phase32_supervised_seconds": 40.09664730002987,
+    "phase33_wall_seconds": 14.396164900012081,
+    "phase33_supervised_seconds": 19.821053800027585,
+    "phase34_wall_seconds": 20.55144609999843,
+    "phase34_supervised_seconds": 26.098878600052558,
+    "phase35_wall_seconds": 34.367004900064785,
+    "phase35_supervised_seconds": 39.09302580001531,
+    "phase36_wall_seconds": 19.791117500019027,
+    "phase36_supervised_seconds": 24.830899799999315,
+    "phase37_wall_seconds": 23.46975759995985,
+    "phase37_supervised_seconds": 27.323495199991157,
+    "phase38_wall_seconds": 31.01848629998858,
+    "phase38_supervised_seconds": 35.339258899970446,
+    "phase39_wall_seconds": 34.46582560002571,
+    "phase39_supervised_seconds": 38.84497389997705,
+    "phase40_wall_seconds": 67.18059810002887,
+    "phase40_supervised_seconds": 72.14133250000305,
+    "phase41_wall_seconds": 91.61213009999483,
+    "phase41_supervised_seconds": 96.68056749999232,
+    "phase42_wall_seconds": 96.13564549999865,
+    "phase42_supervised_seconds": 101.6915624000103
+  },
+  "next_queue": [
+    {
+      "id": "H083",
+      "priority": 1,
+      "task": "Evaluate a persistent phase counter advanced by specific plaintext markers. Derive phase-conditioned bounds and require injected recovery before prediction."
+    },
+    {
+      "id": "H031",
+      "priority": 2,
+      "task": "Short-page word-frequency counterexample remains unresolved; do not extrapolate long-page capability."
+    },
+    {
+      "id": "H053",
+      "priority": 3,
+      "task": "Benchmark exact profiling of all29 unknown initial values per candidate permutation: only first plaintext rune changes. Freeze model/initializer and fresh control criteria before testing unknown pages; explicitly retain first-rune ambiguity and no omitted source rune. Do not claim E086 covered nonzero IVs."
+    }
+  ],
+  "sha256": {
+    "results/phase42_summary.json": "4879c9b7a349aad03b09ac6aab17bd2ce4c8422afb36e6e87dd4f03449f01221",
+    "reports/attack_phase42_report.md": "7cbe39bc9d4a1f38b4abc8dd8be71519d0163bb84e150379e5022612e1acafc2",
+    "research_state.json": "42818592be9fb70c65615a4447c6797bd7399afdd0bbcf1ef22c2595842c15e1",
+    "hypotheses.json": "fb58fb8b9891ae9b96817c6eb5cc668f2de8e808129e14af3492ae8929428431",
+    "experiment_log.jsonl": "c929b514c01d858058deee6988181fba94930aaa549b6cb6002d30dacf60aad6",
+    "README.md": "697346a8ff6b436eb19cdf397e6e39744123bf9283739dfd4f98781aefa2f671"
+  }
+}

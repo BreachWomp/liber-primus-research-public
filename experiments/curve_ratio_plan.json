@@ -1,0 +1,15 @@
+{
+  "experiment": "E153-curve-ratio",
+  "hypothesis": "H081",
+  "test": "Running multiplicative scale D_i=S_i*(P_i-r), S_i=S_prev*f(P_prev) mod 29 with nonzero f or arbitrary nonzero reset after a marker. Ratios Q_i=D_i/D_prev for nonzero previous step, sentinel 29 otherwise. Any repeated plaintext L-gram implies equal Q suffix length L-1. Bound E150 starts 1..n-L with E150 laws and 33 comparisons. Screen one arbitrary fixed plaintext zero marker per page. Report ratios directly, no guessing marker.",
+  "controls": "Four E123 windows with random page-specific r, independent nonzero scale tables, unknown initial state, and random scale reset after zeros on odd pages. Random(4215300). Require inverse and necessary bound for all.",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1,
+    "max_runes": 16000,
+    "max_page_runes": 1024
+  }
+}

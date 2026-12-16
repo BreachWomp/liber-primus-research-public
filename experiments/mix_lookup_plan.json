@@ -1,0 +1,16 @@
+{
+  "experiment": "E141-mix-lookup",
+  "hypothesis": "H076",
+  "test": "Exact maximum under independent positional plaintext scoring for P_i = sign*(C_i-C_prev)+K[C_prev] mod 29, page IV zero. Free table 29 shifts. Use E026 lengths and offset conditioned frequencies with 29 pseudo-observations from add-one GP marginal (Emerson I,III-IX), marginal at fragment ends of page (entire first and last segment). Both signs. Fit all even pages per E012 scope then predict all odd pages. Also swap parity. Use pooled and 10 sections including numeric LP2-50 metadata. If either partition empty skip that scope. Ties positive sign then smallest shifts. No key change within scope. Re-encrypt selected pages.",
+  "null": "5000 scores, observed and 4999 matched permutations of nonzero first differences inside each test page, first ciphertext and zero sites held fixed. PCG64(40141000+100*training parity+test page), summed per scope. Score only positions after first. Plus one upper tail x22. Reused pages, require separate evidence for a decryption. Save outcomes and selected keys.",
+  "controls": "Use E123 windows 0..3, alternately training even and odd. Python Random(4014110+i) 29 shifts from rare indices [11,12,14,21,22,25,27,28] for windows 0 and 1, any 0..28 for other two. Signs +,-,+,-. Require exact recovery in each pooled case and exact inverse on all pages, pooled p<=.01 in 199 draws per case PCG64(40142000+100*i+test page). Report section transfer accuracy for these controls descriptively.",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1,
+    "max_runes": 16000,
+    "max_page_runes": 1024
+  }
+}

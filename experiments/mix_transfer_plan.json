@@ -1,0 +1,15 @@
+{
+  "experiment": "E140-mix-transfer",
+  "hypothesis": "H075",
+  "test": "Conditional follow-up to LP2-29. For each of 55 anchor pages take its exact E139 prefix winner without refitting. Score all other rune pages of its E012 group (first nine disjoint groups) in full with C_prev=P_prev=0 per page. Retain numeric LP2-50, no joins. Use Emerson E125 initial/transition model. Null on each recipient page independently permutes nonzero first differences with initial ciphertext and zeros pinned, no refitting. 4999 PCG64(4014100+recipient page) draws. Sum recipient scores then compare inclusive upper plus-one p x55 to cover anchor selection. Report per-recipient diagnostic scores for LP2-29. Exploratory, reused pages.",
+  "controls": "Use E123 synthetic windows 2,3 at LP2-27..32 page lengths, with LP2-29 withheld and frozen LP2-29 rule [0,-1,27,3] planted on five recipients. Require exact inverses and raw pooled upper p<=.01 in 499 draws PCG64(4014200+100*window+recipient). No recovery inference without correction.",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1,
+    "max_runes": 16000,
+    "max_page_runes": 1024
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "experiment": "E138-mix-product",
+  "hypothesis": "H074",
+  "requires": "E137 gate failed, all fitted factors lost expected Q log before manuscript scoring. Use E136 fixed marginal factors at the first two positions. Test product, mean or either marginal, each renormalized by exact maximum expectation over every one of the 841 key increments, each selected bank and both clocks. Choose largest expected log under fixed Q product q0=1/150, also include constant 1, separately for each length 3..10. This yields a valid factor with nonnegative log growth under Q. Test at fixed 2 signs x4 bank choices as E137, Bonferroni 8. Prior E136 used all positions by arithmetic mean. Alternate LP2-35 descriptive. No independence of adjacent differences assumed.",
+  "controls": "Use E137 simulation with fresh PCG64(4013800+case index), 100 trials each switching model, alternative and sign. Same gate, at most 5/100 false rejections each, both Emerson training alternatives at least 50/100 power. If passed report all outcomes including low-power bank models. Validate by direct enumeration as E137.",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1,
+    "max_runes": 16000,
+    "max_page_runes": 1024
+  }
+}

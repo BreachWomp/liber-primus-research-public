@@ -1,14 +1,37 @@
 # Liber Primus Research
 
-Reproduzierbare Kryptanalyse des Liber Primus. **Keine neue Entschlüsselung
-nachgewiesen.** Serie 31: Differenzen plus allgemeine Substitution mit IV0,
-46 unbekannte Seiten direkt angegriffen; 9/19 Nullscores mindestens so hoch.
+**No new plaintext verified.** Phase 42 tested running shifts and second
+modular differences. The fixed rule allows at most four five-rune repeats
+and no six-rune repeats within pages. Neither direct attack predicted
+reserved text above the corrected threshold.
 
-Start: [Aktueller Forschungsbericht](reports/attack_phase31_report.md),
-[Forschungsstand](research_state.json), [Hypothesen](hypotheses.json).
+[Latest report](reports/attack_phase42_report.md) · [Research state](research_state.json) · [Hypotheses](hypotheses.json)
+
 Die [erste](reports/research_report.md) und [zweite Forschungsserie](reports/attack_phase2_report.md) bleiben historisch erhalten.
 
-## Aktueller Stand
+## Research history
+
+- E149 through E155 tested second differences and running shifts.
+
+- E142 through E148 tested plaintext feedback and rotating shift tables.
+
+- E135 through E141 tested arbitrary shift mixtures and feedback switches.
+
+- E129 through E134 tested double-rune avoidance and whole-word bounds.
+
+- E123 through E128 tested an encrypted F that holds the key cursor.
+
+- E118 through E122 tested selective F pauses, OF placements and periodicity inside F-free runs.
+
+- E111 through E117 tested word boundaries and derived limits on deterministic word resets.
+
+- E105 through E110 tested pair feedback, whole-word patterns and alternative keys.
+
+- E097 through E104 tested lexical repeat positions and two reversible cipher families.
+
+- E092–E096 tested adjacency rules, independent additive keys and a fixed zero-step marker.
+
+- E087–E091 tested two reversible models, including all 82,603,488 alignments of four short pages.
 
 - E085: zwölf vorhandene Kontrollen exakt auf die Differenzchiffre übertragen, keine Suchwiederholung.
 - E086: 46 Seiten, IV0, 9/19 passende C-Raum-Nullscores mindestens so hoch.
@@ -49,7 +72,7 @@ Die [erste](reports/research_report.md) und [zweite Forschungsserie](reports/att
 - 75 Seiten katalogisiert; alle 58 LP2-Runenfolgen zwischen zwei Quellen abgeglichen.
 - Neun bekannte Lösungsabschnitte exakt reproduziert. Ein LP1-Kontrollabschnitt
   enthält zwei dokumentierte Quellenabweichungen und ist vom Sprachtraining ausgeschlossen.
-- 145 Tests bestanden; 84 Experimentgruppen mit Prüfsummen und festen Parametern.
+- 198 tests passed across the project. The log covers 153 experiment groups.
 - Wiederholungsmangel repliziert: 86 benachbarte gleiche Runen statt erwarteter 439,166.
 - 113.448 affine/Primzahl-Totient-Varianten geprüft, einschließlich bekannter Kontrollfälle.
 - Alle 55 ungelösten Runenseiten mit 381 Schlüsselzyklen und drei Zahlenfolgen

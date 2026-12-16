@@ -1,0 +1,18 @@
+{
+  "experiment": "E115-state-reset",
+  "hypothesis": "H068",
+  "basis": "E112 passed the synthetic gates but the required uniform reset scored poorly at cuts. E114 also strains full word restarts. This is a separate alternative allowing a continuing ciphertext difference and advancing key throughout a page while restarting plaintext feedback only. Word-start inference must first demonstrate transfer with synthetic text.",
+  "rule": "Within page process forward or reverse. D_i=C_i-C_prev mod29 with initial ciphertext 0. First processed symbol of each E026 segment: P_i=h+K[j]D_i. Other positions: P_i=a P_prev+b+K[j]D_i, all modulo 29. h,b=0..28, a and key elements 1..28, key period 1..8. Reset cursor to zero only on page start, advance every rune. Invert by subtracting the base, dividing by K and accumulating ciphertext. No omitted symbols. Continues interaction across word cuts. Boundaries pinned including LP2-35.",
+  "fit": "Use Emerson I,III-IX GP word starts in traversal direction with .5 smoothing. For each h/period/direction maximize sum of training word-start log probabilities exactly by residue. Retain four distinct best (h,K) per direction, ties 1e-8 by h,period and key. For each of these 8 starts test all 812 interior affine relations by maximizing total training start and within-word conditional bigram log likelihood with row .5 smoothing in traversal direction. Select one per scope. No transfer tuning.",
+  "test": "Fit on even pages plus LP2-19, reserve odd except LP2-19. Test all LP2 rune pages pooled, LP2-15..22 and complement (in this order). Numeric LP2-50 retained. Conditional null on frozen test pages: independently permute nonzero D in traversal order separately for word-initial and other positions within page. Keep page initial D at position zero fixed. Preserves exact zero edges, word lengths and cuts, step histograms per class and both ciphertext endpoints. Primary sum of nonzero interior bigram scores only, no word starts. PCG64 3603115+i per scope, 1999 draws. Plus-one upper tails with tolerance 1e-7 and Bonferroni 21 covering 10 possible sections and complements plus global. Exploratory due to earlier use of same pages.",
+  "controls": "Emerson X-XII contiguous plaintext offsets 0,6500,...45500 in LP2-15..22 page lengths, held-out cuts clipped to pages. Fixed (a,b) list as E108. Reverse iff i odd. Python Random(3601115+i) h uniform then period 8 key entries 1..28. Verify literal inverse and complete plaintext. Require >=6/8 exact rule and plaintext recoveries with adjusted transfer <=.05 and both directions represented. 499 draws PCG64 3602115+i. Earlier text exposure. No claim for period>8.",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1,
+    "max_runes": 16000,
+    "max_page_runes": 1024
+  }
+}

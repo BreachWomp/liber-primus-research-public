@@ -1,0 +1,15 @@
+{
+  "experiment": "E133-avoid-repair",
+  "hypothesis": "H073",
+  "test": "Can simple local editing explain suppression? IID uniform precursor per page. Left-to-right i>=1, if current equals previous, with probability 0.81 (rounded E001 deficit relative to IID) perform one action: exchange with following rune if available, else leave unchanged (S), replace current by previous plus fixed nonzero offset in GP order (D), or resample uniformly from other 28 (R). Fixed offset may differ by page. These are generative diagnostics, no invertibility assumption. S predicts lag-two excess. D predicts large per-page maxima of difference counts even if offset varies. Under IID the D per-page maximum law is invariant under offset, simulate +1. For R also inspect both. No claim re intent.",
+  "null": "Per model 1999 independent simulations PCG64(3913300+i) i=0..2 in S,D,R order, batch 100. Compare (i) pooled repeat count (ii) lag two matches (iii) sum of page peak nonzero step counts. Inclusive two-sided plus-one min tail doubled x9. Model-specific fitting to rate makes checks exploratory. Also condition exactly on observed repeat locations and simulate IID uniform nonzero steps per page 1999 draws PCG64(3913303) for R to check (ii),(iii) with x11 overall instead of x9. Fixed shift D must carry rejected mass to same delta for each page, not a random offset per event. Verify first draw against scalar and require large predicted S and D effects (mean above R mean by >=5 R sd). Store summary and null arrays. Numeric LP2-50 kept. No optimization or decryption.",
+  "bounds": {
+    "wall_seconds": 180,
+    "watchdog_seconds": 185,
+    "phase_seconds": 900,
+    "memory_mib": 768,
+    "workers": 1,
+    "max_runes": 16000,
+    "max_page_runes": 1024
+  }
+}
